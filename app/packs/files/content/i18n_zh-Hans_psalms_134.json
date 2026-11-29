@@ -1,0 +1,35 @@
+{
+  "psalms.134.p1.b1": {
+    "text": "耶和华的仆人夜间站在耶和华殿中的，你们当称颂耶和华！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 134:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华的仆⁠人夜⁠间站⁠在耶⁠和⁠华殿⁠中的，你⁠们当称⁠颂耶⁠和⁠华！"
+  },
+  "psalms.134.p1.b2": {
+    "text": "你们当向圣所举手，称颂耶和华！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 134:2"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你⁠们当向圣所举手，称⁠颂耶⁠和⁠华！"
+  },
+  "psalms.134.p1.b3": {
+    "text": "愿造天地的耶和华，从锡安赐福给你们！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 134:3"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "愿造天⁠地的耶⁠和⁠华，从锡安赐⁠福给你⁠们！"
+  }
+}

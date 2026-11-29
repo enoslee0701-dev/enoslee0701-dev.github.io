@@ -1,0 +1,46 @@
+{
+  "psalms.46.p1.b1": {
+    "text": "所以，地虽改变，山虽摇动到海心，其中的水虽匉訇翻腾……我们也不害怕。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 46:2-3"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "所⁠以，地虽改⁠变，山虽摇⁠动到海心，其⁠中的水虽匉訇翻⁠腾……我⁠们也⁠不害⁠怕。"
+  },
+  "psalms.46.p1.b2": {
+    "text": "有一道河，这河的分汊使　神的城欢喜；这城就是至高者居住的圣所。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 46:4"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "有一⁠道河，这河的分汊使　神的城欢⁠喜；这城就⁠是至⁠高者居⁠住的圣所。"
+  },
+  "psalms.46.p1.b3": {
+    "text": "你们要休息，要知道我是　神！我必在外邦中被尊崇，在遍地上也被尊崇。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 46:10"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你⁠们要休⁠息，要知⁠道我⁠是　神！我必在⁠外邦中被尊⁠崇，在遍⁠地上也被尊⁠崇。"
+  },
+  "psalms.46.p1.b4": {
+    "text": "万军之耶和华与我们同在；雅各的　神是我们的避难所！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 46:11"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "万军之耶⁠和⁠华与我⁠们同在；雅⁠各的　神是我⁠们的避⁠难所！"
+  }
+}

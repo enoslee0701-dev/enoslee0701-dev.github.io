@@ -1,0 +1,57 @@
+{
+  "psalms.8.p1.b1": {
+    "text": "耶和华—我们的主啊，你的名在全地何其美！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 8:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华—我⁠们的主啊，你⁠的名在全地何⁠其美！"
+  },
+  "psalms.8.p1.b2": {
+    "text": "……从婴孩和吃奶的口中，建立了能力，",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 8:2"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "……从婴⁠孩和吃⁠奶的口⁠中，建⁠立了能⁠力，"
+  },
+  "psalms.8.p1.b3": {
+    "text": "我观看你指头所造的天，并你所陈设的月亮星宿，",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 8:3"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我观⁠看你指⁠头所造的天，并你所陈⁠设的月⁠亮星⁠宿，"
+  },
+  "psalms.8.p1.b4": {
+    "text": "……人算什么，你竟顾念他！世人算什么，你竟眷顾他！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 8:4"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "……人算什⁠么，你竟顾⁠念他！世⁠人算什⁠么，你竟眷⁠顾他！"
+  },
+  "psalms.8.p1.b5": {
+    "text": "耶和华—我们的主啊，你的名在全地何其美！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 8:9"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华—我⁠们的主啊，你⁠的名在全地何⁠其美！"
+  }
+}

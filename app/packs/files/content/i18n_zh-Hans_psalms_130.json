@@ -1,0 +1,46 @@
+{
+  "psalms.130.p1.b1": {
+    "text": "耶和华啊，我从深处向你求告！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 130:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华啊，我从深⁠处向你求告！"
+  },
+  "psalms.130.p1.b2": {
+    "text": "我等候耶和华，我的心等候；我也仰望他的话。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 130:5"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我等⁠候耶⁠和⁠华，我⁠的心等⁠候；我⁠也仰⁠望他的⁠话。"
+  },
+  "psalms.130.p1.b3": {
+    "text": "但在你有赦免之恩，要叫人敬畏你。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 130:4"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "但⁠在你⁠有赦⁠免之⁠恩，要叫人敬⁠畏你。"
+  },
+  "psalms.130.p1.b4": {
+    "text": "以色列啊，你当仰望耶和华！因他有慈爱，有丰盛的救恩。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 130:7"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "以⁠色⁠列啊，你当仰⁠望耶⁠和⁠华！因他⁠有慈⁠爱，有丰⁠盛的救恩。"
+  }
+}

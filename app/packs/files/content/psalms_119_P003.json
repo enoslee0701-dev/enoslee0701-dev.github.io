@@ -1,0 +1,118 @@
+{
+  "id": "PSALMS_119_P003",
+  "book": "psalms",
+  "chapter": 119,
+  "page": 3,
+  "ref": "119:33-48",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "PSALMS_119_P003",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "PSALMS_119_P003_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.2878
+      ]
+    },
+    {
+      "id": "PSALMS_119_P003_F2",
+      "box": [
+        0,
+        0.291,
+        1,
+        0.4362
+      ]
+    },
+    {
+      "id": "PSALMS_119_P003_F3",
+      "box": [
+        0,
+        0.7305,
+        1,
+        0.2695
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "PSALMS_119_P003_B001",
+      "panel": "PSALMS_119_P003_F1",
+      "order": 1,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.58,
+        0.0115,
+        0.39,
+        0.0382
+      ],
+      "tail": [
+        0.775,
+        0.0785
+      ],
+      "text_key": "psalms.119.p3.b1"
+    },
+    {
+      "id": "PSALMS_119_P003_B002",
+      "panel": "PSALMS_119_P003_F1",
+      "order": 2,
+      "type": "thought",
+      "style": "thought",
+      "box": [
+        0.58,
+        0.0555,
+        0.39,
+        0.0365
+      ],
+      "tail": [
+        0.775,
+        0.1208
+      ],
+      "text_key": "psalms.119.p3.b2"
+    },
+    {
+      "id": "PSALMS_119_P003_B003",
+      "panel": "PSALMS_119_P003_F2",
+      "order": 3,
+      "type": "speech",
+      "style": "shout",
+      "box": [
+        0.55,
+        0.2997,
+        0.36,
+        0.0785
+      ],
+      "tail": [
+        0.73,
+        0.4218
+      ],
+      "text_key": "psalms.119.p3.b3"
+    },
+    {
+      "id": "PSALMS_119_P003_B004",
+      "panel": "PSALMS_119_P003_F3",
+      "order": 4,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.03,
+        0.7467,
+        0.36,
+        0.1078
+      ],
+      "tail": [
+        0.21,
+        0.8815
+      ],
+      "text_key": "psalms.119.p3.b4"
+    }
+  ]
+}

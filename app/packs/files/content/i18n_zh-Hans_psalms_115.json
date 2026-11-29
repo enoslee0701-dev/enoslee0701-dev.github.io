@@ -1,0 +1,68 @@
+{
+  "psalms.115.p1.b1": {
+    "text": "耶和华啊，荣耀不要归与我们，……要因你的慈爱和诚实归在你的名下！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 115:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华啊，荣⁠耀不⁠要归与我⁠们，……要⁠因你⁠的慈⁠爱和诚⁠实归在你⁠的名下！"
+  },
+  "psalms.115.p1.b2": {
+    "text": "他们的　神在哪里呢？",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 115:2"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "他⁠们的　神在哪⁠里呢？"
+  },
+  "psalms.115.p1.b3": {
+    "text": "他们的偶像是金的，银的，是人手所造的，",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 115:4"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "他⁠们的偶⁠像是金的，银的，是人⁠手所造的，"
+  },
+  "psalms.115.p1.b4": {
+    "text": "有口却不能言，有眼却不能看，",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 115:5"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "有口却⁠不⁠能言，有眼却⁠不⁠能看，"
+  },
+  "psalms.115.p1.b5": {
+    "text": "以色列啊，你要倚靠耶和华！他是你的帮助和你的盾牌。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 115:9"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "以⁠色⁠列啊，你⁠要倚⁠靠耶⁠和⁠华！他⁠是你⁠的帮⁠助和你⁠的盾⁠牌。"
+  },
+  "psalms.115.p1.b6": {
+    "text": "但我们要称颂耶和华，从今时直到永远。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 115:18"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "但我⁠们要称⁠颂耶⁠和⁠华，从今时直⁠到永⁠远。"
+  }
+}

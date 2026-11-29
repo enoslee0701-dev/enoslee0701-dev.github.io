@@ -1,0 +1,46 @@
+{
+  "psalms.85.p1.b1": {
+    "text": "耶和华啊，你已经向你的地施恩，救回被掳的雅各。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 85:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华啊，你已⁠经向你⁠的地施⁠恩，救⁠回被掳的雅⁠各。"
+  },
+  "psalms.85.p1.b2": {
+    "text": "你不再将我们救活，使你的百姓靠你欢喜吗？",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 85:6"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你不⁠再将我⁠们救⁠活，使你⁠的百⁠姓靠你欢⁠喜吗？"
+  },
+  "psalms.85.p1.b3": {
+    "text": "诚实从地而生；公义从天而现。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 85:11"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "诚⁠实从地而⁠生；公⁠义从天而现。"
+  },
+  "psalms.85.p1.b4": {
+    "text": "慈爱和诚实彼此相遇；公义和平安彼此相亲。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 85:10"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "慈⁠爱和诚⁠实彼⁠此相⁠遇；公⁠义和平⁠安彼⁠此相⁠亲。"
+  }
+}

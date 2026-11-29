@@ -1,0 +1,24 @@
+{
+  "psalms.117.p1.b1": {
+    "text": "万国啊，你们都当赞美耶和华！万民哪，你们都当颂赞他！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 117:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "万⁠国啊，你⁠们都当赞⁠美耶⁠和⁠华！万⁠民哪，你⁠们都当颂⁠赞他！"
+  },
+  "psalms.117.p1.b2": {
+    "text": "因为他向我们大施慈爱；耶和华的诚实存到永远。你们要赞美耶和华！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 117:2"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "因⁠为他向我⁠们大施慈⁠爱；耶⁠和⁠华的诚⁠实存到永⁠远。你⁠们要赞⁠美耶⁠和⁠华！"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "PSALMS_46_P001",
+  "book": "psalms",
+  "chapter": 46,
+  "page": 1,
+  "ref": "46:1-11",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "PSALMS_46_P001",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "PSALMS_46_P001_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.2487
+      ]
+    },
+    {
+      "id": "PSALMS_46_P001_F2",
+      "box": [
+        0,
+        0.2526,
+        1,
+        0.4362
+      ]
+    },
+    {
+      "id": "PSALMS_46_P001_F3",
+      "box": [
+        0,
+        0.6927,
+        0.4854,
+        0.3073
+      ]
+    },
+    {
+      "id": "PSALMS_46_P001_F4",
+      "box": [
+        0.4922,
+        0.6927,
+        0.5078,
+        0.3073
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "PSALMS_46_P001_B001",
+      "panel": "PSALMS_46_P001_F1",
+      "order": 1,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.03,
+        0.0099,
+        0.5,
+        0.0646
+      ],
+      "tail": null,
+      "text_key": "psalms.46.p1.b1"
+    },
+    {
+      "id": "PSALMS_46_P001_B002",
+      "panel": "PSALMS_46_P001_F2",
+      "order": 2,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.04,
+        0.2657,
+        0.6,
+        0.061
+      ],
+      "tail": null,
+      "text_key": "psalms.46.p1.b2"
+    },
+    {
+      "id": "PSALMS_46_P001_B003",
+      "panel": "PSALMS_46_P001_F3",
+      "order": 3,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.2524,
+        0.705,
+        0.2184,
+        0.0921
+      ],
+      "tail": null,
+      "text_key": "psalms.46.p1.b3"
+    },
+    {
+      "id": "PSALMS_46_P001_B004",
+      "panel": "PSALMS_46_P001_F4",
+      "order": 4,
+      "type": "speech",
+      "style": "shout",
+      "box": [
+        0.5176,
+        0.7019,
+        0.457,
+        0.0553
+      ],
+      "tail": [
+        0.7461,
+        0.7879
+      ],
+      "text_key": "psalms.46.p1.b4"
+    }
+  ]
+}

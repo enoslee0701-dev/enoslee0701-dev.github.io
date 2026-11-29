@@ -1,0 +1,46 @@
+{
+  "psalms.2.p1.b1": {
+    "text": "外邦为什么争闹？万民为什么谋算虚妄的事？",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 2:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "外邦为⁠什⁠么争闹？万⁠民为⁠什⁠么谋算虚⁠妄的事？"
+  },
+  "psalms.2.p1.b2": {
+    "text": "我们要挣开他们的捆绑，脱去他们的绳索。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 2:3"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我⁠们要挣⁠开他⁠们的捆⁠绑，脱⁠去他⁠们的绳⁠索。"
+  },
+  "psalms.2.p1.b3": {
+    "text": "你是我的儿子，我今日生你。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 2:7"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你⁠是我⁠的儿⁠子，我今⁠日生你。"
+  },
+  "psalms.2.p1.b4": {
+    "text": "凡投靠他的，都是有福的。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 2:12"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "凡投⁠靠他⁠的，都⁠是有⁠福的。"
+  }
+}

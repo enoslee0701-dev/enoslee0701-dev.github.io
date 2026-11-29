@@ -1,0 +1,57 @@
+{
+  "psalms.111.p1.b1": {
+    "text": "你们要赞美耶和华！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 111:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你⁠们要赞⁠美耶⁠和⁠华！"
+  },
+  "psalms.111.p1.b2": {
+    "text": "耶和华的作为本为大；凡喜爱的都必考察。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 111:2"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华的作⁠为本为大；凡喜⁠爱的都必考⁠察。"
+  },
+  "psalms.111.p1.b3": {
+    "text": "他赐粮食给敬畏他的人；他必永远记念他的约。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 111:5"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "他赐粮⁠食给敬⁠畏他⁠的人；他必永⁠远记念他⁠的约。"
+  },
+  "psalms.111.p1.b4": {
+    "text": "敬畏耶和华是智慧的开端；……",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 111:10"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "敬⁠畏耶⁠和⁠华是智⁠慧的开⁠端；……"
+  },
+  "psalms.111.p1.b5": {
+    "text": "耶和华是永远当赞美的！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 111:10"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华是永⁠远当赞⁠美的！"
+  }
+}

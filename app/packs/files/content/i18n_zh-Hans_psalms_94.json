@@ -1,0 +1,57 @@
+{
+  "psalms.94.p1.b1": {
+    "text": "耶和华啊，你是伸冤的　神；伸冤的　神啊，求你发出光来！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 94:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华啊，你⁠是伸⁠冤的　神；伸⁠冤的　神啊，求你发⁠出光来！"
+  },
+  "psalms.94.p1.b2": {
+    "text": "耶和华必不看见；雅各的　神必不思念。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 94:7"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华必不看⁠见；雅⁠各的　神必不思⁠念。"
+  },
+  "psalms.94.p1.b3": {
+    "text": "造耳朵的，难道自己不听见吗？造眼睛的，难道自己不看见吗？",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 94:9"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "造耳⁠朵的，难⁠道自⁠己不听⁠见吗？造眼⁠睛的，难⁠道自⁠己不看⁠见吗？"
+  },
+  "psalms.94.p1.b4": {
+    "text": "我正说我失了脚，耶和华啊，那时你的慈爱扶助我。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 94:18"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我正说我失了脚，耶⁠和⁠华啊，那⁠时你⁠的慈⁠爱扶⁠助我。"
+  },
+  "psalms.94.p1.b5": {
+    "text": "但耶和华向来作了我的高台；我的　神作了我投靠的磐石。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 94:22"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "但耶⁠和⁠华向⁠来作⁠了我⁠的高⁠台；我⁠的　神作⁠了我投⁠靠的磐⁠石。"
+  }
+}

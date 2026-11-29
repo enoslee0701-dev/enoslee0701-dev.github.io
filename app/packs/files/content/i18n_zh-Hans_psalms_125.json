@@ -1,0 +1,46 @@
+{
+  "psalms.125.p1.b1": {
+    "text": "众山怎样围绕耶路撒冷，耶和华也照样围绕他的百姓，从今时直到永远。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 125:2"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "众山怎⁠样围⁠绕耶⁠路撒⁠冷，耶⁠和⁠华也照⁠样围⁠绕他⁠的百⁠姓，从今时直⁠到永⁠远。"
+  },
+  "psalms.125.p1.b2": {
+    "text": "倚靠耶和华的人好像锡安山，永不动摇。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 125:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "倚⁠靠耶⁠和⁠华的人好⁠像锡安山，永⁠不动⁠摇。"
+  },
+  "psalms.125.p1.b3": {
+    "text": "恶人的杖不常落在义人的分上，免得义人伸手作恶。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 125:3"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "恶人⁠的杖不⁠常落⁠在义人⁠的分上，免⁠得义人伸⁠手作⁠恶。"
+  },
+  "psalms.125.p1.b4": {
+    "text": "……愿平安归于以色列！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 125:5"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "……愿平⁠安归⁠于以⁠色⁠列！"
+  }
+}

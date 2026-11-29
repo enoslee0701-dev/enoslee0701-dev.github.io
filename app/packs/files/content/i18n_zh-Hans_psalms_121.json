@@ -1,0 +1,46 @@
+{
+  "psalms.121.p1.b1": {
+    "text": "我要向山举目；我的帮助从何而来？",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 121:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我⁠要向⁠山举目；我⁠的帮⁠助从何而⁠来？"
+  },
+  "psalms.121.p1.b2": {
+    "text": "我的帮助从造天地的耶和华而来。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 121:2"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我⁠的帮⁠助从造天⁠地的耶⁠和⁠华而⁠来。"
+  },
+  "psalms.121.p1.b3": {
+    "text": "保护以色列的，也不打盹也不睡觉。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 121:4"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "保⁠护以⁠色⁠列的，也⁠不打⁠盹也⁠不睡⁠觉。"
+  },
+  "psalms.121.p1.b4": {
+    "text": "你出你入，耶和华要保护你，从今时直到永远。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 121:8"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你出你入，耶⁠和⁠华要保⁠护你，从今时直⁠到永⁠远。"
+  }
+}

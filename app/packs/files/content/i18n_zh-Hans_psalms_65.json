@@ -1,0 +1,46 @@
+{
+  "psalms.65.p1.b1": {
+    "text": "神啊，锡安的人都等候赞美你；所许的愿也要向你偿还。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 65:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "神啊，锡安的人都等⁠候赞⁠美你；所许的愿也⁠要向你偿⁠还。"
+  },
+  "psalms.65.p1.b2": {
+    "text": "你眷顾地，降下透雨，使地大得肥美。……",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 65:9"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你眷⁠顾地，降⁠下透雨，使地大得肥⁠美。……"
+  },
+  "psalms.65.p1.b3": {
+    "text": "你以恩典为年岁的冠冕；……",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 65:11"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你以恩⁠典为年岁的冠⁠冕；……"
+  },
+  "psalms.65.p1.b4": {
+    "text": "草场以羊群为衣；谷中也长满了五谷。这一切都欢呼歌唱。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 65:13"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "草场以羊⁠群为衣；谷⁠中也长⁠满了五⁠谷。这一⁠切⁠都欢⁠呼歌⁠唱。"
+  }
+}

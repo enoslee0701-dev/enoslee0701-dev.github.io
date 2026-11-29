@@ -1,0 +1,90 @@
+{
+  "psalms.51.p1.b1": {
+    "text": "神啊，求你按你的慈爱怜恤我！按你丰盛的慈悲涂抹我的过犯！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 51:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "神啊，求你按你⁠的慈⁠爱怜恤我！按你丰⁠盛的慈⁠悲涂⁠抹我⁠的过犯！"
+  },
+  "psalms.51.p1.b2": {
+    "text": "因为，我知道我的过犯；我的罪常在我面前。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 51:3"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "因⁠为，我⁠知⁠道我⁠的过犯；我⁠的罪常⁠在我面⁠前。"
+  },
+  "psalms.51.p1.b3": {
+    "text": "求你用牛膝草洁净我，我就干净；求你洗涤我，我就比雪更白。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 51:7"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "求你用牛⁠膝草洁⁠净我，我就干⁠净；求你洗⁠涤我，我就比雪更白。"
+  },
+  "psalms.51.p1.b4": {
+    "text": "求你掩面不看我的罪，涂抹我一切的罪孽。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 51:9"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "求你掩⁠面不⁠看我⁠的罪，涂⁠抹我一⁠切的罪⁠孽。"
+  },
+  "psalms.51.p2.b1": {
+    "text": "神啊，求你为我造清洁的心，使我里面重新有正直的灵。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 51:10"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "神啊，求你为⁠我造清⁠洁的心，使我里⁠面重⁠新有正⁠直的灵。"
+  },
+  "psalms.51.p2.b2": {
+    "text": "求你使我仍得救恩之乐，赐我乐意的灵扶持我……",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 51:12"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "求你使我仍得⁠救恩之⁠乐，赐我乐⁠意的灵扶⁠持我……"
+  },
+  "psalms.51.p2.b3": {
+    "text": "……　神啊，忧伤痛悔的心，你必不轻看。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 51:17"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "……　神啊，忧⁠伤痛⁠悔的心，你必不⁠轻看。"
+  },
+  "psalms.51.p2.b4": {
+    "text": "求你随你的美意善待锡安，建造耶路撒冷的城墙。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 51:18"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "求你随你⁠的美⁠意善⁠待锡安，建⁠造耶⁠路撒⁠冷的城⁠墙。"
+  }
+}

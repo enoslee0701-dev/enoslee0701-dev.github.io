@@ -1,0 +1,115 @@
+{
+  "id": "PSALMS_01_P001",
+  "book": "psalms",
+  "chapter": 1,
+  "page": 1,
+  "ref": "1:1-6",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "PSALMS_01_P001",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "PSALMS_01_P001_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.0957
+      ]
+    },
+    {
+      "id": "PSALMS_01_P001_F2",
+      "box": [
+        0,
+        0.0977,
+        1,
+        0.237
+      ]
+    },
+    {
+      "id": "PSALMS_01_P001_F3",
+      "box": [
+        0,
+        0.3366,
+        1,
+        0.4564
+      ]
+    },
+    {
+      "id": "PSALMS_01_P001_F4",
+      "box": [
+        0,
+        0.7956,
+        1,
+        0.2044
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "PSALMS_01_P001_B001",
+      "panel": "PSALMS_01_P001_F2",
+      "order": 1,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.31,
+        0.1048,
+        0.33,
+        0.0616
+      ],
+      "tail": null,
+      "text_key": "psalms.1.p1.b1"
+    },
+    {
+      "id": "PSALMS_01_P001_B002",
+      "panel": "PSALMS_01_P001_F3",
+      "order": 2,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.6,
+        0.3549,
+        0.37,
+        0.0912
+      ],
+      "tail": null,
+      "text_key": "psalms.1.p1.b2"
+    },
+    {
+      "id": "PSALMS_01_P001_B003",
+      "panel": "PSALMS_01_P001_F3",
+      "order": 3,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.03,
+        0.7017,
+        0.4,
+        0.073
+      ],
+      "tail": null,
+      "text_key": "psalms.1.p1.b3"
+    },
+    {
+      "id": "PSALMS_01_P001_B004",
+      "panel": "PSALMS_01_P001_F4",
+      "order": 4,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.5,
+        0.8058,
+        0.47,
+        0.049
+      ],
+      "tail": null,
+      "text_key": "psalms.1.p1.b4"
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "psalms.119.p1.b1": {
+    "text": "行为完全、遵行耶和华律法的，这人便为有福！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "行⁠为完⁠全、遵⁠行耶⁠和⁠华律⁠法的，这人便为有⁠福！"
+  },
+  "psalms.119.p1.b2": {
+    "text": "少年人用什么洁净他的行为呢？是要遵行你的话！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:9"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "少⁠年人用什⁠么洁⁠净他⁠的行⁠为呢？是要遵⁠行你的⁠话！"
+  },
+  "psalms.119.p1.b3": {
+    "text": "我将你的话藏在心里，免得我得罪你。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:11"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我将你的⁠话藏在心⁠里，免⁠得我得⁠罪你。"
+  },
+  "psalms.119.p1.b4": {
+    "text": "我喜悦你的法度，如同喜悦一切的财物。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:14"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我喜⁠悦你⁠的法⁠度，如⁠同喜⁠悦一⁠切的财⁠物。"
+  },
+  "psalms.119.p2.b1": {
+    "text": "求你开我的眼睛，使我看出你律法中的奇妙。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:18"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "求你开我⁠的眼⁠睛，使我看⁠出你律⁠法中⁠的奇⁠妙。"
+  },
+  "psalms.119.p2.b2": {
+    "text": "我是在地上作寄居的；求你不要向我隐瞒你的命令！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:19"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我⁠是在地⁠上作寄⁠居的；求你不⁠要向我隐⁠瞒你⁠的命⁠令！"
+  },
+  "psalms.119.p2.b3": {
+    "text": "虽有首领坐着妄论我，你仆人却思想你的律例。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:23"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "虽有首⁠领坐着妄论我，你仆⁠人却思⁠想你⁠的律⁠例。"
+  },
+  "psalms.119.p2.b4": {
+    "text": "我的性命几乎归于尘土；求你照你的话将我救活！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:25"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我⁠的性⁠命几⁠乎归⁠于尘⁠土；求你照你的⁠话将我救⁠活！"
+  },
+  "psalms.119.p2.b5": {
+    "text": "你开广我心的时候，我就往你命令的道上直奔。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:32"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你开广我心的时⁠候，我就往你命⁠令的道⁠上直⁠奔。"
+  },
+  "psalms.119.p3.b1": {
+    "text": "耶和华啊，求你将你的律例指教我，我必遵守到底！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:33"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华啊，求你⁠将你⁠的律⁠例指⁠教我，我必遵⁠守到⁠底！"
+  },
+  "psalms.119.p3.b2": {
+    "text": "求你叫我转眼不看虚假，又叫我在你的道中生活。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:37"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "求你叫我转⁠眼不⁠看虚⁠假，又叫我⁠在你⁠的道⁠中生⁠活。"
+  },
+  "psalms.119.p3.b3": {
+    "text": "我也要在君王面前论说你的法度，并不至于羞愧。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:46"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我也⁠要在君⁠王面⁠前论说你⁠的法⁠度，并⁠不至⁠于羞⁠愧。"
+  },
+  "psalms.119.p3.b4": {
+    "text": "我要在你的命令中自乐；这命令素来是我所爱的。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:47"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我⁠要在你⁠的命⁠令中自乐；这命⁠令素来是我所爱⁠的。"
+  },
+  "psalms.119.p4.b1": {
+    "text": "这话将我救活了；我在患难中，因此得安慰。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:50"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "这话将我救⁠活了；我⁠在患⁠难中，因⁠此得安⁠慰。"
+  },
+  "psalms.119.p4.b2": {
+    "text": "我在世寄居，素来以你的律例为诗歌。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:54"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我⁠在世寄⁠居，素来以你⁠的律⁠例为诗⁠歌。"
+  },
+  "psalms.119.p4.b3": {
+    "text": "耶和华是我的福分；我曾说，我要遵守你的言语。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:57"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华是我⁠的福⁠分；我曾说，我⁠要遵⁠守你⁠的言⁠语。"
+  },
+  "psalms.119.p4.b4": {
+    "text": "我因你公义的典章，半夜必起来称谢你。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:62"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我因你公⁠义的典⁠章，半⁠夜必起⁠来称谢你。"
+  },
+  "psalms.119.p5.b1": {
+    "text": "我未受苦以先走迷了路，现在却遵守你的话。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:67"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我未受⁠苦以先走迷了路，现⁠在却遵⁠守你的⁠话。"
+  },
+  "psalms.119.p5.b2": {
+    "text": "我受苦是与我有益，为要使我学习你的律例。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:71"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我受⁠苦是与我有⁠益，为要使我学⁠习你⁠的律⁠例。"
+  },
+  "psalms.119.p5.b3": {
+    "text": "你的手制造我，建立我；求你赐我悟性，可以学习你的命令！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:73"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你⁠的手制⁠造我，建⁠立我；求你赐我悟⁠性，可⁠以学⁠习你⁠的命⁠令！"
+  },
+  "psalms.119.p5.b4": {
+    "text": "敬畏你的人见我就要欢喜，因我仰望你的话。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:74"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "敬⁠畏你⁠的人见我就⁠要欢⁠喜，因我仰⁠望你的⁠话。"
+  },
+  "psalms.119.p6.b1": {
+    "text": "我因盼望你的应许眼睛失明，说：你何时安慰我？",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:82"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我因盼⁠望你⁠的应⁠许眼⁠睛失⁠明，说：你何⁠时安⁠慰我？"
+  },
+  "psalms.119.p6.b2": {
+    "text": "我好像烟薰的皮袋，却不忘记你的律例。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:83"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我好⁠像烟薰的皮⁠袋，却不忘⁠记你⁠的律⁠例。"
+  },
+  "psalms.119.p6.b3": {
+    "text": "耶和华啊，你的话安定在天，直到永远。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:89"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华啊，你的⁠话安⁠定在天，直⁠到永⁠远。"
+  },
+  "psalms.119.p6.b4": {
+    "text": "我若不是喜爱你的律法，早就在苦难中灭绝了！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:92"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我若不⁠是喜⁠爱你⁠的律⁠法，早⁠就在苦⁠难中灭⁠绝了！"
+  },
+  "psalms.119.p7.b1": {
+    "text": "我何等爱慕你的律法，终日不住地思想。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:97"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我何⁠等爱⁠慕你⁠的律⁠法，终⁠日不⁠住地思⁠想。"
+  },
+  "psalms.119.p7.b2": {
+    "text": "你的言语在我上膛何等甘美，在我口中比蜜更甜！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:103"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你⁠的言⁠语在我上⁠膛何⁠等甘⁠美，在我口⁠中比蜜更甜！"
+  },
+  "psalms.119.p7.b3": {
+    "text": "你的话是我脚前的灯，是我路上的光。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:105"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你的⁠话是我脚前的灯，是我路⁠上的光。"
+  },
+  "psalms.119.p7.b4": {
+    "text": "恶人为我设下网罗，我却没有偏离你的训词。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:110"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "恶人为⁠我设⁠下网⁠罗，我却⁠没⁠有偏⁠离你⁠的训⁠词。"
+  },
+  "psalms.119.p7.b5": {
+    "text": "我的心专向你的律例，永远遵行，一直到底。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:112"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我⁠的心专向你⁠的律⁠例，永⁠远遵⁠行，一⁠直到⁠底。"
+  },
+  "psalms.119.p8.b1": {
+    "text": "心怀二意的人为我所恨；但你的律法为我所爱。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:113"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "心怀二意的人为⁠我所恨；但你⁠的律⁠法为⁠我所爱。"
+  },
+  "psalms.119.p8.b2": {
+    "text": "你是我藏身之处，又是我的盾牌；我甚仰望你的话语。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:114"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你⁠是我藏⁠身之⁠处，又⁠是我⁠的盾⁠牌；我甚仰⁠望你⁠的话⁠语。"
+  },
+  "psalms.119.p8.b3": {
+    "text": "我因盼望你的救恩和你公义的话眼睛失明。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:123"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我因盼⁠望你⁠的救恩和你公⁠义的⁠话眼⁠睛失⁠明。"
+  },
+  "psalms.119.p8.b4": {
+    "text": "你一切的训词，在万事上我都以为正直；我却恨恶一切假道。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:128"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你一⁠切的训⁠词，在万⁠事上我都以⁠为正⁠直；我却恨恶一⁠切假道。"
+  },
+  "psalms.119.p9.b1": {
+    "text": "我张口而气喘，因我切慕你的命令。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:131"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我张⁠口而气⁠喘，因我切慕你⁠的命⁠令。"
+  },
+  "psalms.119.p9.b2": {
+    "text": "你的言语一解开就发出亮光，使愚人通达。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:130"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你⁠的言⁠语一解⁠开就发⁠出亮⁠光，使愚⁠人通⁠达。"
+  },
+  "psalms.119.p9.b3": {
+    "text": "我微小，被人藐视，却不忘记你的训词。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:141"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我微⁠小，被⁠人藐⁠视，却不忘⁠记你⁠的训⁠词。"
+  },
+  "psalms.119.p9.b4": {
+    "text": "求你用脸光照仆人，又将你的律例教训我。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:135"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "求你用脸光⁠照仆⁠人，又将你⁠的律⁠例教⁠训我。"
+  },
+  "psalms.119.p10.b1": {
+    "text": "我趁天未亮呼求；我仰望了你的言语。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:147"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我趁天未亮呼求；我仰⁠望了你⁠的言⁠语。"
+  },
+  "psalms.119.p10.b2": {
+    "text": "我趁夜更未换将眼睁开，为要思想你的话语。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:148"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我趁夜更未⁠换将眼睁⁠开，为要思⁠想你⁠的话⁠语。"
+  },
+  "psalms.119.p10.b3": {
+    "text": "耶和华啊，你与我相近；你一切的命令尽都真实！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:151"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华啊，你与我相⁠近；你一⁠切的命⁠令尽都真⁠实！"
+  },
+  "psalms.119.p10.b4": {
+    "text": "你话的总纲是真实；你一切公义的典章是永远长存。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:160"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你话的总纲是真⁠实；你一⁠切公⁠义的典⁠章是永⁠远长⁠存。"
+  },
+  "psalms.119.p11.b1": {
+    "text": "首领无故地逼迫我，但我的心畏惧你的言语。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:161"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "首⁠领无⁠故地逼⁠迫我，但我⁠的心畏⁠惧你⁠的言⁠语。"
+  },
+  "psalms.119.p11.b2": {
+    "text": "爱你律法的人有大平安，什么都不能使他们绊脚。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:165"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "爱你律⁠法的人有大平⁠安，什⁠么都⁠不⁠能使他⁠们绊⁠脚。"
+  },
+  "psalms.119.p11.b3": {
+    "text": "耶和华啊，愿我的呼吁达到你面前，照你的话赐我悟性。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:169"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华啊，愿我⁠的呼⁠吁达⁠到你面⁠前，照你的⁠话赐我悟⁠性。"
+  },
+  "psalms.119.p11.b4": {
+    "text": "我如亡羊走迷了路，求你寻找仆人，因我不忘记你的命令。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 119:176"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我如亡⁠羊走迷了路，求你寻⁠找仆⁠人，因我⁠不忘⁠记你⁠的命⁠令。"
+  }
+}

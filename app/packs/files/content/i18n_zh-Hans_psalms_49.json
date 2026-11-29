@@ -1,0 +1,46 @@
+{
+  "psalms.49.p1.b1": {
+    "text": "万民哪，你们都当听这话！……无论上流下流，富足贫穷，都当留心听！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 49:1-2"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "万⁠民哪，你⁠们都当听这话！……无⁠论上⁠流下⁠流，富⁠足贫⁠穷，都当留⁠心听！"
+  },
+  "psalms.49.p1.b2": {
+    "text": "但人居尊贵中不能长久，如同死亡的畜类一样。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 49:12"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "但人居尊⁠贵中不⁠能长⁠久，如⁠同死⁠亡的畜⁠类一⁠样。"
+  },
+  "psalms.49.p1.b3": {
+    "text": "因为，他死的时候什么也不能带去；他的荣耀不能随他下去。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 49:17"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "因⁠为，他死的时⁠候什⁠么也⁠不⁠能带⁠去；他⁠的荣⁠耀不⁠能随他下⁠去。"
+  },
+  "psalms.49.p1.b4": {
+    "text": "只是　神必救赎我的灵魂脱离阴间的权柄，因他必收纳我。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 49:15"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "只⁠是　神必救⁠赎我⁠的灵⁠魂脱⁠离阴⁠间的权⁠柄，因他必收⁠纳我。"
+  }
+}

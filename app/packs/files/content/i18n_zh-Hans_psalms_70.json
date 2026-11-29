@@ -1,0 +1,46 @@
+{
+  "psalms.70.p1.b1": {
+    "text": "……耶和华啊，求你速速帮助我！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 70:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "……耶⁠和⁠华啊，求你速⁠速帮⁠助我！"
+  },
+  "psalms.70.p1.b2": {
+    "text": "愿那些寻索我命的，抱愧蒙羞；愿那些喜悦我遭害的，退后受辱。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 70:2"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "愿那⁠些寻索我命的，抱愧蒙⁠羞；愿那⁠些喜⁠悦我遭害的，退后受⁠辱。"
+  },
+  "psalms.70.p1.b3": {
+    "text": "愿一切寻求你的，因你高兴欢喜；愿那些喜爱你救恩的，常说：当尊　神为大！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 70:4"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "愿一⁠切寻⁠求你⁠的，因你高⁠兴欢⁠喜；愿那⁠些喜⁠爱你救恩的，常说：当尊　神为大！"
+  },
+  "psalms.70.p1.b4": {
+    "text": "但我是困苦穷乏的；　神啊，求你速速到我这里来！……耶和华啊，求你不要耽延！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 70:5"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "但我⁠是困⁠苦穷⁠乏的；　神啊，求你速⁠速到我这⁠里来！……耶⁠和⁠华啊，求你不⁠要耽延！"
+  }
+}

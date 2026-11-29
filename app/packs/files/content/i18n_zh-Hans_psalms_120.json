@@ -1,0 +1,46 @@
+{
+  "psalms.120.p1.b1": {
+    "text": "我在急难中求告耶和华，他就应允我。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 120:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我⁠在急难中求告耶⁠和⁠华，他就⁠应允我。"
+  },
+  "psalms.120.p1.b2": {
+    "text": "耶和华啊，求你救我脱离说谎的嘴唇和诡诈的舌头！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 120:2"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华啊，求你救我脱⁠离说⁠谎的嘴⁠唇和诡⁠诈的舌⁠头！"
+  },
+  "psalms.120.p1.b3": {
+    "text": "我愿和睦，但我发言，他们就要争战。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 120:7"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我愿和⁠睦，但我发⁠言，他⁠们就⁠要争战。"
+  },
+  "psalms.120.p1.b4": {
+    "text": "我寄居在米设，住在基达帐棚之中，有祸了！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 120:5"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我寄⁠居在米设，住⁠在基达帐⁠棚之⁠中，有祸了！"
+  }
+}

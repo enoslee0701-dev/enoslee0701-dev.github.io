@@ -1,0 +1,46 @@
+{
+  "psalms.88.p1.b1": {
+    "text": "你把我所认识的隔在远处，使我为他们所憎恶；我被拘困，不得出来。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 88:8"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你把我所认⁠识的隔在远⁠处，使我为他⁠们所憎⁠恶；我⁠被拘困，不⁠得出⁠来。"
+  },
+  "psalms.88.p1.b2": {
+    "text": "耶和华—拯救我的　神啊，我昼夜在你面前呼吁。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 88:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华—拯⁠救我⁠的　神啊，我昼⁠夜在你面⁠前呼⁠吁。"
+  },
+  "psalms.88.p1.b3": {
+    "text": "耶和华啊，你为何丢弃我？为何掩面不顾我？",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 88:14"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华啊，你为⁠何丢⁠弃我？为⁠何掩⁠面不⁠顾我？"
+  },
+  "psalms.88.p1.b4": {
+    "text": "我被丢在死人中，好像被杀的人躺在坟墓里。……",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 88:5"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我⁠被丢在死⁠人中，好⁠像被杀的人躺⁠在坟⁠墓里。……"
+  }
+}

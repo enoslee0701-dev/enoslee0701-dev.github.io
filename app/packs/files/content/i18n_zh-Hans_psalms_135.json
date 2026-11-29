@@ -1,0 +1,46 @@
+{
+  "psalms.135.p1.b1": {
+    "text": "你们要赞美耶和华的名！耶和华的仆人站在耶和华殿中；站在我们　神殿院中的，你们要赞美他！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 135:1-2"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你⁠们要赞⁠美耶⁠和⁠华的名！耶⁠和⁠华的仆⁠人站⁠在耶⁠和⁠华殿⁠中；站⁠在我⁠们　神⁠殿院中⁠的，你⁠们要赞⁠美他！"
+  },
+  "psalms.135.p1.b2": {
+    "text": "他使云雾从地极上腾，造电随雨而闪，从府库中带出风来。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 135:7"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "他使云⁠雾从地极上腾，造电随雨而闪，从府库中带出风来。"
+  },
+  "psalms.135.p1.b3": {
+    "text": "有口却不能言，有眼却不能看，……",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 135:16"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "有口却⁠不⁠能言，有眼却⁠不⁠能看，……"
+  },
+  "psalms.135.p1.b4": {
+    "text": "以色列家啊，你们要称颂耶和华！亚伦家啊，你们要称颂耶和华！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 135:19"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "以⁠色⁠列家啊，你⁠们要称⁠颂耶⁠和⁠华！亚伦家啊，你⁠们要称⁠颂耶⁠和⁠华！"
+  }
+}

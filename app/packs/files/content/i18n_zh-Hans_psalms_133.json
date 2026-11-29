@@ -1,0 +1,35 @@
+{
+  "psalms.133.p1.b1": {
+    "text": "看哪，弟兄和睦同居是何等地善，何等地美！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 133:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "看哪，弟⁠兄和⁠睦同⁠居是何等⁠地善，何等⁠地美！"
+  },
+  "psalms.133.p1.b2": {
+    "text": "这好比那贵重的油……流到胡须，又流到他的衣襟……",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 133:2"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "这好⁠比那贵⁠重的油……流⁠到胡⁠须，又流⁠到他⁠的衣⁠襟……"
+  },
+  "psalms.133.p1.b3": {
+    "text": "又好比黑门的甘露降在锡安山；因为在那里有耶和华所命定的福，就是永远的生命。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 133:3"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "又好⁠比黑门的甘⁠露降在锡安山；因⁠为在那⁠里有耶⁠和⁠华所命⁠定的福，就⁠是永⁠远的生⁠命。"
+  }
+}

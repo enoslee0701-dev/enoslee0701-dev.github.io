@@ -1,0 +1,46 @@
+{
+  "psalms.138.p1.b1": {
+    "text": "我要一心称谢你，在诸神面前歌颂你。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 138:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我⁠要一⁠心称谢你，在诸神面⁠前歌⁠颂你。"
+  },
+  "psalms.138.p1.b2": {
+    "text": "耶和华虽高，仍看顾低微的人；……",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 138:6"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华虽高，仍看⁠顾低⁠微的人；……"
+  },
+  "psalms.138.p1.b3": {
+    "text": "我虽行在患难中，你必将我救活；……你的右手也必救我。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 138:7"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我虽行在患⁠难中，你必⁠将我救⁠活；……你⁠的右⁠手也必救我。"
+  },
+  "psalms.138.p1.b4": {
+    "text": "耶和华必成全关乎我的事；耶和华啊，你的慈爱永远长存！……",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 138:8"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华必⁠成全关乎我⁠的事；耶⁠和⁠华啊，你⁠的慈⁠爱永⁠远长⁠存！……"
+  }
+}

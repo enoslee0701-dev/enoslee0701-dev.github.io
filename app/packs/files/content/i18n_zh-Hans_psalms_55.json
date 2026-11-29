@@ -1,0 +1,46 @@
+{
+  "psalms.55.p1.b1": {
+    "text": "我心在我里面甚是疼痛；死的惊惶临到我身。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 55:4"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我心在我里⁠面甚⁠是疼⁠痛；死的惊惶临⁠到我身。"
+  },
+  "psalms.55.p1.b2": {
+    "text": "我说：但愿我有翅膀像鸽子，我就飞去，得享安息。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 55:6"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我说：但⁠愿我⁠有翅⁠膀像鸽⁠子，我就飞⁠去，得享安⁠息。"
+  },
+  "psalms.55.p1.b3": {
+    "text": "原来不是仇敌辱骂我……不料是你；你原与我平等，是我的同伴，是我知己的朋友！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 55:12-13"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "原⁠来不⁠是仇⁠敌辱⁠骂我……不料是你；你原与我平⁠等，是我⁠的同⁠伴，是我知⁠己的朋⁠友！"
+  },
+  "psalms.55.p1.b4": {
+    "text": "你要把你的重担卸给耶和华，他必抚养你；他永不叫义人动摇。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 55:22"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你⁠要把你⁠的重⁠担卸给耶⁠和⁠华，他必抚⁠养你；他永⁠不叫义人动⁠摇。"
+  }
+}

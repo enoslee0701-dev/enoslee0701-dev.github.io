@@ -1,0 +1,46 @@
+{
+  "psalms.9.p1.b1": {
+    "text": "我要一心称谢耶和华；我要传扬你一切奇妙的作为。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 9:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我⁠要一⁠心称谢耶⁠和⁠华；我⁠要传⁠扬你一⁠切奇⁠妙的作⁠为。"
+  },
+  "psalms.9.p1.b2": {
+    "text": "我的仇敌转身退去的时候，他们一见你的面就跌倒灭亡。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 9:3"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我⁠的仇⁠敌转⁠身退⁠去的时⁠候，他⁠们一见你⁠的面就跌⁠倒灭⁠亡。"
+  },
+  "psalms.9.p1.b3": {
+    "text": "耶和华又要给受欺压的人作高台，在患难的时候作高台。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 9:9"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华又⁠要给受欺⁠压的人作高⁠台，在患⁠难的时⁠候作高⁠台。"
+  },
+  "psalms.9.p1.b4": {
+    "text": "外邦人陷在自己所掘的坑中；他们的脚在自己暗设的网罗里缠住了。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 9:15"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "外⁠邦⁠人陷在自⁠己所掘的坑中；他⁠们的脚在自⁠己暗设的网⁠罗里缠住了。"
+  }
+}

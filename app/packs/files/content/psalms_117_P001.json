@@ -1,0 +1,61 @@
+{
+  "id": "PSALMS_117_P001",
+  "book": "psalms",
+  "chapter": 117,
+  "page": 1,
+  "ref": "117:1-2",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "PSALMS_117_P001",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "PSALMS_117_P001_F1",
+      "box": [
+        0,
+        0,
+        1,
+        1
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "PSALMS_117_P001_B001",
+      "panel": "PSALMS_117_P001_F1",
+      "order": 1,
+      "type": "speech",
+      "style": "shout",
+      "box": [
+        0.04,
+        0.03,
+        0.44,
+        0.0912
+      ],
+      "tail": [
+        0.26,
+        0.2212
+      ],
+      "text_key": "psalms.117.p1.b1"
+    },
+    {
+      "id": "PSALMS_117_P001_B002",
+      "panel": "PSALMS_117_P001_F1",
+      "order": 2,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.04,
+        0.1412,
+        0.44,
+        0.1087
+      ],
+      "tail": null,
+      "text_key": "psalms.117.p1.b2"
+    }
+  ]
+}

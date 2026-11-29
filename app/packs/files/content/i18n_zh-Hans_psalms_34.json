@@ -1,0 +1,46 @@
+{
+  "psalms.34.p1.b1": {
+    "text": "我要时时称颂耶和华；赞美他的话必常在我口中。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 34:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我⁠要时⁠时称⁠颂耶⁠和⁠华；赞⁠美他的⁠话必常⁠在我口⁠中。"
+  },
+  "psalms.34.p1.b2": {
+    "text": "少壮狮子还缺食忍饿，但寻求耶和华的什么好处都不缺。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 34:10"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "少⁠壮狮⁠子还缺食忍饿，但寻⁠求耶⁠和⁠华的什⁠么好⁠处都⁠不缺。"
+  },
+  "psalms.34.p1.b3": {
+    "text": "凡仰望他的，便有光荣；他们的脸必不蒙羞。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 34:5"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "凡仰⁠望他⁠的，便⁠有光⁠荣；他⁠们的脸必不蒙⁠羞。"
+  },
+  "psalms.34.p1.b4": {
+    "text": "你们和我当称耶和华为大，一同高举他的名。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 34:3"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你⁠们和我当称耶⁠和⁠华为大，一⁠同高⁠举他⁠的名。"
+  }
+}

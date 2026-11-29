@@ -1,0 +1,46 @@
+{
+  "psalms.86.p1.b1": {
+    "text": "耶和华啊，求你侧耳应允我，因我是困苦穷乏的。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 86:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华啊，求你侧⁠耳应允我，因我⁠是困⁠苦穷⁠乏的。"
+  },
+  "psalms.86.p1.b2": {
+    "text": "神啊，骄傲的人起来攻击我，又有一党强横的人寻索我的命；",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 86:14"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "神啊，骄⁠傲的人起⁠来攻⁠击我，又⁠有一⁠党强横的人寻索我⁠的命；"
+  },
+  "psalms.86.p1.b3": {
+    "text": "主啊，你本为良善，乐意饶恕人，有丰盛的慈爱赐给凡求告你的人。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 86:5"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "主啊，你本为良⁠善，乐⁠意饶⁠恕人，有丰⁠盛的慈⁠爱赐⁠给凡求告你⁠的人。"
+  },
+  "psalms.86.p1.b4": {
+    "text": "求你向我显出恩待我的凭据，叫恨我的人看见便羞愧，因为你—耶和华帮助我，安慰我。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 86:17"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "求你向我显⁠出恩待我⁠的凭⁠据，叫恨我⁠的人看⁠见便羞⁠愧，因⁠为你—耶⁠和⁠华帮⁠助我，安⁠慰我。"
+  }
+}

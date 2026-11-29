@@ -1,0 +1,46 @@
+{
+  "psalms.20.p1.b1": {
+    "text": "愿耶和华在你遭难的日子应允你；愿名为雅各　神的高举你。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 20:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "愿耶⁠和⁠华在你遭⁠难的日⁠子应允你；愿名⁠为雅⁠各　神的高⁠举你。"
+  },
+  "psalms.20.p1.b2": {
+    "text": "我们要因你的救恩夸胜，要奉我们　神的名竖立旌旗。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 20:5"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我⁠们要⁠因你⁠的救恩夸胜，要奉我⁠们　神的名竖立旌⁠旗。"
+  },
+  "psalms.20.p1.b3": {
+    "text": "他们都屈身仆倒，我们却起来，立得正直。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 20:8"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "他⁠们都屈身仆⁠倒，我⁠们却起⁠来，立得正⁠直。"
+  },
+  "psalms.20.p1.b4": {
+    "text": "求耶和华施行拯救；我们呼求的时候，愿王应允我们！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 20:9"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "求耶⁠和⁠华施⁠行拯⁠救；我⁠们呼求的时⁠候，愿王应允我⁠们！"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "psalms.129.p1.b1": {
+    "text": "从我幼年以来，敌人屡次苦害我，却没有胜了我。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 129:2"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "从我幼年⁠以⁠来，敌⁠人屡⁠次苦害我，却⁠没⁠有胜⁠了我。"
+  },
+  "psalms.129.p1.b2": {
+    "text": "……扶犁的在我背上扶犁而耕，耕的犁沟甚长。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 129:3"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "……扶⁠犁的在我背⁠上扶⁠犁而耕，耕的犁沟甚长。"
+  },
+  "psalms.129.p1.b3": {
+    "text": "耶和华是公义的；他砍断了恶人的绳索。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 129:4"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华是公⁠义的；他砍断了恶人⁠的绳⁠索。"
+  },
+  "psalms.129.p1.b4": {
+    "text": "愿他们像房顶上的草，未长成而枯干……",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 129:6"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "愿他⁠们像房⁠顶上的草，未长⁠成而枯⁠干……"
+  }
+}

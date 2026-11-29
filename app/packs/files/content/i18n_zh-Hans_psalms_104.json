@@ -1,0 +1,112 @@
+{
+  "psalms.104.p1.b1": {
+    "text": "我的心哪，你要称颂耶和华！耶和华—我的　神啊，你为至大！……",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 104:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我⁠的心哪，你⁠要称⁠颂耶⁠和⁠华！耶⁠和⁠华—我⁠的　神啊，你为至大！……"
+  },
+  "psalms.104.p1.b2": {
+    "text": "披上亮光，如披外袍，铺张穹苍，如铺幔子，",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 104:2"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "披⁠上亮⁠光，如披外⁠袍，铺张穹⁠苍，如铺幔子，"
+  },
+  "psalms.104.p1.b3": {
+    "text": "你定了界限，使水不能过去，不再转回遮盖地面。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 104:9"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你定了界⁠限，使水不⁠能过⁠去，不⁠再转回遮⁠盖地⁠面。"
+  },
+  "psalms.104.p1.b4": {
+    "text": "耶和华使泉源涌在山谷，流在山间，",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 104:10"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华使泉⁠源涌在山⁠谷，流在山间，"
+  },
+  "psalms.104.p1.b5": {
+    "text": "雀鸟在其上搭窝；至于鹤，松树是它的房屋。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 104:17"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "雀鸟在其上搭窝；至⁠于鹤，松⁠树是它⁠的房⁠屋。"
+  },
+  "psalms.104.p2.b1": {
+    "text": "你安置月亮为定节令；日头自知沉落。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 104:19"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你安⁠置月⁠亮为定节令；日头自⁠知沉⁠落。"
+  },
+  "psalms.104.p2.b2": {
+    "text": "少壮狮子吼叫，要抓食，向　神寻求食物。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 104:21"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "少⁠壮狮⁠子⁠吼叫，要抓食，向　神寻⁠求食⁠物。"
+  },
+  "psalms.104.p2.b3": {
+    "text": "人出去做工，劳碌直到晚上。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 104:23"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "人出⁠去做⁠工，劳⁠碌直⁠到晚⁠上。"
+  },
+  "psalms.104.p2.b4": {
+    "text": "那里有船行走，有你所造的鳄鱼游泳在其中。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 104:26"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "那⁠里有船行⁠走，有你所造的鳄⁠鱼游⁠泳在其⁠中。"
+  },
+  "psalms.104.p2.b5": {
+    "text": "你发出你的灵，它们便受造；你使地面更换为新。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 104:30"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你发⁠出你⁠的灵，它⁠们便受造；你使地⁠面更⁠换为新。"
+  }
+}

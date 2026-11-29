@@ -1,0 +1,46 @@
+{
+  "psalms.12.p1.b1": {
+    "text": "耶和华啊，求你帮助，因虔诚人断绝了；世人中间的忠信人没有了。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 12:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华啊，求你帮⁠助，因虔⁠诚人断⁠绝了；世⁠人中⁠间的忠⁠信人没⁠有了。"
+  },
+  "psalms.12.p1.b2": {
+    "text": "我们必能以舌头得胜；我们的嘴唇是我们自己的，谁能作我们的主呢？",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 12:4"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我⁠们必能以舌⁠头得⁠胜；我⁠们的嘴⁠唇是我⁠们自⁠己的，谁⁠能作我⁠们的主呢？"
+  },
+  "psalms.12.p1.b3": {
+    "text": "因为困苦人的冤屈和贫穷人的叹息，我现在要起来，把他安置在他所切慕的稳妥之地。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 12:5"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "因⁠为困⁠苦人⁠的冤⁠屈和贫⁠穷人⁠的叹⁠息，我现⁠在要起⁠来，把他安⁠置在他⁠所切慕的稳⁠妥之⁠地。"
+  },
+  "psalms.12.p1.b4": {
+    "text": "耶和华的言语是纯净的言语，如同银子在泥炉中炼过七次。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 12:6"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华的言⁠语是纯⁠净的言⁠语，如⁠同银⁠子在泥炉中炼过七⁠次。"
+  }
+}

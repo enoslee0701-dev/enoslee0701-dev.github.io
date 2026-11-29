@@ -1,0 +1,46 @@
+{
+  "psalms.17.p1.b1": {
+    "text": "耶和华啊，求你听闻公义，侧耳听我的呼吁！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 17:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华啊，求你听⁠闻公⁠义，侧⁠耳听⁠我的呼⁠吁！"
+  },
+  "psalms.17.p1.b2": {
+    "text": "他们围困了我们的脚步；他们瞪着眼，要把我们推倒在地。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 17:11"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "他⁠们围⁠困了我⁠们的脚⁠步；他⁠们瞪⁠着眼，要把我⁠们推⁠倒在地。"
+  },
+  "psalms.17.p1.b3": {
+    "text": "求你保护我，如同保护眼中的瞳人；将我隐藏在你翅膀的荫下，",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 17:8"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "求你保⁠护我，如⁠同保⁠护眼⁠中的瞳人；将我隐⁠藏在你翅⁠膀的荫下，"
+  },
+  "psalms.17.p1.b4": {
+    "text": "至于我，我必在义中见你的面；我醒了的时候，得见你的形象就心满意足了。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 17:15"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "至⁠于我，我必在义中见你⁠的面；我醒了的时⁠候，得见你⁠的形⁠象就心满⁠意足了。"
+  }
+}

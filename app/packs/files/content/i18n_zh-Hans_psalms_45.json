@@ -1,0 +1,46 @@
+{
+  "psalms.45.p1.b1": {
+    "text": "我心里涌出美辞；我论到我为王做的事，我的舌头是快手笔。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 45:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我心⁠里涌⁠出美⁠辞；我论到我为王做⁠的事，我⁠的舌⁠头是快⁠手笔。"
+  },
+  "psalms.45.p1.b2": {
+    "text": "大能者啊，愿你腰间佩刀，大有荣耀和威严！为真理、谦卑、公义赫然坐车前往，无不得胜……",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 45:3-4"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "大能者啊，愿你腰间佩⁠刀，大有荣⁠耀和威⁠严！为真⁠理、谦⁠卑、公⁠义赫⁠然坐车前⁠往，无不⁠得胜……"
+  },
+  "psalms.45.p1.b3": {
+    "text": "神啊，你的宝座是永永远远的；你的国权是正直的。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 45:6"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "神啊，你⁠的宝⁠座是永⁠永远⁠远的；你⁠的国权是正⁠直的。"
+  },
+  "psalms.45.p1.b4": {
+    "text": "她要穿锦绣的衣服，被引到王前；随从她的陪伴童女也要被带到你面前。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 45:14"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "她要⁠穿锦⁠绣的衣⁠服，被引到王前；随⁠从她⁠的陪⁠伴童⁠女也⁠要被带⁠到你面⁠前。"
+  }
+}

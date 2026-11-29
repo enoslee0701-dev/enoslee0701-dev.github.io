@@ -1,0 +1,46 @@
+{
+  "psalms.137.p1.b1": {
+    "text": "我们曾在巴比伦的河边坐下，一追想锡安就哭了。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 137:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我⁠们曾⁠在巴⁠比⁠伦的河边坐⁠下，一追⁠想锡安就哭⁠了。"
+  },
+  "psalms.137.p1.b2": {
+    "text": "……给我们唱一首锡安歌吧！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 137:3"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "……给我⁠们唱一⁠首锡安歌吧！"
+  },
+  "psalms.137.p1.b3": {
+    "text": "我们怎能在外邦唱耶和华的歌呢？",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 137:4"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我⁠们怎⁠能在⁠外邦唱耶⁠和⁠华的歌呢？"
+  },
+  "psalms.137.p1.b4": {
+    "text": "耶路撒冷啊，我若忘记你，……",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 137:5"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠路撒⁠冷啊，我若忘⁠记你，……"
+  }
+}

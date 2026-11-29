@@ -1,0 +1,46 @@
+{
+  "psalms.1.p1.b1": {
+    "text": "不从恶人的计谋，……不坐亵慢人的座位，",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 1:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "不从恶人⁠的计⁠谋，……不坐亵慢人⁠的座⁠位，"
+  },
+  "psalms.1.p1.b2": {
+    "text": "他要像一棵树栽在溪水旁，按时候结果子，",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 1:3"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "他⁠要像一⁠棵树栽⁠在溪⁠水旁，按时⁠候结⁠果子，"
+  },
+  "psalms.1.p1.b3": {
+    "text": "叶子也不枯干。凡他所做的尽都顺利。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 1:3"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "叶⁠子也⁠不枯⁠干。凡他⁠所做⁠的尽都顺⁠利。"
+  },
+  "psalms.1.p1.b4": {
+    "text": "恶人并不是这样，乃像糠秕被风吹散。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 1:4"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "恶人并⁠不是这⁠样，乃像糠⁠秕被风吹⁠散。"
+  }
+}

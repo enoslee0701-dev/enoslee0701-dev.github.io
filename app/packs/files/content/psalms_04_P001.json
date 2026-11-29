@@ -1,0 +1,160 @@
+{
+  "id": "PSALMS_04_P001",
+  "book": "psalms",
+  "chapter": 4,
+  "page": 1,
+  "ref": "4:1-8",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "PSALMS_04_P001",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "PSALMS_04_P001_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.2539
+      ]
+    },
+    {
+      "id": "PSALMS_04_P001_F2",
+      "box": [
+        0,
+        0.2565,
+        1,
+        0.2643
+      ]
+    },
+    {
+      "id": "PSALMS_04_P001_F3",
+      "box": [
+        0,
+        0.5241,
+        0.3457,
+        0.4759
+      ]
+    },
+    {
+      "id": "PSALMS_04_P001_F4",
+      "box": [
+        0.3516,
+        0.5241,
+        0.6484,
+        0.4759
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "PSALMS_04_P001_B001",
+      "panel": "PSALMS_04_P001_F1",
+      "order": 1,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.03,
+        0.0076,
+        0.38,
+        0.0431
+      ],
+      "tail": [
+        0.22,
+        0.0761
+      ],
+      "text_key": "psalms.4.p1.b1"
+    },
+    {
+      "id": "PSALMS_04_P001_B002",
+      "panel": "PSALMS_04_P001_F2",
+      "order": 2,
+      "type": "speech",
+      "style": "crowd",
+      "box": [
+        0.03,
+        0.2644,
+        0.42,
+        0.0581
+      ],
+      "tail": [
+        0.24,
+        0.3489
+      ],
+      "text_key": "psalms.4.p1.b2"
+    },
+    {
+      "id": "PSALMS_04_P001_B003",
+      "panel": "PSALMS_04_P001_F2",
+      "order": 3,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.58,
+        0.2644,
+        0.39,
+        0.0528
+      ],
+      "tail": [
+        0.775,
+        0.3436
+      ],
+      "text_key": "psalms.4.p1.b3"
+    },
+    {
+      "id": "PSALMS_04_P001_B004",
+      "panel": "PSALMS_04_P001_F3",
+      "order": 4,
+      "type": "thought",
+      "style": "thought",
+      "box": [
+        0.0104,
+        0.5336,
+        0.2419,
+        0.0713
+      ],
+      "tail": [
+        0.1314,
+        0.6525
+      ],
+      "text_key": "psalms.4.p1.b4"
+    },
+    {
+      "id": "PSALMS_04_P001_B005",
+      "panel": "PSALMS_04_P001_F4",
+      "order": 5,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.7082,
+        0.5384,
+        0.2723,
+        0.0856
+      ],
+      "tail": null,
+      "text_key": "psalms.4.p1.b5"
+    },
+    {
+      "id": "PSALMS_04_P001_B006",
+      "panel": "PSALMS_04_P001_F4",
+      "order": 6,
+      "type": "thought",
+      "style": "thought",
+      "box": [
+        0.3711,
+        0.9143,
+        0.3112,
+        0.0713
+      ],
+      "tail": [
+        0.5267,
+        1
+      ],
+      "text_key": "psalms.4.p1.b6"
+    }
+  ]
+}

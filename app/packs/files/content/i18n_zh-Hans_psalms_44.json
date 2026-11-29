@@ -1,0 +1,46 @@
+{
+  "psalms.44.p1.b1": {
+    "text": "神啊，你在古时，我们列祖的日子所行的事，我们亲耳听见了……",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 44:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "神啊，你⁠在古⁠时，我⁠们列祖的日⁠子所行的事，我⁠们亲⁠耳听⁠见⁠了……"
+  },
+  "psalms.44.p1.b2": {
+    "text": "因为他们不是靠自己的刀剑得地土，也不是靠自己的膀臂得胜，乃是靠你的右手、你的膀臂，和你脸上的亮光……",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 44:3"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "因⁠为他⁠们不⁠是靠⁠自⁠己的刀剑得地土，也⁠不⁠是靠⁠自⁠己的膀⁠臂得⁠胜，乃⁠是靠你⁠的右⁠手、你⁠的膀⁠臂，和你脸上的亮⁠光……"
+  },
+  "psalms.44.p1.b3": {
+    "text": "我们为你的缘故终日被杀；人看我们如将宰的羊。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 44:22"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我⁠们为你⁠的缘⁠故终⁠日被杀；人看我⁠们如将宰的羊。"
+  },
+  "psalms.44.p1.b4": {
+    "text": "主啊，求你睡醒，为何尽睡呢？求你兴起……",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 44:23"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "主啊，求你睡⁠醒，为⁠何尽睡呢？求你兴⁠起……"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "psalms.141.p1.b1": {
+    "text": "耶和华啊，我曾求告你，求你快快临到我这里！……",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 141:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华啊，我曾求告你，求你快⁠快临⁠到我这⁠里！……"
+  },
+  "psalms.141.p1.b2": {
+    "text": "愿我的祷告如香陈列在你面前！……",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 141:2"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "愿我⁠的祷⁠告如香陈⁠列在你面⁠前！……"
+  },
+  "psalms.141.p1.b3": {
+    "text": "耶和华啊，求你禁止我的口，把守我的嘴！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 141:3"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华啊，求你禁⁠止我⁠的口，把⁠守我⁠的嘴！"
+  },
+  "psalms.141.p1.b4": {
+    "text": "愿恶人落在自己的网里，我却得以逃脱。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 141:10"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "愿恶人落⁠在自⁠己的网里，我却得⁠以逃⁠脱。"
+  }
+}

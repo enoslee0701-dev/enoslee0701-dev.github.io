@@ -1,0 +1,46 @@
+{
+  "psalms.38.p1.b1": {
+    "text": "我的罪孽高过我的头，如同重担叫我担当不起。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 38:4"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我⁠的罪⁠孽高⁠过我⁠的头，如⁠同重⁠担叫我担⁠当不⁠起。"
+  },
+  "psalms.38.p1.b2": {
+    "text": "我的良朋密友因我的灾病都躲在旁边站着；我的亲戚本家也远远地站立。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 38:11"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我⁠的良⁠朋密⁠友因我⁠的灾病都躲⁠在旁⁠边站着；我⁠的亲⁠戚本⁠家也远⁠远地站⁠立。"
+  },
+  "psalms.38.p1.b3": {
+    "text": "但我如聋子不听，像哑巴不开口。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 38:13"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "但我如聋子不听，像哑⁠巴不开⁠口。"
+  },
+  "psalms.38.p1.b4": {
+    "text": "耶和华啊，求你不要撇弃我！我的　神啊，求你不要远离我！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 38:21"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华啊，求你不⁠要撇⁠弃我！我⁠的　神啊，求你不⁠要远⁠离我！"
+  }
+}

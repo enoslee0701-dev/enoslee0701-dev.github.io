@@ -1,0 +1,57 @@
+{
+  "psalms.118.p1.b1": {
+    "text": "你们要称谢耶和华，因他本为善；他的慈爱永远长存！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 118:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你⁠们要称谢耶⁠和⁠华，因他本为善；他⁠的慈⁠爱永⁠远长⁠存！"
+  },
+  "psalms.118.p1.b2": {
+    "text": "他们如同蜂子围绕我，好像烧荆棘的火，必被熄灭；……",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 118:12"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "他⁠们如⁠同蜂子围⁠绕我，好⁠像烧荆⁠棘的火，必被熄⁠灭；……"
+  },
+  "psalms.118.p1.b3": {
+    "text": "给我敞开义门；我要进去称谢耶和华！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 118:19"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "给我敞⁠开义门；我⁠要进⁠去称谢耶⁠和⁠华！"
+  },
+  "psalms.118.p1.b4": {
+    "text": "匠人所弃的石头已成了房角的头块石头。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 118:22"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "匠⁠人所弃的石⁠头已成⁠了房角的头块石⁠头。"
+  },
+  "psalms.118.p1.b5": {
+    "text": "这是耶和华所定的日子，我们在其中要高兴欢喜！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 118:24"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "这是耶⁠和⁠华所⁠定的日⁠子，我⁠们在其⁠中要高⁠兴欢⁠喜！"
+  }
+}

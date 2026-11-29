@@ -1,0 +1,46 @@
+{
+  "psalms.64.p1.b1": {
+    "text": "神啊，我哀叹的时候，求你听我的声音！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 64:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "神啊，我哀⁠叹的时⁠候，求你听⁠我的声⁠音！"
+  },
+  "psalms.64.p1.b2": {
+    "text": "他们磨舌如刀，发出苦毒的言语，好像比准了的箭，……",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 64:3"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "他⁠们磨舌如刀，发⁠出苦毒的言⁠语，好⁠像比准了的箭，……"
+  },
+  "psalms.64.p1.b3": {
+    "text": "但　神要射他们；他们忽然被箭射伤。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 64:7"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "但　神要射他⁠们；他⁠们忽⁠然被箭射伤。"
+  },
+  "psalms.64.p1.b4": {
+    "text": "义人必因耶和华欢喜，并要投靠他；……",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 64:10"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "义人必因耶⁠和⁠华欢⁠喜，并要投⁠靠他；……"
+  }
+}

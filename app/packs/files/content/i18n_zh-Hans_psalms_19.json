@@ -1,0 +1,46 @@
+{
+  "psalms.19.p1.b1": {
+    "text": "诸天述说　神的荣耀；穹苍传扬他的手段。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 19:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "诸天述说　神的荣⁠耀；穹⁠苍传⁠扬他⁠的手⁠段。"
+  },
+  "psalms.19.p1.b2": {
+    "text": "无言无语，也无声音可听。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 19:3"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "无言无语，也无声⁠音可⁠听。"
+  },
+  "psalms.19.p1.b3": {
+    "text": "太阳如同新郎出洞房，又如勇士欢然奔路。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 19:5"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "太⁠阳如⁠同新⁠郎出洞⁠房，又如勇⁠士欢然奔路。"
+  },
+  "psalms.19.p1.b4": {
+    "text": "……比蜜甘甜，且比蜂房下滴的蜜甘甜。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 19:10"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "……比蜜甘⁠甜，且比蜂⁠房下滴的蜜甘⁠甜。"
+  }
+}

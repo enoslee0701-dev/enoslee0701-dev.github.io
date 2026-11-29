@@ -1,0 +1,124 @@
+{
+  "id": "PSALMS_119_P001",
+  "book": "psalms",
+  "chapter": 119,
+  "page": 1,
+  "ref": "119:1-16",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "PSALMS_119_P001",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "PSALMS_119_P001_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.3275
+      ]
+    },
+    {
+      "id": "PSALMS_119_P001_F2",
+      "box": [
+        0,
+        0.332,
+        0.5361,
+        0.3457
+      ]
+    },
+    {
+      "id": "PSALMS_119_P001_F3",
+      "box": [
+        0.5439,
+        0.332,
+        0.4561,
+        0.3457
+      ]
+    },
+    {
+      "id": "PSALMS_119_P001_F4",
+      "box": [
+        0,
+        0.6816,
+        1,
+        0.3184
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "PSALMS_119_P001_B001",
+      "panel": "PSALMS_119_P001_F1",
+      "order": 1,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.03,
+        0.0131,
+        0.4,
+        0.0917
+      ],
+      "tail": null,
+      "text_key": "psalms.119.p1.b1"
+    },
+    {
+      "id": "PSALMS_119_P001_B002",
+      "panel": "PSALMS_119_P001_F2",
+      "order": 2,
+      "type": "thought",
+      "style": "thought",
+      "box": [
+        0.0161,
+        0.3389,
+        0.268,
+        0.0622
+      ],
+      "tail": [
+        0.1501,
+        0.4357
+      ],
+      "text_key": "psalms.119.p1.b2"
+    },
+    {
+      "id": "PSALMS_119_P001_B003",
+      "panel": "PSALMS_119_P001_F3",
+      "order": 3,
+      "type": "speech",
+      "style": "whisper",
+      "box": [
+        0.5667,
+        0.6155,
+        0.4104,
+        0.0553
+      ],
+      "tail": [
+        0.7719,
+        0.6777
+      ],
+      "text_key": "psalms.119.p1.b3"
+    },
+    {
+      "id": "PSALMS_119_P001_B004",
+      "panel": "PSALMS_119_P001_F4",
+      "order": 4,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.6,
+        0.6912,
+        0.38,
+        0.0541
+      ],
+      "tail": [
+        0.79,
+        0.7771
+      ],
+      "text_key": "psalms.119.p1.b4"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "PSALMS_141_P001",
+  "book": "psalms",
+  "chapter": 141,
+  "page": 1,
+  "ref": "141:1-10",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "PSALMS_141_P001",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "PSALMS_141_P001_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.2129
+      ]
+    },
+    {
+      "id": "PSALMS_141_P001_F2",
+      "box": [
+        0,
+        0.2161,
+        1,
+        0.4279
+      ]
+    },
+    {
+      "id": "PSALMS_141_P001_F3",
+      "box": [
+        0,
+        0.6476,
+        0.5125,
+        0.3524
+      ]
+    },
+    {
+      "id": "PSALMS_141_P001_F4",
+      "box": [
+        0.5225,
+        0.6476,
+        0.4775,
+        0.3524
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "PSALMS_141_P001_B001",
+      "panel": "PSALMS_141_P001_F1",
+      "order": 1,
+      "type": "speech",
+      "style": "shout",
+      "box": [
+        0.55,
+        0.0085,
+        0.42,
+        0.0596
+      ],
+      "tail": [
+        0.76,
+        0.0894
+      ],
+      "text_key": "psalms.141.p1.b1"
+    },
+    {
+      "id": "PSALMS_141_P001_B002",
+      "panel": "PSALMS_141_P001_F2",
+      "order": 2,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.03,
+        0.2332,
+        0.38,
+        0.0941
+      ],
+      "tail": [
+        0.22,
+        0.3701
+      ],
+      "text_key": "psalms.141.p1.b2"
+    },
+    {
+      "id": "PSALMS_141_P001_B003",
+      "panel": "PSALMS_141_P001_F3",
+      "order": 3,
+      "type": "speech",
+      "style": "whisper",
+      "box": [
+        0.0154,
+        0.9295,
+        0.2818,
+        0.0599
+      ],
+      "tail": [
+        0.1563,
+        1
+      ],
+      "text_key": "psalms.141.p1.b3"
+    },
+    {
+      "id": "PSALMS_141_P001_B004",
+      "panel": "PSALMS_141_P001_F4",
+      "order": 4,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.5368,
+        0.6582,
+        0.2769,
+        0.0704
+      ],
+      "tail": null,
+      "text_key": "psalms.141.p1.b4"
+    }
+  ]
+}

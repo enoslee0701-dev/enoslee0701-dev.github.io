@@ -1,0 +1,46 @@
+{
+  "psalms.13.p1.b1": {
+    "text": "耶和华啊，你忘记我要到几时呢？要到永远吗？",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 13:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华啊，你忘⁠记我⁠要到几⁠时呢？要⁠到永⁠远吗？"
+  },
+  "psalms.13.p1.b2": {
+    "text": "我心里筹算，终日愁苦，要到几时呢？",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 13:2"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我心⁠里筹⁠算，终⁠日愁⁠苦，要⁠到几⁠时呢？"
+  },
+  "psalms.13.p1.b3": {
+    "text": "耶和华—我的　神啊，求你看顾我，应允我！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 13:3"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华—我⁠的　神啊，求你看⁠顾我，应允我！"
+  },
+  "psalms.13.p1.b4": {
+    "text": "但我倚靠你的慈爱；我的心因你的救恩快乐。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 13:5"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "但我倚⁠靠你⁠的慈⁠爱；我⁠的心因你⁠的救恩快⁠乐。"
+  }
+}

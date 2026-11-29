@@ -1,0 +1,46 @@
+{
+  "psalms.26.p1.b1": {
+    "text": "耶和华啊，求你为我伸冤，因我向来行事纯全；我又倚靠耶和华，并不摇动。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 26:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华啊，求你为⁠我伸⁠冤，因我向⁠来行⁠事纯全；我⁠又倚⁠靠耶⁠和⁠华，并⁠不摇⁠动。"
+  },
+  "psalms.26.p1.b2": {
+    "text": "耶和华啊，求你察看我，试验我，熬炼我的肺腑心肠。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 26:2"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华啊，求你察⁠看我，试⁠验我，熬⁠炼我⁠的肺⁠腑心⁠肠。"
+  },
+  "psalms.26.p1.b3": {
+    "text": "耶和华啊，我要洗手表明无辜，才环绕你的祭坛；",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 26:6"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华啊，我⁠要洗⁠手表⁠明无⁠辜，才环⁠绕你⁠的祭⁠坛；"
+  },
+  "psalms.26.p1.b4": {
+    "text": "我的脚站在平坦地方；在众会中我要称颂耶和华！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 26:12"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我⁠的脚站⁠在平⁠坦地⁠方；在众会中我⁠要称⁠颂耶⁠和⁠华！"
+  }
+}

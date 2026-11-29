@@ -1,0 +1,127 @@
+{
+  "id": "PSALMS_35_P001",
+  "book": "psalms",
+  "chapter": 35,
+  "page": 1,
+  "ref": "35:1-16",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "PSALMS_35_P001",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "PSALMS_35_P001_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.2839
+      ]
+    },
+    {
+      "id": "PSALMS_35_P001_F2",
+      "box": [
+        0,
+        0.2884,
+        0.4561,
+        0.4733
+      ]
+    },
+    {
+      "id": "PSALMS_35_P001_F3",
+      "box": [
+        0.4639,
+        0.2884,
+        0.5361,
+        0.4733
+      ]
+    },
+    {
+      "id": "PSALMS_35_P001_F4",
+      "box": [
+        0,
+        0.7663,
+        1,
+        0.2337
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "PSALMS_35_P001_B001",
+      "panel": "PSALMS_35_P001_F1",
+      "order": 1,
+      "type": "speech",
+      "style": "tremble",
+      "box": [
+        0.52,
+        0.0028,
+        0.22,
+        0.0397
+      ],
+      "tail": [
+        0.63,
+        0.0709
+      ],
+      "text_key": "psalms.35.p1.b1"
+    },
+    {
+      "id": "PSALMS_35_P001_B002",
+      "panel": "PSALMS_35_P001_F2",
+      "order": 2,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.0228,
+        0.3026,
+        0.4104,
+        0.0709
+      ],
+      "tail": [
+        0.228,
+        0.4208
+      ],
+      "text_key": "psalms.35.p1.b2"
+    },
+    {
+      "id": "PSALMS_35_P001_B003",
+      "panel": "PSALMS_35_P001_F3",
+      "order": 3,
+      "type": "speech",
+      "style": "shout",
+      "box": [
+        0.4907,
+        0.6576,
+        0.4824,
+        0.0899
+      ],
+      "tail": [
+        0.7319,
+        0.7617
+      ],
+      "text_key": "psalms.35.p1.b3"
+    },
+    {
+      "id": "PSALMS_35_P001_B004",
+      "panel": "PSALMS_35_P001_F4",
+      "order": 4,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.03,
+        0.9112,
+        0.4,
+        0.0747
+      ],
+      "tail": [
+        0.23,
+        1
+      ],
+      "text_key": "psalms.35.p1.b4"
+    }
+  ]
+}

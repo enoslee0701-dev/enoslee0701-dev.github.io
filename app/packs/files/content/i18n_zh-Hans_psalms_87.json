@@ -1,0 +1,46 @@
+{
+  "psalms.87.p1.b1": {
+    "text": "耶和华所立的根基在圣山上。他爱锡安的门，胜于爱雅各一切的住处。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 87:1-2"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华所立的根⁠基在圣山⁠上。他爱锡安的门，胜于爱雅⁠各一⁠切的住⁠处。"
+  },
+  "psalms.87.p1.b2": {
+    "text": "……看哪，非利士和泰尔并古实人，个个生在那里。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 87:4"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "……看哪，非利士和泰尔并古实人，个⁠个生在那⁠里。"
+  },
+  "psalms.87.p1.b3": {
+    "text": "当耶和华记录万民的时候，他要点出这一个生在那里。（细拉）",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 87:6"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "当耶⁠和⁠华记⁠录万⁠民的时⁠候，他要⁠点出这一⁠个生在那⁠里。（细拉）"
+  },
+  "psalms.87.p1.b4": {
+    "text": "神的城啊，有荣耀的事乃指着你说的。（细拉）",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 87:3"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "神的城啊，有荣⁠耀的事乃指着你说⁠的。（细拉）"
+  }
+}

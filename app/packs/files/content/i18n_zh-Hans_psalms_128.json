@@ -1,0 +1,46 @@
+{
+  "psalms.128.p1.b1": {
+    "text": "凡敬畏耶和华、遵行他道的人便为有福！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 128:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "凡敬⁠畏耶⁠和⁠华、遵⁠行他道的人便为有⁠福！"
+  },
+  "psalms.128.p1.b2": {
+    "text": "你妻子在你的内室，好像多结果子的葡萄树；你儿女围绕你的桌子，好像橄榄栽子。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 128:3"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你妻⁠子在你⁠的内室，好⁠像多结⁠果子的葡⁠萄⁠树；你儿⁠女围⁠绕你⁠的桌⁠子，好⁠像橄⁠榄栽子。"
+  },
+  "psalms.128.p1.b3": {
+    "text": "你要吃劳碌得来的；你要享福，事情顺利。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 128:2"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你⁠要吃劳⁠碌得来的；你⁠要享⁠福，事⁠情顺⁠利。"
+  },
+  "psalms.128.p1.b4": {
+    "text": "愿你看见你儿女的儿女！愿平安归于以色列！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 128:6"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "愿你看⁠见你儿⁠女的儿⁠女！愿平⁠安归⁠于以⁠色⁠列！"
+  }
+}

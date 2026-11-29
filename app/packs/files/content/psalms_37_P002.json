@@ -1,0 +1,127 @@
+{
+  "id": "PSALMS_37_P002",
+  "book": "psalms",
+  "chapter": 37,
+  "page": 2,
+  "ref": "37:21-40",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "PSALMS_37_P002",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "PSALMS_37_P002_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.2637
+      ]
+    },
+    {
+      "id": "PSALMS_37_P002_F2",
+      "box": [
+        0,
+        0.2682,
+        1,
+        0.3952
+      ]
+    },
+    {
+      "id": "PSALMS_37_P002_F3",
+      "box": [
+        0,
+        0.6673,
+        0.4932,
+        0.3327
+      ]
+    },
+    {
+      "id": "PSALMS_37_P002_F4",
+      "box": [
+        0.501,
+        0.6673,
+        0.499,
+        0.3327
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "PSALMS_37_P002_B001",
+      "panel": "PSALMS_37_P002_F1",
+      "order": 1,
+      "type": "speech",
+      "style": "tremble",
+      "box": [
+        0.02,
+        0.0079,
+        0.4,
+        0.0791
+      ],
+      "tail": [
+        0.22,
+        0.1134
+      ],
+      "text_key": "psalms.37.p2.b1"
+    },
+    {
+      "id": "PSALMS_37_P002_B002",
+      "panel": "PSALMS_37_P002_F2",
+      "order": 2,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.58,
+        0.2801,
+        0.4,
+        0.0513
+      ],
+      "tail": [
+        0.78,
+        0.3709
+      ],
+      "text_key": "psalms.37.p2.b2"
+    },
+    {
+      "id": "PSALMS_37_P002_B003",
+      "panel": "PSALMS_37_P002_F3",
+      "order": 3,
+      "type": "thought",
+      "style": "thought",
+      "box": [
+        0.0247,
+        0.6773,
+        0.4438,
+        0.0731
+      ],
+      "tail": [
+        0.2466,
+        0.7837
+      ],
+      "text_key": "psalms.37.p2.b3"
+    },
+    {
+      "id": "PSALMS_37_P002_B004",
+      "panel": "PSALMS_37_P002_F4",
+      "order": 4,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.526,
+        0.6773,
+        0.4491,
+        0.0665
+      ],
+      "tail": [
+        0.7506,
+        0.7771
+      ],
+      "text_key": "psalms.37.p2.b4"
+    }
+  ]
+}

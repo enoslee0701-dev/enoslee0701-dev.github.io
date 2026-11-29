@@ -1,0 +1,46 @@
+{
+  "psalms.57.p1.b1": {
+    "text": "神啊，求你怜悯我，怜悯我！因为我的心投靠你。我要投靠在你翅膀的荫下，等到灾害过去。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 57:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "神啊，求你怜⁠悯我，怜⁠悯我！因⁠为我⁠的心投⁠靠你。我⁠要投⁠靠在你翅⁠膀的荫下，等⁠到灾⁠害过⁠去。"
+  },
+  "psalms.57.p1.b2": {
+    "text": "我的性命在狮子中间；我躺卧在性如烈火的世人当中。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 57:4"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我⁠的性⁠命在狮⁠子中⁠间；我躺卧⁠在性⁠如烈⁠火的世⁠人当⁠中。"
+  },
+  "psalms.57.p1.b3": {
+    "text": "神啊，我心坚定，我心坚定；我要唱诗，我要歌颂！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 57:7"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "神啊，我心坚⁠定，我心坚⁠定；我⁠要唱诗，我⁠要歌⁠颂！"
+  },
+  "psalms.57.p1.b4": {
+    "text": "神啊，愿你崇高过于诸天！愿你的荣耀高过全地！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 57:11"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "神啊，愿你崇⁠高过⁠于诸天！愿你⁠的荣⁠耀高⁠过全地！"
+  }
+}

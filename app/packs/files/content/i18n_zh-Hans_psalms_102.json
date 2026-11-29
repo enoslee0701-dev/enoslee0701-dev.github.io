@@ -1,0 +1,68 @@
+{
+  "psalms.102.p1.b1": {
+    "text": "耶和华啊，求你听我的祷告，容我的呼求达到你面前！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 102:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华啊，求你听⁠我的祷⁠告，容我⁠的呼求达⁠到你面⁠前！"
+  },
+  "psalms.102.p1.b2": {
+    "text": "因为，我的年日如烟云消灭；我的骨头如火把烧着。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 102:3"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "因⁠为，我⁠的年日如烟⁠云消⁠灭；我⁠的骨⁠头如火⁠把烧着。"
+  },
+  "psalms.102.p1.b3": {
+    "text": "我警醒不睡；我像房顶上孤单的麻雀。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 102:7"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我警⁠醒不睡；我⁠像房⁠顶上孤⁠单的麻⁠雀。"
+  },
+  "psalms.102.p1.b4": {
+    "text": "我的年日如日影偏斜；我也如草枯干。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 102:11"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我⁠的年日如日影偏⁠斜；我⁠也如草枯⁠干。"
+  },
+  "psalms.102.p1.b5": {
+    "text": "天地都要灭没，你却要长存；天地都要如外衣渐渐旧了。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 102:26"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "天⁠地都⁠要灭没，你却⁠要长⁠存；天⁠地都⁠要如外⁠衣渐⁠渐旧了。"
+  },
+  "psalms.102.p1.b6": {
+    "text": "惟有你永不改变；你的年数没有穷尽。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 102:27"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "惟⁠有你永⁠不改⁠变；你⁠的年⁠数没⁠有穷⁠尽。"
+  }
+}

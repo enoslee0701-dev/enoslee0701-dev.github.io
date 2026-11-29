@@ -1,0 +1,46 @@
+{
+  "psalms.58.p1.b1": {
+    "text": "世人哪，你们默然不语，真合公义吗？施行审判，岂按正直吗？",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 58:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "世⁠人哪，你⁠们默⁠然不⁠语，真合公⁠义吗？施⁠行审⁠判，岂按正⁠直吗？"
+  },
+  "psalms.58.p1.b2": {
+    "text": "他们好像塞耳的聋虺，不听行法术的声音……",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 58:4-5"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "他⁠们好⁠像塞耳的聋虺，不听行法⁠术的声⁠音……"
+  },
+  "psalms.58.p1.b3": {
+    "text": "你们用荆棘烧火，锅还未热，他要用旋风把青的和烧着的一齐刮去。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 58:9"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你⁠们用荆⁠棘烧火，锅还未热，他要⁠用旋⁠风把青的和烧着的一⁠齐刮⁠去。"
+  },
+  "psalms.58.p1.b4": {
+    "text": "因此，人必说：义人诚然有善报；在地上果有施行判断的　神！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 58:11"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "因⁠此，人必说：义人诚然有善⁠报；在地⁠上果有施⁠行判⁠断的　神！"
+  }
+}

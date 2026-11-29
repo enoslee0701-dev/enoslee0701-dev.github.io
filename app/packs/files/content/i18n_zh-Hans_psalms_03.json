@@ -1,0 +1,57 @@
+{
+  "psalms.3.p1.b1": {
+    "text": "耶和华啊，我的敌人何其加增；有许多人起来攻击我。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 3:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华啊，我⁠的敌⁠人何⁠其加⁠增；有许⁠多人起⁠来攻⁠击我。"
+  },
+  "psalms.3.p1.b2": {
+    "text": "他得不着　神的帮助。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 3:2"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "他得不⁠着　神的帮⁠助。"
+  },
+  "psalms.3.p1.b3": {
+    "text": "但你—耶和华是我四围的盾牌，",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 3:3"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "但你—耶⁠和⁠华是我四围的盾⁠牌，"
+  },
+  "psalms.3.p1.b4": {
+    "text": "我躺下睡觉，我醒着，耶和华都保佑我。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 3:5"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我躺⁠下睡⁠觉，我醒⁠着，耶⁠和⁠华都保⁠佑我。"
+  },
+  "psalms.3.p1.b5": {
+    "text": "救恩属乎耶和华；",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 3:8"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "救恩属乎耶⁠和⁠华；"
+  }
+}

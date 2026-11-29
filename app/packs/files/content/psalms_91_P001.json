@@ -1,0 +1,115 @@
+{
+  "id": "PSALMS_91_P001",
+  "book": "psalms",
+  "chapter": 91,
+  "page": 1,
+  "ref": "91:1-8",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "PSALMS_91_P001",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "PSALMS_91_P001_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.276
+      ]
+    },
+    {
+      "id": "PSALMS_91_P001_F2",
+      "box": [
+        0,
+        0.2799,
+        0.373,
+        0.3574
+      ]
+    },
+    {
+      "id": "PSALMS_91_P001_F3",
+      "box": [
+        0.3789,
+        0.2799,
+        0.6211,
+        0.7201
+      ]
+    },
+    {
+      "id": "PSALMS_91_P001_F4",
+      "box": [
+        0,
+        0.6413,
+        0.373,
+        0.3587
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "PSALMS_91_P001_B001",
+      "panel": "PSALMS_91_P001_F1",
+      "order": 1,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.02,
+        0.011,
+        0.42,
+        0.0717
+      ],
+      "tail": null,
+      "text_key": "psalms.91.p1.b1"
+    },
+    {
+      "id": "PSALMS_91_P001_B002",
+      "panel": "PSALMS_91_P001_F2",
+      "order": 2,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.0149,
+        0.5301,
+        0.3431,
+        0.0964
+      ],
+      "tail": null,
+      "text_key": "psalms.91.p1.b2"
+    },
+    {
+      "id": "PSALMS_91_P001_B003",
+      "panel": "PSALMS_91_P001_F3",
+      "order": 3,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.41,
+        0.856,
+        0.5589,
+        0.1224
+      ],
+      "tail": null,
+      "text_key": "psalms.91.p1.b3"
+    },
+    {
+      "id": "PSALMS_91_P001_B004",
+      "panel": "PSALMS_91_P001_F4",
+      "order": 4,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.0149,
+        0.6521,
+        0.3431,
+        0.0932
+      ],
+      "tail": null,
+      "text_key": "psalms.91.p1.b4"
+    }
+  ]
+}
