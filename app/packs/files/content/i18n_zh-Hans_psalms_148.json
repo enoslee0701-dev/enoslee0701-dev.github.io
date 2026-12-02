@@ -1,0 +1,46 @@
+{
+  "psalms.148.p1.b1": {
+    "text": "日头月亮，你们要赞美他！放光的星宿，你们都要赞美他！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 148:3"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "日头月⁠亮，你⁠们要赞⁠美他！放⁠光的星⁠宿，你⁠们都⁠要赞⁠美他！"
+  },
+  "psalms.148.p1.b2": {
+    "text": "所有在地上的，大鱼和一切深洋，",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 148:7"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "所⁠有在地⁠上的，大鱼和一⁠切深洋，"
+  },
+  "psalms.148.p1.b3": {
+    "text": "少年人和处女，老年人和孩童，都当赞美耶和华！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 148:12"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "少⁠年人和处⁠女，老⁠年⁠人和孩⁠童，都当赞⁠美耶⁠和⁠华！"
+  },
+  "psalms.148.p1.b4": {
+    "text": "愿这些都赞美耶和华的名！因为独有他的名被尊崇；他的荣耀在天地之上。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 148:13"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "愿这⁠些都赞⁠美耶⁠和⁠华的名！因⁠为独有他⁠的名被尊⁠崇；他⁠的荣⁠耀在天⁠地之⁠上。"
+  }
+}

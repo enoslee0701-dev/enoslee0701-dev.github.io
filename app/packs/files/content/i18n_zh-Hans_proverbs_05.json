@@ -1,0 +1,46 @@
+{
+  "proverbs.5.p1.b1": {
+    "text": "你所行的道要离她远，不可就近她的房门，……",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 5:8"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你所行的道要离她远，不⁠可就⁠近她⁠的房⁠门，……"
+  },
+  "proverbs.5.p1.b2": {
+    "text": "你要喝自己池中的水，饮自己井里的活水。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 5:15"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你⁠要喝自⁠己池中⁠的水，饮自⁠己井里的活⁠水。"
+  },
+  "proverbs.5.p1.b3": {
+    "text": "要使你的泉源蒙福；要喜悦你幼年所娶的妻。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 5:18"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "要使你⁠的泉⁠源蒙福；要喜⁠悦你幼⁠年所娶的妻。"
+  },
+  "proverbs.5.p1.b4": {
+    "text": "恶人必被自己的罪孽捉住；他必被自己的罪恶如绳索缠绕。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 5:22"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "恶人必被自⁠己的罪⁠孽捉⁠住；他必被自⁠己的罪⁠恶如绳⁠索缠⁠绕。"
+  }
+}

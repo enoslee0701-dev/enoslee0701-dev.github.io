@@ -1,0 +1,181 @@
+{
+  "id": "SONGOFSONGS_02_P002",
+  "book": "songofsongs",
+  "chapter": 2,
+  "page": 2,
+  "ref": "2:8-17",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "SONGOFSONGS_02_P002",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "SONGOFSONGS_02_P002_F1",
+      "box": [
+        0,
+        0,
+        0.4961,
+        0.2845
+      ]
+    },
+    {
+      "id": "SONGOFSONGS_02_P002_F2",
+      "box": [
+        0.5049,
+        0,
+        0.4951,
+        0.2845
+      ]
+    },
+    {
+      "id": "SONGOFSONGS_02_P002_F3",
+      "box": [
+        0,
+        0.2897,
+        1,
+        0.3867
+      ]
+    },
+    {
+      "id": "SONGOFSONGS_02_P002_F4",
+      "box": [
+        0,
+        0.6816,
+        0.2754,
+        0.3184
+      ]
+    },
+    {
+      "id": "SONGOFSONGS_02_P002_F5",
+      "box": [
+        0.2852,
+        0.6816,
+        0.3115,
+        0.3184
+      ]
+    },
+    {
+      "id": "SONGOFSONGS_02_P002_F6",
+      "box": [
+        0.6045,
+        0.6816,
+        0.3955,
+        0.3184
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "SONGOFSONGS_02_P002_B001",
+      "panel": "SONGOFSONGS_02_P002_F1",
+      "order": 1,
+      "type": "speech",
+      "style": "offpanel",
+      "box": [
+        0.1488,
+        0.2219,
+        0.3274,
+        0.0569
+      ],
+      "tail": [
+        0.3125,
+        0.2845
+      ],
+      "text_key": "songofsongs.2.p2.b1"
+    },
+    {
+      "id": "SONGOFSONGS_02_P002_B002",
+      "panel": "SONGOFSONGS_02_P002_F3",
+      "order": 2,
+      "type": "speech",
+      "style": "shout",
+      "box": [
+        0.03,
+        0.3052,
+        0.46,
+        0.0773
+      ],
+      "tail": [
+        0.26,
+        0.4212
+      ],
+      "text_key": "songofsongs.2.p2.b2"
+    },
+    {
+      "id": "SONGOFSONGS_02_P002_B003",
+      "panel": "SONGOFSONGS_02_P002_F4",
+      "order": 3,
+      "type": "speech",
+      "style": "offpanel",
+      "box": [
+        0.0138,
+        0.6943,
+        0.2478,
+        0.0955
+      ],
+      "tail": [
+        0.1377,
+        0.8216
+      ],
+      "text_key": "songofsongs.2.p2.b3"
+    },
+    {
+      "id": "SONGOFSONGS_02_P002_B004",
+      "panel": "SONGOFSONGS_02_P002_F5",
+      "order": 4,
+      "type": "speech",
+      "style": "offpanel",
+      "box": [
+        0.3008,
+        0.6912,
+        0.2803,
+        0.0636
+      ],
+      "tail": [
+        0.441,
+        0.7866
+      ],
+      "text_key": "songofsongs.2.p2.b4"
+    },
+    {
+      "id": "SONGOFSONGS_02_P002_B005",
+      "panel": "SONGOFSONGS_02_P002_F6",
+      "order": 5,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.6203,
+        0.6943,
+        0.3638,
+        0.0636
+      ],
+      "tail": [
+        0.8022,
+        0.7897
+      ],
+      "text_key": "songofsongs.2.p2.b5"
+    },
+    {
+      "id": "SONGOFSONGS_02_P002_B006",
+      "panel": "SONGOFSONGS_02_P002_F6",
+      "order": 6,
+      "type": "speech",
+      "style": "whisper",
+      "box": [
+        0.6203,
+        0.7676,
+        0.2373,
+        0.0636
+      ],
+      "tail": [
+        0.739,
+        0.863
+      ],
+      "text_key": "songofsongs.2.p2.b6"
+    }
+  ]
+}

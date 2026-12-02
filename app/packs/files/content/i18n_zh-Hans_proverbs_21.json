@@ -1,0 +1,46 @@
+{
+  "proverbs.21.p1.b1": {
+    "text": "王的心在耶和华手中，好像陇沟的水随意流转。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 21:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "王的心在耶⁠和⁠华手⁠中，好⁠像陇沟的水随⁠意流转。"
+  },
+  "proverbs.21.p1.b2": {
+    "text": "宁可住在房顶的角上，不在宽阔的房屋与争吵的妇人同住。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 21:9"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "宁⁠可住⁠在房⁠顶的角上，不⁠在宽⁠阔的房⁠屋与争⁠吵的妇⁠人同住。"
+  },
+  "proverbs.21.p1.b3": {
+    "text": "塞耳不听穷人哀求的，他将来呼吁也不蒙应允。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 21:13"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "塞耳不听穷⁠人哀⁠求的，他将⁠来呼⁠吁也⁠不蒙应允。"
+  },
+  "proverbs.21.p1.b4": {
+    "text": "马是为打仗之日预备的；得胜乃在乎耶和华。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 21:31"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "马是为打⁠仗之日预⁠备的；得⁠胜乃在⁠乎耶⁠和⁠华。"
+  }
+}

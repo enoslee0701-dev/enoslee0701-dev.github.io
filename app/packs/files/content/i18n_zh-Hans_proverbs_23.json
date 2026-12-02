@@ -1,0 +1,90 @@
+{
+  "proverbs.23.p1.b1": {
+    "text": "你若与官长坐席，要留意在你面前的是谁。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 23:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你若与官长坐⁠席，要留⁠意在你面⁠前的⁠是谁。"
+  },
+  "proverbs.23.p1.b2": {
+    "text": "……必长翅膀，如鹰向天飞去。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 23:5"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "……必长翅⁠膀，如鹰向天飞⁠去。"
+  },
+  "proverbs.23.p1.b3": {
+    "text": "你不要说话给愚昧人听，因他必藐视你智慧的言语。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 23:9"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你不⁠要说⁠话给愚⁠昧人听，因他必藐⁠视你智⁠慧的言⁠语。"
+  },
+  "proverbs.23.p1.b4": {
+    "text": "我儿，你心若存智慧，我的心也甚欢喜。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 23:15"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我儿，你心若存智⁠慧，我⁠的心也甚欢⁠喜。"
+  },
+  "proverbs.23.p2.b1": {
+    "text": "你要听从生你的父亲；你母亲老了，也不可藐视她。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 23:22"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你⁠要听⁠从生你⁠的父⁠亲；你母⁠亲老⁠了，也不⁠可藐⁠视她。"
+  },
+  "proverbs.23.p2.b2": {
+    "text": "义人的父亲必大得快乐；人生智慧的儿子，必因他欢喜。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 23:24"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "义人⁠的父⁠亲必大得快⁠乐；人⁠生智⁠慧的儿⁠子，必因他欢⁠喜。"
+  },
+  "proverbs.23.p2.b3": {
+    "text": "酒发红，在杯中闪烁，你不可观看，……终久是咬你如蛇，刺你如毒蛇。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 23:31-32"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "酒发⁠红，在杯中闪⁠烁，你不⁠可观⁠看，……终久是咬你如蛇，刺你如毒⁠蛇。"
+  },
+  "proverbs.23.p2.b4": {
+    "text": "……我几时清醒，我仍去寻酒。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 23:35"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "……我几⁠时清⁠醒，我仍去寻酒。"
+  }
+}

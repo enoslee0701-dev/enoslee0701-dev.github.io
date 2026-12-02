@@ -1,0 +1,46 @@
+{
+  "psalms.147.p1.b1": {
+    "text": "耶和华建造耶路撒冷，聚集以色列中被赶散的人。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 147:2"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华建⁠造耶⁠路撒⁠冷，聚⁠集以⁠色⁠列中被赶散的人。"
+  },
+  "psalms.147.p1.b2": {
+    "text": "他医好伤心的人，裹好他们的伤处。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 147:3"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "他医好伤⁠心的人，裹⁠好他⁠们的伤处。"
+  },
+  "psalms.147.p1.b3": {
+    "text": "他数点星宿的数目，一一称它的名。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 147:4"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "他数点星⁠宿的数⁠目，一⁠一称它⁠的名。"
+  },
+  "psalms.147.p1.b4": {
+    "text": "他降雪如羊毛，撒霜如炉灰。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 147:16"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "他降⁠雪如羊⁠毛，撒霜如炉灰。"
+  }
+}

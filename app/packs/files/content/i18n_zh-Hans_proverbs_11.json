@@ -1,0 +1,46 @@
+{
+  "proverbs.11.p1.b1": {
+    "text": "诡诈的天平为耶和华所憎恶；公平的法码为他所喜悦。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 11:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "诡⁠诈的天⁠平为耶⁠和⁠华所憎⁠恶；公⁠平的法码为他⁠所喜⁠悦。"
+  },
+  "proverbs.11.p1.b2": {
+    "text": "无智谋，民就败落；谋士多，人便安居。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 11:14"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "无智⁠谋，民就败⁠落；谋士⁠多，人便安⁠居。"
+  },
+  "proverbs.11.p1.b3": {
+    "text": "妇女美貌而无见识，……金环带在猪鼻上。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 11:22"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "妇⁠女美⁠貌而⁠无见⁠识，……金环带在猪⁠鼻上。"
+  },
+  "proverbs.11.p1.b4": {
+    "text": "有施散的，却更增添；",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 11:24"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "有施散的，却更增⁠添；"
+  }
+}

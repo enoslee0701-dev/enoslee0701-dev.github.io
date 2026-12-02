@@ -1,0 +1,46 @@
+{
+  "proverbs.18.p1.b1": {
+    "text": "耶和华的名是坚固台；义人奔入便得安稳。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 18:10"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "耶⁠和⁠华的名是坚⁠固台；义人奔入便得安⁠稳。"
+  },
+  "proverbs.18.p1.b2": {
+    "text": "未曾听完先回答的，便是他的愚昧和羞辱。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 18:13"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "未⁠曾听完先回⁠答的，便⁠是他⁠的愚⁠昧和羞⁠辱。"
+  },
+  "proverbs.18.p1.b3": {
+    "text": "生死在舌头的权下，喜爱它的，必吃它所结的果子。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 18:21"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "生⁠死在舌⁠头的权下，喜⁠爱它⁠的，必吃它所结的果⁠子。"
+  },
+  "proverbs.18.p1.b4": {
+    "text": "滥交朋友的，自取败坏；但有一朋友比弟兄更亲密。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 18:24"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "滥⁠交朋⁠友的，自取败⁠坏；但有⁠一朋⁠友比弟⁠兄更亲⁠密。"
+  }
+}

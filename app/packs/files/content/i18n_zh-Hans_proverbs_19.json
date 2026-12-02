@@ -1,0 +1,46 @@
+{
+  "proverbs.19.p1.b1": {
+    "text": "愚昧的儿子是父亲的祸患；妻子的争吵……连连滴漏。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 19:13"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "愚⁠昧的儿⁠子是父⁠亲的祸⁠患；妻⁠子的争⁠吵……连⁠连滴漏。"
+  },
+  "proverbs.19.p1.b2": {
+    "text": "怜悯贫穷的，就是借给耶和华；他的善行，耶和华必偿还。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 19:17"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "怜⁠悯贫⁠穷的，就⁠是借⁠给耶⁠和⁠华；他⁠的善⁠行，耶⁠和⁠华必偿⁠还。"
+  },
+  "proverbs.19.p1.b3": {
+    "text": "人心多有计谋；惟有耶和华的筹算才能立定。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 19:21"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "人⁠心多有计⁠谋；惟⁠有耶⁠和⁠华的筹⁠算才⁠能立定。"
+  },
+  "proverbs.19.p1.b4": {
+    "text": "懒惰人放手在盘子里，就是向口撤回，他也不肯。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 19:24"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "懒⁠惰人放⁠手在盘⁠子里，就⁠是向口撤⁠回，他也不⁠肯。"
+  }
+}

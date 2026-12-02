@@ -1,0 +1,112 @@
+{
+  "ecclesiastes.1.p1.b1": {
+    "text": "在耶路撒冷作王、大卫的儿子、传道者的言语。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Ecclesiastes 1:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "在耶⁠路撒⁠冷作王、大⁠卫的儿⁠子、传⁠道者的言⁠语。"
+  },
+  "ecclesiastes.1.p1.b2": {
+    "text": "虚空的虚空，虚空的虚空，凡事都是虚空。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Ecclesiastes 1:2"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "虚⁠空的虚⁠空，虚⁠空的虚⁠空，凡⁠事都⁠是虚⁠空。"
+  },
+  "ecclesiastes.1.p1.b3": {
+    "text": "江河都往海里流，海却不满；",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Ecclesiastes 1:7"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "江⁠河都往海⁠里流，海却不⁠满；"
+  },
+  "ecclesiastes.1.p1.b4": {
+    "text": "人一切的劳碌，就是他在日光之下的劳碌，有什么益处呢？",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Ecclesiastes 1:3"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "人一⁠切的劳⁠碌，就⁠是他⁠在日⁠光之⁠下的劳⁠碌，有什⁠么益⁠处呢？"
+  },
+  "ecclesiastes.1.p1.b5": {
+    "text": "已有的事后必再有；……日光之下并无新事。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Ecclesiastes 1:9"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "已⁠有的事⁠后必再⁠有；……日⁠光之⁠下并⁠无新事。"
+  },
+  "ecclesiastes.1.p2.b1": {
+    "text": "我传道者在耶路撒冷作过以色列的王。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Ecclesiastes 1:12"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我传⁠道者在耶⁠路撒⁠冷作过以⁠色⁠列的王。"
+  },
+  "ecclesiastes.1.p2.b2": {
+    "text": "我见日光之下所做的一切事，都是虚空，都是捕风。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Ecclesiastes 1:14"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我见日⁠光之⁠下所做⁠的一⁠切事，都⁠是虚⁠空，都⁠是捕⁠风。"
+  },
+  "ecclesiastes.1.p2.b3": {
+    "text": "弯曲的，不能变直；缺少的，不能足数。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Ecclesiastes 1:15"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "弯⁠曲的，不⁠能变直；缺⁠少的，不⁠能足数。"
+  },
+  "ecclesiastes.1.p2.b4": {
+    "text": "我心里议论说：我得了大智慧，……",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Ecclesiastes 1:16"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我心⁠里议⁠论说：我得⁠了大智⁠慧，……"
+  },
+  "ecclesiastes.1.p2.b5": {
+    "text": "因为多有智慧，就多有愁烦；加增知识的，就加增忧伤。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Ecclesiastes 1:18"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "因⁠为多有智⁠慧，就多有愁烦；加⁠增知⁠识的，就加⁠增忧⁠伤。"
+  }
+}

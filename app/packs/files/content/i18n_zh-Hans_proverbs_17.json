@@ -1,0 +1,46 @@
+{
+  "proverbs.17.p1.b1": {
+    "text": "设筵满屋，大家相争，不如有块干饼，大家相安。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 17:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "设筵满屋，大⁠家相争，不⁠如有块干饼，大⁠家相安。"
+  },
+  "proverbs.17.p1.b2": {
+    "text": "鼎为炼银，炉为炼金；惟有耶和华熬炼人心。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 17:3"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "鼎为炼银，炉为炼⁠金；惟⁠有耶⁠和⁠华熬⁠炼人⁠心。"
+  },
+  "proverbs.17.p1.b3": {
+    "text": "朋友乃时常亲爱，弟兄为患难而生。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 17:17"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "朋⁠友乃时⁠常亲⁠爱，弟⁠兄为患⁠难而⁠生。"
+  },
+  "proverbs.17.p1.b4": {
+    "text": "喜乐的心乃是良药；忧伤的灵使骨枯干。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 17:22"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "喜⁠乐的心乃⁠是良药；忧⁠伤的灵使骨枯⁠干。"
+  }
+}

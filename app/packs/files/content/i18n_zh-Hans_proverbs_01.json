@@ -1,0 +1,101 @@
+{
+  "proverbs.1.p1.b1": {
+    "text": "以色列王大卫儿子所罗门的箴言：",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 1:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "以⁠色⁠列王大⁠卫儿⁠子所⁠罗⁠门的箴⁠言："
+  },
+  "proverbs.1.p1.b2": {
+    "text": "敬畏耶和华是知识的开端；愚妄人藐视智慧和训诲。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 1:7"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "敬⁠畏耶⁠和⁠华是知⁠识的开⁠端；愚⁠妄人藐⁠视智⁠慧和训⁠诲。"
+  },
+  "proverbs.1.p1.b3": {
+    "text": "你与我们大家同分，我们共用一个囊袋；",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 1:14"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你与我⁠们大⁠家同分，我⁠们共⁠用一⁠个囊袋；"
+  },
+  "proverbs.1.p1.b4": {
+    "text": "我儿，不要与他们同行一道，禁止你脚走他们的路。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 1:15"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我儿，不⁠要与他⁠们同⁠行一⁠道，禁⁠止你脚走他⁠们的路。"
+  },
+  "proverbs.1.p2.b1": {
+    "text": "智慧在街市上呼喊，在宽阔处发声，",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 1:20"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "智⁠慧在街⁠市上呼⁠喊，在宽⁠阔处发⁠声，"
+  },
+  "proverbs.1.p2.b2": {
+    "text": "你们愚昧人喜爱愚昧，……要到几时呢？",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 1:22"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你⁠们愚⁠昧人喜⁠爱愚⁠昧，……要⁠到几⁠时呢？"
+  },
+  "proverbs.1.p2.b3": {
+    "text": "我呼唤，你们不肯听从；我伸手，无人理会；",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 1:24"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "我呼⁠唤，你⁠们不⁠肯听⁠从；我伸⁠手，无⁠人理⁠会；"
+  },
+  "proverbs.1.p2.b4": {
+    "text": "惊恐临到你们，好像狂风；灾难来到，如同暴风；",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 1:27"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "惊⁠恐临⁠到你⁠们，好⁠像狂⁠风；灾⁠难来⁠到，如⁠同暴⁠风；"
+  },
+  "proverbs.1.p2.b5": {
+    "text": "惟有听从我的，必安然居住，得享安静，不怕灾祸。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Proverbs 1:33"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "惟⁠有听⁠从我⁠的，必安⁠然居⁠住，得享安⁠静，不⁠怕灾⁠祸。"
+  }
+}

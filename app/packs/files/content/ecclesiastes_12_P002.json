@@ -1,0 +1,130 @@
+{
+  "id": "ECCLESIASTES_12_P002",
+  "book": "ecclesiastes",
+  "chapter": 12,
+  "page": 2,
+  "ref": "12:9-14",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "ECCLESIASTES_12_P002",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "ECCLESIASTES_12_P002_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.3307
+      ]
+    },
+    {
+      "id": "ECCLESIASTES_12_P002_F2",
+      "box": [
+        0,
+        0.3346,
+        0.3838,
+        0.2578
+      ]
+    },
+    {
+      "id": "ECCLESIASTES_12_P002_F3",
+      "box": [
+        0.3906,
+        0.3346,
+        0.6094,
+        0.2578
+      ]
+    },
+    {
+      "id": "ECCLESIASTES_12_P002_F4",
+      "box": [
+        0,
+        0.5964,
+        1,
+        0.4036
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "ECCLESIASTES_12_P002_B001",
+      "panel": "ECCLESIASTES_12_P002_F1",
+      "order": 1,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.66,
+        0.0132,
+        0.31,
+        0.0992
+      ],
+      "tail": null,
+      "text_key": "ecclesiastes.12.p2.b1"
+    },
+    {
+      "id": "ECCLESIASTES_12_P002_B002",
+      "panel": "ECCLESIASTES_12_P002_F2",
+      "order": 2,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.0192,
+        0.5254,
+        0.3454,
+        0.0567
+      ],
+      "tail": null,
+      "text_key": "ecclesiastes.12.p2.b2"
+    },
+    {
+      "id": "ECCLESIASTES_12_P002_B003",
+      "panel": "ECCLESIASTES_12_P002_F3",
+      "order": 3,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.7562,
+        0.3423,
+        0.2254,
+        0.067
+      ],
+      "tail": null,
+      "text_key": "ecclesiastes.12.p2.b3"
+    },
+    {
+      "id": "ECCLESIASTES_12_P002_B004",
+      "panel": "ECCLESIASTES_12_P002_F4",
+      "order": 4,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.04,
+        0.6125,
+        0.55,
+        0.0887
+      ],
+      "tail": null,
+      "text_key": "ecclesiastes.12.p2.b4"
+    },
+    {
+      "id": "ECCLESIASTES_12_P002_B005",
+      "panel": "ECCLESIASTES_12_P002_F4",
+      "order": 5,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.08,
+        0.9193,
+        0.84,
+        0.0645
+      ],
+      "tail": null,
+      "text_key": "ecclesiastes.12.p2.b5"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "psalms.150.p1.b1": {
+    "text": "在　神的圣所赞美他！在他显能力的穹苍赞美他！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 150:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "在　神的圣所赞⁠美他！在他显能⁠力的穹⁠苍赞⁠美他！"
+  },
+  "psalms.150.p1.b2": {
+    "text": "要用角声赞美他，鼓瑟弹琴赞美他！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 150:3"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "要⁠用角声赞⁠美他，鼓⁠瑟弹⁠琴赞⁠美他！"
+  },
+  "psalms.150.p1.b3": {
+    "text": "用大响的钹赞美他！用高声的钹赞美他！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 150:5"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "用大响的钹赞⁠美他！用高⁠声的钹赞⁠美他！"
+  },
+  "psalms.150.p1.b4": {
+    "text": "凡有气息的都要赞美耶和华！你们要赞美耶和华！",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Psalms 150:6"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "凡⁠有气⁠息的都⁠要赞⁠美耶⁠和⁠华！你⁠们要赞⁠美耶⁠和⁠华！"
+  }
+}
