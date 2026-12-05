@@ -1,0 +1,115 @@
+{
+  "id": "LEVITICUS_01_P001",
+  "book": "leviticus",
+  "chapter": 1,
+  "page": 1,
+  "ref": "1:1-9",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "LEVITICUS_01_P001",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "LEVITICUS_01_P001_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.3529
+      ]
+    },
+    {
+      "id": "LEVITICUS_01_P001_F2",
+      "box": [
+        0,
+        0.3568,
+        0.4932,
+        0.2702
+      ]
+    },
+    {
+      "id": "LEVITICUS_01_P001_F3",
+      "box": [
+        0.5049,
+        0.3568,
+        0.4951,
+        0.2702
+      ]
+    },
+    {
+      "id": "LEVITICUS_01_P001_F4",
+      "box": [
+        0,
+        0.6322,
+        1,
+        0.3678
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "LEVITICUS_01_P001_B001",
+      "panel": "LEVITICUS_01_P001_F1",
+      "order": 1,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.52,
+        0.0106,
+        0.45,
+        0.0705
+      ],
+      "tail": null,
+      "text_key": "leviticus.1.p1.b1"
+    },
+    {
+      "id": "LEVITICUS_01_P001_B002",
+      "panel": "LEVITICUS_01_P001_F2",
+      "order": 2,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.148,
+        0.3649,
+        0.3255,
+        0.0432
+      ],
+      "tail": null,
+      "text_key": "leviticus.1.p1.b2"
+    },
+    {
+      "id": "LEVITICUS_01_P001_B003",
+      "panel": "LEVITICUS_01_P001_F3",
+      "order": 3,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.802,
+        0.3649,
+        0.1831,
+        0.0486
+      ],
+      "tail": null,
+      "text_key": "leviticus.1.p1.b3"
+    },
+    {
+      "id": "LEVITICUS_01_P001_B004",
+      "panel": "LEVITICUS_01_P001_F4",
+      "order": 4,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.26,
+        0.6432,
+        0.5,
+        0.0514
+      ],
+      "tail": null,
+      "text_key": "leviticus.1.p1.b4"
+    }
+  ]
+}

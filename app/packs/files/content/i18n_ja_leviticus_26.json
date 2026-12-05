@@ -1,0 +1,82 @@
+{
+  "leviticus.26.p1.b1": {
+    "text": "わたしはその季節季節に、雨をあなたがたに与えるであろう。地は産物を出し、畑の木々は実を結ぶであろう。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 26:4"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.26.p1.b2": {
+    "text": "あなたがたの麦打ちは、ぶどうの取入れの時まで続き、ぶどうの取入れは、種まきの時まで続くであろう…",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 26:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.26.p1.b3": {
+    "text": "わたしはあなたがたのうちに歩み、あなたがたの神となり、あなたがたはわたしの民となるであろう。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 26:12"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.26.p1.b4": {
+    "text": "…わたしはあなたがたのくびきの横木を砕いて、まっすぐに立って歩けるようにしたのである。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 26:13"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.26.p2.b1": {
+    "text": "あなたがたの力は、むだに費されるであろう。すなわち、地は産物をいださず、国のうちの木々は実を結ばないであろう。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 26:20"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.26.p2.b2": {
+    "text": "…彼らは木の葉の動く音にも驚いて逃げ、つるぎを避けて逃げる者のように逃げて、追う者もないのにころび倒れるであろう。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 26:36"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.26.p2.b3": {
+    "text": "そのときわたしはヤコブと結んだ契約を思い起し、またイサクと結んだ契約およびアブラハムと結んだ契約を思い起し、またその地を思い起すであろう。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 26:42"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.26.p2.b4": {
+    "text": "それにもかかわらず、なおわたしは彼らが敵の国におるとき、彼らを捨てず、また忌みきらわず、彼らを滅ぼし尽さず、彼らと結んだわたしの契約を破ることをしないであろう。わたしは彼らの神、主だからである。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 26:44"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

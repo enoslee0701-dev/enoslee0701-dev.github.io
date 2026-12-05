@@ -1,0 +1,72 @@
+{
+  "leviticus.25.p1.b1": {
+    "text": "제 칠년에는 땅으로 쉬어 안식하게 할지니 여호와께 대한 안식이라 너는 그 밭에 파종하거나 포도원을 다스리지 말며",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 25:4"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.25.p1.b2": {
+    "text": "제 오십년을 거룩하게 하여 전국 거민에게 자유를 공포하라 이 해는 너희에게 희년이니 너희는 각각 그 기업으로 돌아가며 각각 그 가족에게로 돌아갈지며",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 25:10"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.25.p1.b3": {
+    "text": "내가 명하여 제 육년에 내 복을 너희에게 내려 그 소출이 삼년 쓰기에 족하게 할지라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 25:21"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.25.p2.b1": {
+    "text": "토지를 영영히 팔지 말 것은 토지는 다 내 것임이라 너희는 나그네요 우거하는 자로서 나와 함께 있느니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 25:23"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.25.p2.b2": {
+    "text": "네 동족이 빈한하게 되어 빈 손으로 네 곁에 있거든 너는 그를 도와",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 25:35"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.25.p2.b3": {
+    "text": "그 때에는 그와 그 자녀가 함께 네게서 떠나 그 본족에게로 돌아가서 조상의 기업을 회복하리라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 25:41"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.25.p2.b4": {
+    "text": "이스라엘 자손은 나의 품군이 됨이라 그들은 내가 애굽 땅에서 인도하여 낸 나의 품군이요 나는 너희 하나님 여호와니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 25:55"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

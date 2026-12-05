@@ -1,0 +1,72 @@
+{
+  "leviticus.25.p1.b1": {
+    "text": "しかし、七年目には、地に全き休みの安息を与えなければならない。これは、主に向かって守る安息である。あなたは畑に種をまいてはならない。また、ぶどう畑の枝を刈り込んではならない。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 25:4"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.25.p1.b2": {
+    "text": "その五十年目を聖別して、国中のすべての住民に自由をふれ示さなければならない。この年はあなたがたにはヨベルの年であって、あなたがたは、おのおのその所有の地に帰り、おのおのその家族に帰らなければならない。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 25:10"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.25.p1.b3": {
+    "text": "わたしは命じて六年目に、あなたがたに祝福をくだし、三か年分の産物を実らせるであろう。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 25:21"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.25.p2.b1": {
+    "text": "地は永代には売ってはならない。地はわたしのものだからである。あなたがたはわたしと共にいる寄留者、また旅びとである。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 25:23"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.25.p2.b2": {
+    "text": "あなたの兄弟が落ちぶれ、暮して行けない時は、彼を助け",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 25:35"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.25.p2.b3": {
+    "text": "その時には、彼は子供たちと共にあなたの所から出て、その一族のもとに帰り、先祖の所有の地にもどるであろう。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 25:41"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.25.p2.b4": {
+    "text": "イスラエルの人々は、わたしのしもべだからである。彼らはわたしがエジプトの国から導き出したわたしのしもべである。わたしはあなたがたの神、主である。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 25:55"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

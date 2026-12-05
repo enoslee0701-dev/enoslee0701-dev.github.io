@@ -1,0 +1,46 @@
+{
+  "leviticus.18.p1.b1": {
+    "text": "你晓谕以色列人说：我是耶和华—你们的　神。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Leviticus 18:2"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你晓⁠谕以⁠色列⁠人说：我⁠是耶⁠和⁠华—你⁠们的　神。"
+  },
+  "leviticus.18.p1.b2": {
+    "text": "你们从前住的埃及地，那里人的行为，你们不可效法，我要领你们到的迦南地，那里人的行为也不可效法，也不可照他们的恶俗行。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Leviticus 18:3"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你⁠们从⁠前住的埃⁠及地，那⁠里人⁠的行⁠为，你⁠们不⁠可效⁠法，我⁠要领你⁠们到的迦⁠南地，那⁠里人⁠的行⁠为也不⁠可效⁠法，也不⁠可照他⁠们的恶俗行。"
+  },
+  "leviticus.18.p1.b3": {
+    "text": "所以，你们要守我的律例典章；人若遵行，就必因此活着。我是耶和华。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Leviticus 18:5"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "所⁠以，你⁠们要守我⁠的律⁠例典⁠章；人若遵⁠行，就必因⁠此活⁠着。我⁠是耶⁠和⁠华。"
+  },
+  "leviticus.18.p1.b4": {
+    "text": "免得你们玷污那地的时候，地就把你们吐出，像吐出在你们以先的国民一样。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Leviticus 18:28"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "免⁠得你⁠们玷⁠污那地的时⁠候，地就⁠把你⁠们吐⁠出，像吐⁠出在你⁠们以先的国⁠民一⁠样。"
+  }
+}

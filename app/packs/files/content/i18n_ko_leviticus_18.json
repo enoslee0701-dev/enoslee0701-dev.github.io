@@ -1,0 +1,42 @@
+{
+  "leviticus.18.p1.b1": {
+    "text": "너는 이스라엘 자손에게 고하여 이르라 나는 여호와 너희 하나님이라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 18:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.18.p1.b2": {
+    "text": "너희는 그 거하던 애굽 땅의 풍속을 좇지 말며 내가 너희를 인도할 가나안 땅의 풍속과 규례도 행하지 말고",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 18:3"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.18.p1.b3": {
+    "text": "너희는 나의 규례와 법도를 지키라 사람이 이를 행하면 그로 인하여 살리라 나는 여호와니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 18:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.18.p1.b4": {
+    "text": "너희도 더럽히면 그 땅이 너희 있기 전 거민을 토함같이 너희를 토할까 하노라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 18:28"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

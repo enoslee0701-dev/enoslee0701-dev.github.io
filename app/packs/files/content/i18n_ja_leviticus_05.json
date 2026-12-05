@@ -1,0 +1,42 @@
+{
+  "leviticus.5.p1.b1": {
+    "text": "もし人が証人に立ち、誓いの声を聞きながら、その見たこと、知っていることを言わないで、罪を犯すならば、彼はそのとがを負わなければならない。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 5:1"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.5.p1.b2": {
+    "text": "もしこれらの一つについて、とがを得たときは、その罪を犯したことを告白し、",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 5:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.5.p1.b3": {
+    "text": "もし小羊に手のとどかない時は、山ばと二羽か、家ばとのひな二羽かを、……主に携えてきて、",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 5:7"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.5.p1.b4": {
+    "text": "こうして、祭司が彼のため、すなわち、彼がこれらの一つを犯した罪のために、あがないをするならば、彼はゆるされるであろう。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 5:13"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

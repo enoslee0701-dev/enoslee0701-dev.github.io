@@ -1,0 +1,62 @@
+{
+  "leviticus.3.p1.b1": {
+    "text": "사람이 만일 화목제의 희생을 예물로 드리되 소로 드리려거든 수컷이나 암컷이나 흠 없는 것으로 여호와 앞에 드릴지니",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 3:1"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.3.p1.b2": {
+    "text": "그 예물의 머리에 안수하고",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 3:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.3.p1.b3": {
+    "text": "아론의 자손은 그것을 단 윗불 위에 있는 나무 위 번제물 위에 사를지니 이는 화제라 여호와께 향기로운 냄새니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 3:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.3.p2.b4": {
+    "text": "만일 예물이 염소면 그것을 여호와 앞으로 끌어다가",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 3:12"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.3.p2.b5": {
+    "text": "제사장은 그것을 단 위에 불사를지니 이는 화제로 드리는 식물이요 향기로운 냄새라 모든 기름은 여호와의 것이니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 3:16"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.3.p2.b6": {
+    "text": "너희는 기름과 피를 먹지 말라 이는 너희 모든 처소에서 대대로 영원한 규례니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 3:17"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "leviticus.26.p1.b1": {
+    "text": "I will give you rains in their season, and the land will yield its produce, and the trees of the field will bear their fruit.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 26:4"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.26.p1.b2": {
+    "text": "Your threshing will continue until the grape harvest, and the grape harvest will continue until sowing time…",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 26:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.26.p1.b3": {
+    "text": "I will walk among you and be your God, and you will be My people.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 26:12"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.26.p1.b4": {
+    "text": "…I broke the bars of your yoke and enabled you to walk in uprightness.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 26:13"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.26.p2.b1": {
+    "text": "and your strength will be spent in vain. For your land will not yield its produce, and the trees of the land will not bear their fruit.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 26:20"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.26.p2.b2": {
+    "text": "…even the sound of a windblown leaf will put them to flight. And they will flee as one flees the sword, and fall when no one pursues them.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 26:36"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.26.p2.b3": {
+    "text": "then I will remember My covenant with Jacob and My covenant with Isaac and My covenant with Abraham, and I will remember the land.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 26:42"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.26.p2.b4": {
+    "text": "Yet in spite of this, when they are in the land of their enemies, I will not reject or despise them so as to destroy them and break My covenant with them; for I am the LORD their God.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 26:44"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "leviticus.20.p1.b1": {
+    "text": "Consecrate yourselves, therefore, and be holy, because I am the LORD your God.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 20:7"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.20.p1.b2": {
+    "text": "And you shall keep My statutes and practice them. I am the LORD who sanctifies you.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 20:8"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.20.p1.b3": {
+    "text": "But I have told you that you will inherit their land, since I will give it to you as an inheritance—a land flowing with milk and honey",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 20:24"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.20.p1.b4": {
+    "text": "You are to be holy to Me because I, the LORD, am holy, and I have set you apart from the nations to be My own.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 20:26"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "leviticus.19.p1.b1": {
+    "text": "…Be holy because I, the LORD your God, am holy.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 19:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.19.p1.b2": {
+    "text": "Each of you must respect his mother and father, and you must keep My Sabbaths. I am the LORD your God.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 19:3"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.19.p1.b3": {
+    "text": "When you reap the harvest of your land, you are not to reap to the very edges of your field or gather the gleanings of your harvest. … Leave them for the poor and the foreigner. I am the LORD your God.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 19:9-10"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.19.p1.b4": {
+    "text": "…You must not withhold until morning the wages due a hired hand.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 19:13"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.19.p2.b1": {
+    "text": "…You must not show partiality to the poor or favoritism to the rich; you are to judge your neighbor fairly.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 19:15"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.19.p2.b2": {
+    "text": "Do not seek revenge or bear a grudge against any of your people, but love your neighbor as yourself. I am the LORD.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 19:18"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.19.p2.b3": {
+    "text": "You must treat the foreigner living among you as native-born and love him as yourself, for you were foreigners in the land of Egypt…",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 19:34"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.19.p2.b4": {
+    "text": "You shall maintain honest scales and weights, an honest ephah, and an honest hin. I am the LORD your God, who brought you out of the land of Egypt.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 19:36"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

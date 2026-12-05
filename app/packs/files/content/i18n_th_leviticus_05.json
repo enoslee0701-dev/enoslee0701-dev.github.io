@@ -1,0 +1,42 @@
+{
+  "leviticus.5.p1.b1": {
+    "text": "ถ้า​ใคร​ทำ​บาป​เพราะ​ไม่​ยอม​ให้​การ​ใน​ศาล​ตาม​ที่​มี​ส่วน​รู้​เห็น​ใน​สิ่ง​ที่​เกิดขึ้น เขา​ต้อง​รับผิดชอบ",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Leviticus 5:1"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.5.p1.b2": {
+    "text": "เมื่อ​ผู้​ใด​ตระหนัก​ถึง​ความ​ผิด​ใน​เรื่อง​ใด​เรื่อง​หนึ่ง​ที่​กล่าว​มา พวก​เขา​ต้อง​สารภาพ​ว่า​ได้​ทำ​บาป",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Leviticus 5:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.5.p1.b3": {
+    "text": "ใคร​ที่​ไม่​สามารถ​นำ​ลูก​แกะ​มา​ถวาย ก็​ให้​นำ​นก​เขา​สอง​ตัว​หรือ​นก​พิราบ​หนุ่ม​สอง​ตัว​มา​ถวาย​แด่​พระยาห์เวห์",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Leviticus 5:7"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.5.p1.b4": {
+    "text": "ปุโรหิต​จะ​ทำ​การ​ลบ​บาป​ให้​เขา​โดย​วิธี​นี้​สำหรับ​บาป​ใด​ๆ ที่​เขา​ได้​ทำ​ไป และ​เขา​จะ​ได้รับ​การ​อภัย",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Leviticus 5:13"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

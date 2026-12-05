@@ -1,0 +1,42 @@
+{
+  "leviticus.17.p1.b1": {
+    "text": "彼らが慕って姦淫をおこなったみだらな神に、再び犠牲をささげてはならない。これは彼らが代々ながく守るべき定めである』。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 17:7"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.17.p1.b2": {
+    "text": "これはイスラエルの人々に、彼らが野のおもてでほふるのを常としていた犠牲を主のもとにひいてこさせ、会見の幕屋の入口におる祭司のもとにきて、これを主にささげる酬恩祭の犠牲としてほふらせるためである。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 17:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.17.p1.b3": {
+    "text": "肉の命は血にあるからである。あなたがたの魂のために祭壇の上で、あがないをするため、わたしはこれをあなたがたに与えた。血は命であるゆえに、あがなうことができるからである。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 17:11"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.17.p1.b4": {
+    "text": "…食べてもよい獣あるいは鳥を狩り獲た者は、その血を注ぎ出し、土でこれをおおわなければならない。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 17:13"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

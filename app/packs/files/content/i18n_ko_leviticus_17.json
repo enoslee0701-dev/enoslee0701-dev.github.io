@@ -1,0 +1,42 @@
+{
+  "leviticus.17.p1.b1": {
+    "text": "그들은 전에 음란히 섬기던 수염소에게 다시 제사하지 말 것이니라 이는 그들이 대대로 지킬 영원한 규례니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 17:7"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.17.p1.b2": {
+    "text": "그런즉 이스라엘 자손이 들에서 잡던 희생을 회막문 여호와께로 끌어다가 제사장에게 주어 화목제로 여호와께 드려야 할 것이요",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 17:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.17.p1.b3": {
+    "text": "육체의 생명은 피에 있음이라 내가 이 피를 너희에게 주어 단에 뿌려 너희의 생명을 위하여 속하게 하였나니 생명이 피에 있으므로 피가 죄를 속하느니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 17:11"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.17.p1.b4": {
+    "text": "…먹을 만한 짐승이나 새를 사냥하여 잡거든 그 피를 흘리고 흙으로 덮을지니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 17:13"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

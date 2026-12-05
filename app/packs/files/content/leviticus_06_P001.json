@@ -1,0 +1,124 @@
+{
+  "id": "LEVITICUS_06_P001",
+  "book": "leviticus",
+  "chapter": 6,
+  "page": 1,
+  "ref": "6:1-13",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "LEVITICUS_06_P001",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "LEVITICUS_06_P001_F1",
+      "box": [
+        0,
+        0,
+        0.5762,
+        0.3444
+      ]
+    },
+    {
+      "id": "LEVITICUS_06_P001_F2",
+      "box": [
+        0.583,
+        0,
+        0.417,
+        0.3444
+      ]
+    },
+    {
+      "id": "LEVITICUS_06_P001_F3",
+      "box": [
+        0,
+        0.3477,
+        0.4932,
+        0.2578
+      ]
+    },
+    {
+      "id": "LEVITICUS_06_P001_F4",
+      "box": [
+        0.5,
+        0.3477,
+        0.5,
+        0.2578
+      ]
+    },
+    {
+      "id": "LEVITICUS_06_P001_F5",
+      "box": [
+        0,
+        0.6081,
+        1,
+        0.3919
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "LEVITICUS_06_P001_B001",
+      "panel": "LEVITICUS_06_P001_F1",
+      "order": 1,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.0173,
+        0.0069,
+        0.3169,
+        0.0482
+      ],
+      "tail": null,
+      "text_key": "leviticus.6.p1.b1"
+    },
+    {
+      "id": "LEVITICUS_06_P001_B002",
+      "panel": "LEVITICUS_06_P001_F2",
+      "order": 2,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.6831,
+        0.0069,
+        0.1751,
+        0.0688
+      ],
+      "tail": null,
+      "text_key": "leviticus.6.p1.b2"
+    },
+    {
+      "id": "LEVITICUS_06_P001_B003",
+      "panel": "LEVITICUS_06_P001_F4",
+      "order": 3,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.81,
+        0.3554,
+        0.175,
+        0.0515
+      ],
+      "tail": null,
+      "text_key": "leviticus.6.p1.b3"
+    },
+    {
+      "id": "LEVITICUS_06_P001_B004",
+      "panel": "LEVITICUS_06_P001_F5",
+      "order": 4,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.04,
+        0.6199,
+        0.44,
+        0.0783
+      ],
+      "tail": null,
+      "text_key": "leviticus.6.p1.b4"
+    }
+  ]
+}

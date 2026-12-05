@@ -1,0 +1,42 @@
+{
+  "leviticus.27.p1.b1": {
+    "text": "…ถ้า​คน​ใด​ได้​ปฏิญาณ​ไว้​ว่า​จะ​อุทิศ​ถวาย​ผู้​หนึ่ง​ผู้​ใด​แด่​พระยาห์เวห์…",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Leviticus 27:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.27.p1.b2": {
+    "text": "…ให้​พา​บุคคล​ที่​เขา​ประสงค์​จะ​ถวาย​ตัว​มา​พบ​ปุโรหิต ซึ่ง​จะ​กำหนด​มูลค่า​ที่​ผู้​ปฏิญาณ​จะ​สามารถ​ถวาย​ได้",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Leviticus 27:8"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.27.p1.b3": {
+    "text": "หนึ่ง​ใน​สิบ​ของ​ฝูง​สัตว์​ทั้งหมด​คือ ทุก​ตัว​ที่​สิบ​ที่​ผ่าน​ไป​ใต้​ไม้เท้า​ของ​ผู้​เลี้ยง จะ​เป็น​ส่วน​ที่​แยก​ไว้​แด่​พระยาห์เวห์",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Leviticus 27:32"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.27.p1.b4": {
+    "text": "ทั้งหมด​นี้​คือ​คำ​สั่ง​ซึ่ง​พระยาห์เวห์​ให้​แก่​โมเสส​ที่​ภูเขา​ซีนาย​สำหรับ​ชาว​อิสราเอล",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Leviticus 27:34"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

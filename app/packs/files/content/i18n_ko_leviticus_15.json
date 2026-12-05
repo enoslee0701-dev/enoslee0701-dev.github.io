@@ -1,0 +1,42 @@
+{
+  "leviticus.15.p1.b1": {
+    "text": "유출병 있는 자의 만진 질그릇은 깨뜨리고 목기는 다 물로 씻을지니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 15:12"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.15.p1.b2": {
+    "text": "유출병 있는 자의 몸에 접촉하는 자는 옷을 빨고 물로 몸을 씻을 것이며 저녁까지 부정하리라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 15:7"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.15.p1.b3": {
+    "text": "유출병 있는 자는 그 유출이 깨끗하여지거든 그 몸이 정결하기 위하여 칠일을 계산하여 옷을 빨고 흐르는 물에 몸을 씻을 것이요 그리하면 정하리니",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 15:13"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.15.p1.b4": {
+    "text": "너희는 이와 같이 이스라엘 자손으로 그 부정에서 떠나게 하여 그들로 그 가운데 있는 내 장막을 더럽히고 그 부정한 중에서 죽음을 면케 할지니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 15:31"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

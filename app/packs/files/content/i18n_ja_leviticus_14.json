@@ -1,0 +1,82 @@
+{
+  "leviticus.14.p1.b1": {
+    "text": "祭司は宿営の外に出て行って、その人を見、もしらい病の患部がいえているならば、",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 14:3"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.14.p1.b2": {
+    "text": "これをらい病から清められる者に七たび注いで、その人を清い者とし、その生きている小鳥は野に放たなければならない。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 14:7"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.14.p1.b3": {
+    "text": "清められる者はその衣服を洗い、毛をことごとくそり落し、水に身をすすいで清くなり、その後、宿営にはいることができる。…",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 14:8"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.14.p1.b4": {
+    "text": "そして祭司はその愆祭の血を取り、これを清められる者の右の耳たぶと、右の手の親指と、右の足の親指とにつけなければならない。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 14:14"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.14.p2.b1": {
+    "text": "さらにその手の届く山ばと二羽、または家ばとのひな二羽を取らなければならない。その一つは罪祭のため、他の一つは燔祭のためである。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 14:22"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.14.p2.b2": {
+    "text": "「あなたがたに所有として与えるカナンの地に、あなたがたがはいる時、その所有の地において、家にわたしがらい病の患部を生じさせることがあれば、",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 14:34"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.14.p2.b3": {
+    "text": "その生きている小鳥は町の外の野に放して、その家のために、あがないをしなければならない。こうして、それは清くなるであろう」。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 14:53"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.14.p2.b4": {
+    "text": "いつそれが汚れているか、いつそれが清いかを教えるものである。これがらい病に関するおきてである。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 14:57"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

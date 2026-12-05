@@ -1,0 +1,112 @@
+{
+  "leviticus.13.p1.b1": {
+    "text": "その人を祭司アロンまたは、祭司なるアロンの子たちのひとりのもとに、連れて行かなければならない。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 13:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p1.b2": {
+    "text": "祭司はその患者を七日のあいだ留め置かなければならない。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 13:4"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p1.b3": {
+    "text": "祭司はこれを清い者としなければならない。これは吹出物である。その人は衣服を洗わなければならない。そして清くなるであろう。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 13:6"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p2.b1": {
+    "text": "しかし、その光る所がもしその所にとどまって広がらなければ、それは腫物の跡である。祭司はその人を清い者としなければならない。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 13:23"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p2.b2": {
+    "text": "人がもしその頭から毛が抜け落ちても、それがはげならば清い。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 13:40"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p2.b3": {
+    "text": "患部のあるらい病人は、その衣服を裂き、その頭を現し、その口ひげをおおって『汚れた者、汚れた者』と呼ばわらなければならない。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 13:45"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p2.b4": {
+    "text": "その患部が身にある日の間は汚れた者としなければならない。その人は汚れた者であるから、離れて住まなければならない。すなわち、そのすまいは宿営の外でなければならない。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 13:46"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p3.b1": {
+    "text": "その患部が青みをおびているか、あるいは赤みをおびているならば、これはらい病の患部である。これを祭司に見せなければならない。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 13:49"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p3.b2": {
+    "text": "これは悪性のらい病であるから、その物を火で焼かなければならない。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 13:52"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p3.b3": {
+    "text": "また洗った衣服、あるいは縦糸、あるいは横糸、あるいはすべて皮で作った物から、患部が消え去るならば、再びそれを洗わなければならない。そうすれば清くなるであろう。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 13:58"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p3.b4": {
+    "text": "これは羊毛または亜麻の衣服、あるいは縦糸、あるいは横糸、あるいはすべて皮で作った物に生じるらい病の患部について、それを清い物とし、または汚れた物とするためのおきてである。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 13:59"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

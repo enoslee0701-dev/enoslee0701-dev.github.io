@@ -1,0 +1,122 @@
+{
+  "leviticus.23.p1.b1": {
+    "text": "六日の間は仕事をしなければならない。第七日は全き休みの安息日であり、聖会である。どのような仕事もしてはならない",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 23:3"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.23.p1.b2": {
+    "text": "正月の十四日の夕は主の過越の祭である。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 23:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.23.p1.b3": {
+    "text": "わたしが与える地にはいって穀物を刈り入れるとき、あなたがたは穀物の初穂の束を、祭司のところへ携えてこなければならない。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 23:10"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.23.p1.b4": {
+    "text": "彼はあなたがたの受け入れられるように、その束を主の前に揺り動かすであろう",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 23:11"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.23.p2.b1": {
+    "text": "すなわち、第七の安息日の翌日までに、五十日を数えて、新穀の素祭を主にささげなければならない。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 23:16"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.23.p2.b2": {
+    "text": "あなたがたの地の穀物を刈り入れるときは、その刈入れにあたって、畑のすみずみまで刈りつくしてはならない。またあなたの穀物の落ち穂を拾ってはならない。貧しい者と寄留者のために、それを残しておかなければならない",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 23:22"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.23.p2.b3": {
+    "text": "七月一日をあなたがたの安息の日とし、ラッパを吹き鳴らして記念する聖会としなければならない。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 23:24"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.23.p2.b4": {
+    "text": "その日には、どのような仕事もしてはならない。これはあなたがたのために、あなたがたの神、主の前にあがないをなすべき贖罪の日だからである。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 23:28"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.23.p3.b1": {
+    "text": "七日の間あなたがたの神、主の前に楽しまなければならない。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 23:40"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.23.p3.b2": {
+    "text": "あなたがたは七日の間、仮庵に住み",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 23:42"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.23.p3.b3": {
+    "text": "これはわたしがイスラエルの人々をエジプトの国から導き出したとき、彼らを仮庵に住まわせた事を、あなたがたの代々の子孫に知らせるためである",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 23:43"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.23.p3.b4": {
+    "text": "モーセは主の定めの祭をイスラエルの人々に告げた。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 23:44"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

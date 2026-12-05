@@ -1,0 +1,82 @@
+{
+  "leviticus.19.p1.b1": {
+    "text": "……너희는 거룩하라 나 여호와 너희 하나님이 거룩함이니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 19:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.19.p1.b2": {
+    "text": "너희 각 사람은 부모를 경외하고 나의 안식일을 지키라 나는 너희 하나님 여호와니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 19:3"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.19.p1.b3": {
+    "text": "너희 땅의 곡물을 벨 때에 너는 밭 모퉁이까지 다 거두지 말고 너의 떨어진 이삭도 줍지 말며……가난한 사람과 타국인을 위하여 버려 두라 나는 너희 하나님 여호와니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 19:9-10"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.19.p1.b4": {
+    "text": "……품군의 삯을 아침까지 밤새도록 네게 두지 말며",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 19:13"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.19.p2.b1": {
+    "text": "……가난한 자의 편을 들지 말며 세력있는 자라고 두호하지 말고 공의로 사람을 재판할지며",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 19:15"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.19.p2.b2": {
+    "text": "원수를 갚지 말며 동포를 원망하지 말며 이웃 사랑하기를 네 몸과 같이 하라 나는 여호와니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 19:18"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.19.p2.b3": {
+    "text": "너희와 함께 있는 타국인을 너희 중에서 낳은 자 같이 여기며 자기같이 사랑하라 너희도 애굽 땅에서 객이 되었더니라……",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 19:34"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.19.p2.b4": {
+    "text": "공평한 저울과 공평한 추와 공평한 에바와 공평한 힌을 사용하라 나는 너희를 인도하여 애굽 땅에서 나오게 한 너희 하나님 여호와니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 19:36"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

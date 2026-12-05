@@ -1,0 +1,42 @@
+{
+  "leviticus.5.p1.b1": {
+    "text": "If someone sins by failing to testify when he hears a public charge about something he has witnessed, whether he has seen it or learned of it, he shall bear the iniquity.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 5:1"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.5.p1.b2": {
+    "text": "If someone incurs guilt in one of these ways, he must confess the sin he has committed,",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 5:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.5.p1.b3": {
+    "text": "If, however, he cannot afford a lamb, he may bring to the LORD as restitution for his sin two turtledoves or two young pigeons",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 5:7"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.5.p1.b4": {
+    "text": "In this way the priest will make atonement for him for any of these sins he has committed, and he will be forgiven.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 5:13"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

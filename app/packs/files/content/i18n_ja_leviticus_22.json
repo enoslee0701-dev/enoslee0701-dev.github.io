@@ -1,0 +1,42 @@
+{
+  "leviticus.22.p1.b1": {
+    "text": "日が入れば、彼は清くなるであろう。そののち、聖なる物を食べることができる。それは彼の食物だからである。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 22:7"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.22.p1.b2": {
+    "text": "またその家に生れた者も祭司の食物を食べることができる。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 22:11"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.22.p1.b3": {
+    "text": "その受け入れられるために、それは全きものでなければならない。それには、どんなきずもあってはならない。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 22:21"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.22.p1.b4": {
+    "text": "あなたがたの神となるために、あなたがたをエジプトの国から導き出した者である。わたしは主である」。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 22:33"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "leviticus.21.p1.b1": {
+    "text": "……祭司不可为民中的死人沾染自己……",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Leviticus 21:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "……祭⁠司不⁠可为民中⁠的死⁠人沾⁠染自⁠己……"
+  },
+  "leviticus.21.p1.b3": {
+    "text": "……你要以他为圣，因为我—使你们成圣的耶和华—是圣的。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Leviticus 21:8"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "……你⁠要以他为圣，因⁠为我—使你⁠们成圣的耶⁠和⁠华—是圣的。"
+  },
+  "leviticus.21.p1.b2": {
+    "text": "在弟兄中作大祭司、头上倒了膏油……不可蓬头散发，也不可撕裂衣服。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Leviticus 21:10"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "在弟⁠兄中作大⁠祭⁠司、头上倒⁠了膏⁠油……不⁠可蓬⁠头散⁠发，也不⁠可撕⁠裂衣⁠服。"
+  },
+  "leviticus.21.p1.b4": {
+    "text": "神的食物，无论是圣的，至圣的，他都可以吃。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Leviticus 21:22"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "神的食⁠物，无⁠论是圣的，至⁠圣的，他都⁠可⁠以吃。"
+  }
+}

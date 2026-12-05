@@ -1,0 +1,72 @@
+{
+  "leviticus.24.p1.b1": {
+    "text": "이스라엘 자손에게 명하여 감람을 찧어 낸 순결한 기름을 켜기 위하여 네게로 가져 오게 하고 끊이지 말고 등잔불을 켤지며",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 24:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.24.p1.b2": {
+    "text": "아론은 회막 안 증거궤 장 밖에서 저녁부터 아침까지 여호와 앞에 항상 등잔불을 정리할지니 너희 대대로 지킬 영원한 규례라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 24:3"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.24.p1.b3": {
+    "text": "항상 매 안식일에 이 떡을 여호와 앞에 진설할지니 이는 이스라엘 자손을 위한 것이요 영원한 언약이니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 24:8"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.24.p2.b1": {
+    "text": "이스라엘 여인의 아들이…한 이스라엘 사람과 진중에서 싸우다가",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 24:10"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.24.p2.b2": {
+    "text": "그들이 그를 가두고 여호와의 명령을 기다리더니",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 24:12"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.24.p2.b3": {
+    "text": "외국인에게든지 본토인에게든지 그 법을 동일히 할 것은 나는 너희 하나님 여호와임이니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 24:22"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.24.p2.b4": {
+    "text": "…이스라엘 자손이 여호와께서 모세에게 명하신대로 행하였더라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 24:23"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

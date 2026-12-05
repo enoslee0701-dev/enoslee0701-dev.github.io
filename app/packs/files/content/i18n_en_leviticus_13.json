@@ -1,0 +1,112 @@
+{
+  "leviticus.13.p1.b1": {
+    "text": "he must be brought to Aaron the priest or to one of his sons who is a priest.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 13:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p1.b2": {
+    "text": "the priest shall isolate the infected person for seven days.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 13:4"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p1.b3": {
+    "text": "the priest shall pronounce him clean; it is a rash. The person must wash his clothes and be clean.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 13:6"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p2.b1": {
+    "text": "But if the spot remains unchanged and does not spread, it is only the scar from the boil, and the priest shall pronounce him clean.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 13:23"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p2.b2": {
+    "text": "Now if a man loses his hair and is bald, he is still clean.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 13:40"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p2.b3": {
+    "text": "A diseased person must wear torn clothes and let his hair hang loose, and he must cover his mouth and cry out, ‘Unclean, unclean!’",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 13:45"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p2.b4": {
+    "text": "As long as he has the infection, he remains unclean. He must live alone in a place outside the camp.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 13:46"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p3.b1": {
+    "text": "if the mark in the fabric, leather, weave, knit, or leather article is green or red, then it is contaminated with mildew and must be shown to the priest.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 13:49"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p3.b2": {
+    "text": "Since the mildew is harmful, the article must be burned up.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 13:52"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p3.b3": {
+    "text": "If the mildew disappears from the fabric, weave, or knit, or any leather article after washing, then it is to be washed again, and it will be clean.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 13:58"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p3.b4": {
+    "text": "This is the law concerning a mildew contamination in wool or linen fabric, weave, or knit, or any leather article, for pronouncing it clean or unclean.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 13:59"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

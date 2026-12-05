@@ -1,0 +1,42 @@
+{
+  "leviticus.21.p1.b1": {
+    "text": "a priest is not to defile himself for a dead person among his people",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 21:1"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.21.p1.b3": {
+    "text": "He shall be holy to you, because I the LORD am holy—I who set you apart.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 21:8"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.21.p1.b2": {
+    "text": "The priest who is highest among his brothers, who has had the anointing oil poured on his head … must not let his hair hang loose or tear his garments.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 21:10"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.21.p1.b4": {
+    "text": "He may eat the most holy food of his God as well as the holy food,",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Leviticus 21:22"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

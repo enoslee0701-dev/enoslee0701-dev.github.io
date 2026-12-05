@@ -1,0 +1,46 @@
+{
+  "leviticus.22.p1.b1": {
+    "text": "日落的时候，他就洁净了，然后可以吃圣物，因为这是他的食物。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Leviticus 22:7"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "日落的时⁠候，他就洁⁠净了，然⁠后可⁠以吃圣物，因⁠为这是他⁠的食⁠物。"
+  },
+  "leviticus.22.p1.b2": {
+    "text": "……生在他家的人也可以吃。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Leviticus 22:11"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "……生在他⁠家的人也⁠可⁠以吃。"
+  },
+  "leviticus.22.p1.b3": {
+    "text": "……所献的必纯全无残疾的才蒙悦纳。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Leviticus 22:21"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "……所献的必纯全无残⁠疾的才蒙悦纳。"
+  },
+  "leviticus.22.p1.b4": {
+    "text": "……把你们从埃及地领出来，作你们的　神。我是耶和华。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Leviticus 22:33"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "……把你⁠们从埃⁠及地领出⁠来，作你⁠们的　神。我⁠是耶⁠和⁠华。"
+  }
+}

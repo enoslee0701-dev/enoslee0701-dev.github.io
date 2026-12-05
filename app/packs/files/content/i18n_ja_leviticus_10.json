@@ -1,0 +1,82 @@
+{
+  "leviticus.10.p1.b1": {
+    "text": "異火を主の前にささげた。これは主の命令に反することであったので、主の前から火が出て彼らを焼き滅ぼし",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 10:1-2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.10.p1.b2": {
+    "text": "主は、こう仰せられた。すなわち『わたしは、わたしに近づく者のうちに、わたしの聖なることを示し、すべての民の前に栄光を現すであろう』",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 10:3"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.10.p1.b3": {
+    "text": "アロンは黙していた。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 10:3"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.10.p1.b4": {
+    "text": "あなたがたは髪の毛を乱し、また衣服を裂いてはならない。あなたがたが死ぬことのないため",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 10:6"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.10.p2.b1": {
+    "text": "さてモーセは罪祭のやぎを、ていねいに捜したが、見よ、それがすでに焼かれていた",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 10:16"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.10.p2.b2": {
+    "text": "あなたがたは、なぜ罪祭のものを聖なる所で食べなかったのか。これはいと聖なる物であって、あなたがたが会衆の罪を負って、彼らのために主の前にあがないをするため、あなたがたに賜わった物である。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 10:17"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.10.p2.b3": {
+    "text": "きょう、彼らはその罪祭と燔祭とを主の前にささげたが、このような事がわたしに臨んだ。もしわたしが、きょう罪祭のものを食べたとしたら、主はこれを良しとせられたであろうか。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 10:19"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.10.p2.b4": {
+    "text": "モーセはこれを聞いて良しとした。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Leviticus 10:20"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

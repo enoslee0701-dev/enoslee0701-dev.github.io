@@ -1,0 +1,100 @@
+{
+  "id": "LEVITICUS_07_P002",
+  "book": "leviticus",
+  "chapter": 7,
+  "page": 2,
+  "ref": "7:22-38",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "LEVITICUS_07_P002",
+    "ratio": "2:3",
+    "master_version": 2
+  },
+  "panels": [
+    {
+      "id": "LEVITICUS_07_P002_F1",
+      "box": [
+        0,
+        0,
+        0.4932,
+        0.3952
+      ]
+    },
+    {
+      "id": "LEVITICUS_07_P002_F2",
+      "box": [
+        0.5,
+        0,
+        0.5,
+        0.3952
+      ]
+    },
+    {
+      "id": "LEVITICUS_07_P002_F3",
+      "box": [
+        0,
+        0.3991,
+        1,
+        0.1777
+      ]
+    },
+    {
+      "id": "LEVITICUS_07_P002_F4",
+      "box": [
+        0,
+        0.5807,
+        1,
+        0.4193
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "LEVITICUS_07_P002_B001",
+      "panel": "LEVITICUS_07_P002_F1",
+      "order": 1,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.2861,
+        0.0079,
+        0.1972,
+        0.0592
+      ],
+      "tail": null,
+      "text_key": "leviticus.7.p2.b1"
+    },
+    {
+      "id": "LEVITICUS_07_P002_B002",
+      "panel": "LEVITICUS_07_P002_F2",
+      "order": 2,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.515,
+        0.0079,
+        0.15,
+        0.0632
+      ],
+      "tail": null,
+      "text_key": "leviticus.7.p2.b2"
+    },
+    {
+      "id": "LEVITICUS_07_P002_B003",
+      "panel": "LEVITICUS_07_P002_F4",
+      "order": 3,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.04,
+        0.5933,
+        0.5,
+        0.0922
+      ],
+      "tail": null,
+      "text_key": "leviticus.7.p2.b3"
+    }
+  ]
+}

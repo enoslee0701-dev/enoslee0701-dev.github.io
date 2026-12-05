@@ -1,0 +1,112 @@
+{
+  "leviticus.13.p1.b1": {
+    "text": "จะ​ต้อง​นำ​ผู้​นั้น​มา​พบ​ปุโรหิต​อาโรน​หรือ​ลูก​ชาย​คน​หนึ่ง​คน​ใด​ของ​อาโรน​ที่​เป็น​ปุโรหิต",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Leviticus 13:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p1.b2": {
+    "text": "ปุโรหิต​จะ​ต้อง​กัก​ตัว​เขา​ไว้​ดู​อาการ​เป็น​เวลา​เจ็ด​วัน",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Leviticus 13:4"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p1.b3": {
+    "text": "ปุโรหิต​ก็​จะ​ประกาศ​ว่า​เขา​ไม่​เป็น​มลทิน เป็น​เพียง​ผื่น​ธรรมดา ผู้​นั้น​ต้อง​ซัก​เสื้อผ้า​ของ​ตน แล้ว​เขา​ก็​จะ​สะอาด",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Leviticus 13:6"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p2.b1": {
+    "text": "แต่​ถ้า​ลักษณะ​ของ​รอย​โรค​นั้น​ไม่​เปลี่ยนแปลง​และ​ไม่​ลุกลาม​ออก​ไป รอย​นี้​ก็​เป็น​เพียง​แผลเป็น​หลังจาก​เป็น​ฝี ปุโรหิต​ก็​จะ​ประกาศ​ว่า​เขา​ไม่​เป็น​มลทิน",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Leviticus 13:23"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p2.b2": {
+    "text": "ถ้า​ชาย​คน​ใด​ผม​ร่วง​จน​หัว​ล้าน​เลี่ยน เขา​ก็​ไม่​เป็น​มลทิน",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Leviticus 13:40"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p2.b3": {
+    "text": "ผู้​ใด​ถูก​ตรวจ​พบ​ว่า​เป็น​โรค​ที่​เป็น​มลทิน ผู้​นั้น​ต้อง​สวม​เสื้อผ้า​ฉีก​ขาด ปล่อย​ผม​รุงรัง​ปิด​ใบหน้า​ส่วน​ล่าง​และ​ร้อง​ว่า ‘เป็น​มลทิน! เป็น​มลทิน!’",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Leviticus 13:45"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p2.b4": {
+    "text": "ตราบใด​ที่​เขา​ยัง​เป็น​โรค​ติดต่อ เขา​ก็​เป็น​มลทิน และ​เขา​ต้อง​อยู่​ตาม​ลำพัง​นอก​ค่าย",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Leviticus 13:46"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p3.b1": {
+    "text": "มี​จุด​เขียว​หรือ​แดง สิ่ง​นั้น​ก็​มี​เชื้อรา​ที่​เป็น​มลทิน จะ​ต้อง​นำมา​ให้​ปุโรหิต​ดู",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Leviticus 13:49"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p3.b2": {
+    "text": "ปุโรหิต​ต้อง​เผา​เสื้อผ้า สิ่ง​ถักทอ​จาก​ขน​สัตว์​หรือ​ลินิน หรือ​เครื่อง​หนัง​ใด​ๆ ที่​ขึ้น​รา เนื่องจาก​มี​เชื้อรา​ที่​เป็น​มลทิน",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Leviticus 13:52"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p3.b3": {
+    "text": "แต่​ถ้า​ซักล้าง​แล้ว​และ​กำจัด​เชื้อรา​ออก​ไป​ได้ ก็​ให้​นำ​ไป​ซัก​อีก​รอบ จึง​จะ​ถือ​ว่า​สิ่ง​นั้น​สะอาด",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Leviticus 13:58"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.13.p3.b4": {
+    "text": "ทั้งหมด​นี้​คือ​กฎ​ระเบียบ​เกี่ยวกับ​เชื้อรา​ที่​เป็น​มลทิน​ใน​เสื้อผ้า​ทำ​จาก​ขน​สัตว์​หรือ​ผ้า​ลินิน สิ่ง​ถักทอ หรือ​เครื่อง​หนัง​ใด​ๆ เพื่อ​จะ​บอก​ได้​ว่า​เป็น​มลทิน​หรือ​ไม่",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Leviticus 13:59"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

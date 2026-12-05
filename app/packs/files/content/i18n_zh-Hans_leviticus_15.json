@@ -1,0 +1,46 @@
+{
+  "leviticus.15.p1.b1": {
+    "text": "患漏症人所摸的瓦器就必打破；所摸的一切木器也必用水涮洗。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Leviticus 15:12"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "患漏症人所摸的瓦⁠器就必打⁠破；所摸的一⁠切木⁠器也必用⁠水涮洗。"
+  },
+  "leviticus.15.p1.b2": {
+    "text": "那摸患漏症人身体的，必不洁净到晚上，并要洗衣服，用水洗澡。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Leviticus 15:7"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "那摸患漏症人身⁠体的，必不洁⁠净到晚⁠上，并要洗⁠衣⁠服，用⁠水洗⁠澡。"
+  },
+  "leviticus.15.p1.b3": {
+    "text": "患漏症的人痊愈了，就要为洁净自己计算七天，也必洗衣服，用活水洗身，就洁净了。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Leviticus 15:13"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "患漏症的人痊愈了，就⁠要为洁⁠净自⁠己计⁠算七⁠天，也必洗⁠衣⁠服，用活水⁠洗身，就洁⁠净了。"
+  },
+  "leviticus.15.p1.b4": {
+    "text": "你们要这样使以色列人与他们的污秽隔绝，免得他们玷污我的帐幕，就因自己的污秽死亡。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Leviticus 15:31"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你⁠们要这⁠样使以⁠色列⁠人与他⁠们的污⁠秽隔⁠绝，免⁠得他⁠们玷⁠污我⁠的帐幕，就⁠因自⁠己的污⁠秽死⁠亡。"
+  }
+}

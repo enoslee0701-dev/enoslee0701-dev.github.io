@@ -1,0 +1,42 @@
+{
+  "leviticus.20.p1.b1": {
+    "text": "너희는 스스로 깨끗케 하여 거룩할지어다 나는 너희 하나님 여호와니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 20:7"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.20.p1.b2": {
+    "text": "너희는 내 규례를 지켜 행하라 나는 너희를 거룩케 하는 여호와니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 20:8"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.20.p1.b3": {
+    "text": "내가 전에 너희에게 이르기를 너희가 그들의 땅을 기업으로 얻을 것이라 내가 그 땅 곧 젖과 꿀이 흐르는 땅으로 너희에게 주어 유업을 삼게 하리라 하였노라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 20:24"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.20.p1.b4": {
+    "text": "너희는 내게 거룩할지어다 이는 나 여호와가 거룩하고 내가 또 너희로 나의 소유를 삼으려고 너희를 만민 중에서 구별하였음이니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 20:26"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

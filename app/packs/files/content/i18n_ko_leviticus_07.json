@@ -1,0 +1,62 @@
+{
+  "leviticus.7.p1.b1": {
+    "text": "무릇 소제물은 기름 섞은 것이나 마른 것이나 아론의 모든 자손이 평균히 분배할 것이니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 7:10"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.7.p1.b2": {
+    "text": "또 유교병을 화목제의 감사 희생과 함께 그 예물에 드리되",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 7:13"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.7.p1.b3": {
+    "text": "감사함으로 드리는 화목제 희생의 고기는 드리는 그 날에 먹을 것이요 조금이라도 이튿날 아침까지 두지 말 것이니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 7:15"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.7.p2.b1": {
+    "text": "너희의 사는 모든 곳에서 무슨 피든지 새나 짐승의 피를 먹지 말라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 7:26"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.7.p2.b2": {
+    "text": "여호와의 화제는 그 사람이 자기 손으로 가져올지니 곧 그 제물의 기름과 가슴을 가져올 것이요 제사장은 그 가슴을 여호와 앞에 흔들어 요제를 삼고",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 7:30"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.7.p2.b3": {
+    "text": "이는 번제와 소제와 속죄제와 속건제와 위임제와 화목제의 규례라 … 시내산에서 이같이 모세에게 명하셨더라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 7:37-38"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

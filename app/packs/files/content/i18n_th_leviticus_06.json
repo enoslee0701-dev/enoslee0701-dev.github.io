@@ -1,0 +1,82 @@
+{
+  "leviticus.6.p1.b1": {
+    "text": "พวก​เขา​ต้อง​ชดใช้​ให้​เต็ม​ราคา และ​เพิ่ม​อีก​หนึ่ง​ใน​ห้า​ของ​ราคา​นั้น​ให้​กับ​เจ้าของ​ใน​วันที่​เขา​ถวาย​เครื่อง​บูชา​ลบ​ความ​ผิด",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Leviticus 6:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.6.p1.b2": {
+    "text": "แล้ว​เขา​จะ​ได้รับ​การ​อภัย​สำหรับ​ความ​ผิด​เหล่า​นี้​ที่​ได้​ทำ​ไป",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Leviticus 6:7"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.6.p1.b3": {
+    "text": "จาก​นั้น​เขา​ต้อง​เปลี่ยน​เสื้อผ้า แล้ว​นำ​เถ้า​ออก​นอก​ค่าย​พักแรม​ไป​ยัง​ที่​ที่​ไม่​เป็น​มลทิน​ตาม​ระเบียบ​พิธี",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Leviticus 6:11"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.6.p1.b4": {
+    "text": "จง​ให้​ไฟ​ลุกโชน​อยู่​ที่​แท่น​ตลอด​เวลา อย่า​ให้​ดับ​เลย",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Leviticus 6:13"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.6.p2.b1": {
+    "text": "อาโรน​และ​พวก​ลูก​ชาย​จะ​กิน​ส่วน​ที่​เหลือ แต่​ต้อง​กิน​โดย​ไม่​ใส่​ยีสต์​ใน​บริเวณ​สถาน​นมัสการ​คือ​ใน​ลาน​เต็นท์​นัด​พบ",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Leviticus 6:16"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.6.p2.b2": {
+    "text": "คือ​แป้ง​ละเอียด​หนึ่ง​ใน​สิบ​เอฟาห์ เป็น​ธัญ​บูชา​ที่​ถวาย​เป็น​ประจำ ครึ่ง​หนึ่ง​ถวาย​ตอน​เช้า อีก​ครึ่ง​หนึ่ง​ถวาย​ตอน​เย็น",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Leviticus 6:20"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.6.p2.b3": {
+    "text": "ปุโรหิต​ผู้​ประกอบ​พิธี​จะ​กิน​เครื่อง​บูชา​นี้​ใน​บริเวณ​สถาน​นมัสการ​คือ​ใน​ลาน​เต็นท์​นัด​พบ",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Leviticus 6:26"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.6.p2.b4": {
+    "text": "ถ้า​เลือด​กระเซ็น​ไป​เปื้อน​เสื้อผ้า จะ​ต้อง​ซัก​ใน​บริเวณ​สถาน​นมัสการ",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Leviticus 6:27"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

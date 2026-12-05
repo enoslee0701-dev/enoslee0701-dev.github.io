@@ -1,0 +1,72 @@
+{
+  "leviticus.1.p1.b1": {
+    "text": "이스라엘 자손에게 고하여 이르라 너희 중에 누구든지 여호와께 예물을 드리려거든 생축 중에서 소나 양으로 예물을 드릴지니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 1:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.1.p1.b2": {
+    "text": "흠 없는 수컷으로 회막문에서 여호와 앞에 열납하시도록 드릴지니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 1:3"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.1.p1.b3": {
+    "text": "그가 번제물의 머리에 안수할지니 그리하면 열납되어 그를 위하여 속죄가 될 것이라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 1:4"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.1.p1.b4": {
+    "text": "제사장은 그 전부를 단 위에 불살라 번제를 삼을지니 이는 화제라 여호와께 향기로운 냄새니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 1:9"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.1.p2.b5": {
+    "text": "만일 그 예물이 떼의 양이나 염소의 번제이면 흠 없는 수컷으로 드릴지니",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 1:10"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.1.p2.b6": {
+    "text": "만일 여호와께 드리는 예물이 새의 번제이면 산비둘기나 집비둘기 새끼로 예물을 삼을 것이요",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 1:14"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "leviticus.1.p2.b7": {
+    "text": "번제를 삼을지니 이는 화제라 여호와께 향기로운 냄새니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Leviticus 1:17"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}
