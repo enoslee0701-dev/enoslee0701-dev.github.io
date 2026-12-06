@@ -1,0 +1,82 @@
+{
+  "deuteronomy.16.p1.b1": {
+    "text": "あなたはアビブの月を守って、あなたの神、主のために過越の祭を行わなければならない",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Deuteronomy 16:1"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.16.p1.b2": {
+    "text": "七日のあいだ、種入れぬパンすなわち悩みのパンを、それと共に食べなければならない",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Deuteronomy 16:3"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.16.p1.b3": {
+    "text": "あなたがエジプトの国から出るとき、急いで出たからである",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Deuteronomy 16:3"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.16.p1.b4": {
+    "text": "こうして世に生きながらえる日の間、エジプトの国から出てきた日を常に覚えなければならない。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Deuteronomy 16:3"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.16.p2.b1": {
+    "text": "また七週間を数えなければならない。すなわち穀物に、かまを入れ始める時から七週間を数え始めなければならない。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Deuteronomy 16:9"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.16.p2.b2": {
+    "text": "その祭の時には、あなたはむすこ、娘、しもべ、はしためおよび町の内におるレビびと、寄留の他国人、孤児、寡婦と共に喜び楽しまなければならない。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Deuteronomy 16:14"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.16.p2.b3": {
+    "text": "あなたはさばきを曲げてはならない。人をかたより見てはならない。また賄賂を取ってはならない",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Deuteronomy 16:19"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.16.p2.b4": {
+    "text": "ただ公義をのみ求めなければならない",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Deuteronomy 16:20"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "deuteronomy.22.p1.b1": {
+    "text": "If you see your brother’s ox or sheep straying, you must not ignore it; be sure to return it to your brother.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Deuteronomy 22:1"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.22.p1.b2": {
+    "text": "you must not ignore it; you must help him lift it up.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Deuteronomy 22:4"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.22.p1.b3": {
+    "text": "You may take the young, but be sure to let the mother go, so that it may be well with you and that you may prolong your days.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Deuteronomy 22:7"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.22.p1.b4": {
+    "text": "If you build a new house, you are to construct a railing around your roof, so that you do not bring bloodguilt on your house if someone falls from it.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Deuteronomy 22:8"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.22.p2.b1": {
+    "text": "Then the elders of that city shall take the man and punish him.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Deuteronomy 22:18"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.22.p2.b2": {
+    "text": "You must purge the evil from Israel.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Deuteronomy 22:22"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

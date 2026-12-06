@@ -1,0 +1,72 @@
+{
+  "deuteronomy.30.p1.b1": {
+    "text": "you call them to mind in all the nations to which the LORD your God has banished you",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Deuteronomy 30:1"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.30.p1.b2": {
+    "text": "He will restore you from captivity and have compassion on you and gather you from all the nations to which the LORD your God has scattered you.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Deuteronomy 30:3"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.30.p1.b3": {
+    "text": "The LORD your God will circumcise your hearts and the hearts of your descendants, and you will love Him with all your heart and with all your soul, so that you may live.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Deuteronomy 30:6"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.30.p1.b4": {
+    "text": "But the word is very near you; it is in your mouth and in your heart, so that you may obey it.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Deuteronomy 30:14"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.30.p2.b1": {
+    "text": "See, I have set before you today life and goodness, as well as death and disaster.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Deuteronomy 30:15"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.30.p2.b2": {
+    "text": "I call heaven and earth as witnesses against you today that I have set before you life and death, blessing and cursing. Therefore choose life, so that you and your descendants may live",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Deuteronomy 30:19"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.30.p2.b3": {
+    "text": "For He is your life, and He will prolong your life",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Deuteronomy 30:20"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

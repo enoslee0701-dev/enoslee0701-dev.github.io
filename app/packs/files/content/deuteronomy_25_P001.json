@@ -1,0 +1,76 @@
+{
+  "id": "DEUTERONOMY_25_P001",
+  "book": "deuteronomy",
+  "chapter": 25,
+  "page": 1,
+  "ref": "25:1-10",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "DEUTERONOMY_25_P001",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "DEUTERONOMY_25_P001_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.5065
+      ]
+    },
+    {
+      "id": "DEUTERONOMY_25_P001_F2",
+      "box": [
+        0,
+        0.5098,
+        0.5479,
+        0.4902
+      ]
+    },
+    {
+      "id": "DEUTERONOMY_25_P001_F3",
+      "box": [
+        0.5537,
+        0.5098,
+        0.4463,
+        0.4902
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "DEUTERONOMY_25_P001_B001",
+      "panel": "DEUTERONOMY_25_P001_F1",
+      "order": 1,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.03,
+        0.0152,
+        0.52,
+        0.0911
+      ],
+      "tail": null,
+      "text_key": "deuteronomy.25.p1.b1"
+    },
+    {
+      "id": "DEUTERONOMY_25_P001_B002",
+      "panel": "DEUTERONOMY_25_P001_F3",
+      "order": 2,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.5671,
+        0.5294,
+        0.2454,
+        0.098
+      ],
+      "tail": null,
+      "text_key": "deuteronomy.25.p1.b2"
+    }
+  ]
+}

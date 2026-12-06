@@ -1,0 +1,118 @@
+{
+  "id": "DEUTERONOMY_28_P001",
+  "book": "deuteronomy",
+  "chapter": 28,
+  "page": 1,
+  "ref": "28:1-14",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "DEUTERONOMY_28_P001",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "DEUTERONOMY_28_P001_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.2487
+      ]
+    },
+    {
+      "id": "DEUTERONOMY_28_P001_F2",
+      "box": [
+        0,
+        0.252,
+        1,
+        0.4486
+      ]
+    },
+    {
+      "id": "DEUTERONOMY_28_P001_F3",
+      "box": [
+        0,
+        0.7038,
+        0.4121,
+        0.2962
+      ]
+    },
+    {
+      "id": "DEUTERONOMY_28_P001_F4",
+      "box": [
+        0.417,
+        0.7038,
+        0.583,
+        0.2962
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "DEUTERONOMY_28_P001_B001",
+      "panel": "DEUTERONOMY_28_P001_F1",
+      "order": 1,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.03,
+        0.0075,
+        0.5,
+        0.0646
+      ],
+      "tail": [
+        0.28,
+        0.097
+      ],
+      "text_key": "deuteronomy.28.p1.b1"
+    },
+    {
+      "id": "DEUTERONOMY_28_P001_B002",
+      "panel": "DEUTERONOMY_28_P001_F2",
+      "order": 2,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.03,
+        0.2655,
+        0.42,
+        0.0628
+      ],
+      "tail": null,
+      "text_key": "deuteronomy.28.p1.b2"
+    },
+    {
+      "id": "DEUTERONOMY_28_P001_B003",
+      "panel": "DEUTERONOMY_28_P001_F2",
+      "order": 3,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.6,
+        0.6199,
+        0.37,
+        0.0628
+      ],
+      "tail": null,
+      "text_key": "deuteronomy.28.p1.b3"
+    },
+    {
+      "id": "DEUTERONOMY_28_P001_B004",
+      "panel": "DEUTERONOMY_28_P001_F4",
+      "order": 4,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.6793,
+        0.7127,
+        0.3031,
+        0.0592
+      ],
+      "tail": null,
+      "text_key": "deuteronomy.28.p1.b4"
+    }
+  ]
+}

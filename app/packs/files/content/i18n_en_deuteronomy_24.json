@@ -1,0 +1,82 @@
+{
+  "deuteronomy.24.p1.b1": {
+    "text": "If a man is newly married, he must not be sent to war or be pressed into any duty. For one year he is free to stay at home and bring joy to the wife he has married.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Deuteronomy 24:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.24.p1.b2": {
+    "text": "Remember what the LORD your God did to Miriam on the journey after you came out of Egypt.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Deuteronomy 24:9"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.24.p1.b3": {
+    "text": "You are to stand outside while the man to whom you are lending brings the security out to you.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Deuteronomy 24:11"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.24.p1.b4": {
+    "text": "be sure to return it to him by sunset, so that he may sleep in his own cloak and bless you…",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Deuteronomy 24:13"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.24.p2.b1": {
+    "text": "You are to pay his wages each day before sunset, because he is poor and depends on them…",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Deuteronomy 24:15"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.24.p2.b2": {
+    "text": "If you are harvesting in your field and forget a sheaf there, do not go back to get it. It is to be left for the foreigner, the fatherless, and the widow…",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Deuteronomy 24:19"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.24.p2.b3": {
+    "text": "When you beat the olives from your trees, you must not go over the branches again. What remains will be for the foreigner, the fatherless, and the widow.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Deuteronomy 24:20"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.24.p2.b4": {
+    "text": "Remember that you were slaves in the land of Egypt. Therefore I am commanding you to do this.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Deuteronomy 24:22"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

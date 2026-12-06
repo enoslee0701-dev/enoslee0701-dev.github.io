@@ -1,0 +1,68 @@
+{
+  "deuteronomy.22.p1.b1": {
+    "text": "你若看见弟兄的牛或羊失迷了路，不可佯为不见，总要把它牵回来交给你的弟兄。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Deuteronomy 22:1"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你若看⁠见弟⁠兄的牛或羊失迷了路，不⁠可佯为不⁠见，总要把它牵回⁠来交⁠给你⁠的弟⁠兄。"
+  },
+  "deuteronomy.22.p1.b2": {
+    "text": "……不可佯为不见，总要帮助他拉起来。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Deuteronomy 22:4"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "……不⁠可佯为不⁠见，总要帮⁠助他拉起⁠来。"
+  },
+  "deuteronomy.22.p1.b3": {
+    "text": "总要放母，只可取雏；这样你就可以享福，日子得以长久。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Deuteronomy 22:7"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "总要放母，只⁠可取雏；这⁠样你就可⁠以享⁠福，日⁠子得⁠以长⁠久。"
+  },
+  "deuteronomy.22.p1.b4": {
+    "text": "你若建造房屋，要在房上的四围安栏杆，免得有人从房上掉下来，流血的罪就归于你家。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Deuteronomy 22:8"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "你若建⁠造房⁠屋，要在房上的四围安栏⁠杆，免⁠得有⁠人从房上掉下⁠来，流⁠血的罪就归⁠于你家。"
+  },
+  "deuteronomy.22.p2.b1": {
+    "text": "本城的长老要拿住那人，惩治他……",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Deuteronomy 22:18"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "本⁠城的长⁠老要拿⁠住那人，惩治他……"
+  },
+  "deuteronomy.22.p2.b2": {
+    "text": "……这样，就把那恶从以色列中除掉。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Deuteronomy 22:22"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "……这⁠样，就⁠把那恶从以⁠色⁠列中除⁠掉。"
+  }
+}

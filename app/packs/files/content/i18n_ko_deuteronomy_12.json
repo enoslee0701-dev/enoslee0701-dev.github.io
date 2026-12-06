@@ -1,0 +1,72 @@
+{
+  "deuteronomy.12.p1.b1": {
+    "text": "…너희가 평생에 지켜 행할 규례와 법도는 이러하니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Deuteronomy 12:1"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.12.p1.b2": {
+    "text": "그 단을 헐며 주상을 깨뜨리며 아세라 상을 불사르고…",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Deuteronomy 12:3"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.12.p1.b3": {
+    "text": "오직 너희 하나님 여호와께서 자기 이름을 두시려고 너희 모든 지파 중에서 택하신 곳인 그 거하실 곳으로 찾아 나아가서…",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Deuteronomy 12:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.12.p1.b4": {
+    "text": "거기 곧 너희 하나님 여호와 앞에서 먹고 너희 하나님 여호와께서 너희 손으로 수고한 일에 복 주심을 인하여 너희와 너희 가족이 즐거워할지니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Deuteronomy 12:7"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.12.p2.b1": {
+    "text": "오직 크게 삼가서 그 피는 먹지 말라 피는 그 생명인즉…",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Deuteronomy 12:23"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.12.p2.b2": {
+    "text": "너는 삼가서 네 땅에 거하는 동안에 레위인을 저버리지 말지니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Deuteronomy 12:19"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.12.p2.b3": {
+    "text": "내가 너희에게 명하는 이 모든 말을 너희는 지켜 행하고 그것에 가감하지 말지니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Deuteronomy 12:32"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

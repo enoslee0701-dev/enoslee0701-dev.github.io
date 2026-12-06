@@ -1,0 +1,82 @@
+{
+  "deuteronomy.7.p1.b1": {
+    "text": "…네 앞에서 여러 민족 … 곧 너보다 많고 힘이 있는 일곱 족속",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Deuteronomy 7:1"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.7.p1.b2": {
+    "text": "네 하나님 여호와께서 지상 만민 중에서 너를 자기 기업의 백성으로 택하셨나니",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Deuteronomy 7:6"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.7.p1.b3": {
+    "text": "여호와께서 너희를 기뻐하시고 너희를 택하심은 너희가 다른 민족보다 수효가 많은 연고가 아니라 너희는 모든 민족 중에 가장 적으니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Deuteronomy 7:7"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.7.p1.b4": {
+    "text": "…오직 네 하나님 여호와는 하나님이시요 신실하신 하나님이시라 그를 사랑하고 그 계명을 지키는 자에게는 천대까지 그 언약을 이행하시며 인애를 베푸시되…",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Deuteronomy 7:9"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.7.p2.b1": {
+    "text": "곧 너를 사랑하시고 복을 주사 … 곡식과 포도주와 기름을 풍성케 하시고 네 소와 양을 번식케 하시리니",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Deuteronomy 7:13"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.7.p2.b2": {
+    "text": "네가 혹시 심중에 이르기를 이 민족들이 나보다 많으니 내가 어찌 그를 쫓아 낼 수 있으리요 하리라마는",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Deuteronomy 7:17"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.7.p2.b3": {
+    "text": "너는 그들을 두려워 말라 너희 하나님 여호와 곧 크고 두려운 하나님이 너희 중에 계심이니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Deuteronomy 7:21"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.7.p2.b4": {
+    "text": "네 하나님 여호와께서 이 민족들을 네 앞에서 점점 쫓아내시리니…",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Deuteronomy 7:22"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "id": "DEUTERONOMY_26_P002",
+  "book": "deuteronomy",
+  "chapter": 26,
+  "page": 2,
+  "ref": "26:12-19",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "DEUTERONOMY_26_P002",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "DEUTERONOMY_26_P002_F1",
+      "box": [
+        0,
+        0,
+        0.5234,
+        0.3372
+      ]
+    },
+    {
+      "id": "DEUTERONOMY_26_P002_F2",
+      "box": [
+        0.5293,
+        0,
+        0.4707,
+        0.3372
+      ]
+    },
+    {
+      "id": "DEUTERONOMY_26_P002_F3",
+      "box": [
+        0,
+        0.3411,
+        1,
+        0.6589
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "DEUTERONOMY_26_P002_B001",
+      "panel": "DEUTERONOMY_26_P002_F1",
+      "order": 1,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.2094,
+        0.0067,
+        0.2983,
+        0.0438
+      ],
+      "tail": null,
+      "text_key": "deuteronomy.26.p2.b1"
+    },
+    {
+      "id": "DEUTERONOMY_26_P002_B002",
+      "panel": "DEUTERONOMY_26_P002_F2",
+      "order": 2,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.6234,
+        0.0067,
+        0.2165,
+        0.0573
+      ],
+      "tail": [
+        0.7316,
+        0.0977
+      ],
+      "text_key": "deuteronomy.26.p2.b2"
+    },
+    {
+      "id": "DEUTERONOMY_26_P002_B003",
+      "panel": "DEUTERONOMY_26_P002_F3",
+      "order": 3,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.03,
+        0.3543,
+        0.48,
+        0.079
+      ],
+      "tail": [
+        0.27,
+        0.4992
+      ],
+      "text_key": "deuteronomy.26.p2.b3"
+    },
+    {
+      "id": "DEUTERONOMY_26_P002_B004",
+      "panel": "DEUTERONOMY_26_P002_F3",
+      "order": 4,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.03,
+        0.4399,
+        0.44,
+        0.0527
+      ],
+      "tail": [
+        0.25,
+        0.5585
+      ],
+      "text_key": "deuteronomy.26.p2.b4"
+    }
+  ]
+}

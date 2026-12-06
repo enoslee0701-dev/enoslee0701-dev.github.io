@@ -1,0 +1,118 @@
+{
+  "id": "DEUTERONOMY_03_P003",
+  "book": "deuteronomy",
+  "chapter": 3,
+  "page": 3,
+  "ref": "3:23-29",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "DEUTERONOMY_03_P003",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "DEUTERONOMY_03_P003_F1",
+      "box": [
+        0,
+        0,
+        0.498,
+        0.2747
+      ]
+    },
+    {
+      "id": "DEUTERONOMY_03_P003_F2",
+      "box": [
+        0.5039,
+        0,
+        0.4961,
+        0.2747
+      ]
+    },
+    {
+      "id": "DEUTERONOMY_03_P003_F3",
+      "box": [
+        0,
+        0.278,
+        1,
+        0.377
+      ]
+    },
+    {
+      "id": "DEUTERONOMY_03_P003_F4",
+      "box": [
+        0,
+        0.6576,
+        1,
+        0.3424
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "DEUTERONOMY_03_P003_B001",
+      "panel": "DEUTERONOMY_03_P003_F1",
+      "order": 1,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.1992,
+        0.0082,
+        0.2838,
+        0.0686
+      ],
+      "tail": [
+        0.3411,
+        0.1043
+      ],
+      "text_key": "deuteronomy.3.p3.b1"
+    },
+    {
+      "id": "DEUTERONOMY_03_P003_B002",
+      "panel": "DEUTERONOMY_03_P003_F2",
+      "order": 2,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.5237,
+        0.0082,
+        0.4464,
+        0.0412
+      ],
+      "tail": null,
+      "text_key": "deuteronomy.3.p3.b2"
+    },
+    {
+      "id": "DEUTERONOMY_03_P003_B003",
+      "panel": "DEUTERONOMY_03_P003_F3",
+      "order": 3,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.3,
+        0.2893,
+        0.66,
+        0.0414
+      ],
+      "tail": null,
+      "text_key": "deuteronomy.3.p3.b3"
+    },
+    {
+      "id": "DEUTERONOMY_03_P003_B004",
+      "panel": "DEUTERONOMY_03_P003_F4",
+      "order": 4,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.47,
+        0.6644,
+        0.51,
+        0.0445
+      ],
+      "tail": null,
+      "text_key": "deuteronomy.3.p3.b4"
+    }
+  ]
+}

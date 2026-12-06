@@ -1,0 +1,82 @@
+{
+  "deuteronomy.15.p1.b1": {
+    "text": "매 칠년 끝에 면제하라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Deuteronomy 15:1"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.15.p1.b2": {
+    "text": "무릇 그 이웃에게 꾸어준 채주는 그것을 면제하고 그 이웃에게나 그 형제에게 독촉하지 말지니…",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Deuteronomy 15:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.15.p1.b3": {
+    "text": "제 칠년 면제년이 가까왔다",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Deuteronomy 15:9"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.15.p1.b4": {
+    "text": "…너는 반드시 네 경내 네 형제의 곤란한 자와 궁핍한 자에게 네 손을 펼지니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Deuteronomy 15:11"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.15.p2.b1": {
+    "text": "…육년을 너를 섬겼거든 제 칠년에 너는 그를 놓아 자유하게 할 것이요",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Deuteronomy 15:12"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.15.p2.b2": {
+    "text": "네 양 무리 중에서와 타작 마당에서와 포도주 틀에서 그에게 후히 줄지니 곧 네 하나님 여호와께서 네게 복을 주신대로 그에게 줄지니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Deuteronomy 15:14"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.15.p2.b3": {
+    "text": "너는 애굽 땅 종 되었던 것과 네 하나님 여호와께서 너를 속하셨음을 기억하라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Deuteronomy 15:15"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.15.p2.b4": {
+    "text": "내가 주인을 떠나지 아니하겠노라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Deuteronomy 15:16"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

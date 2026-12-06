@@ -1,0 +1,133 @@
+{
+  "id": "DEUTERONOMY_05_P003",
+  "book": "deuteronomy",
+  "chapter": 5,
+  "page": 3,
+  "ref": "5:16-21",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "DEUTERONOMY_05_P003",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "DEUTERONOMY_05_P003_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.4193
+      ]
+    },
+    {
+      "id": "DEUTERONOMY_05_P003_F2",
+      "box": [
+        0,
+        0.4238,
+        0.3281,
+        0.2878
+      ]
+    },
+    {
+      "id": "DEUTERONOMY_05_P003_F3",
+      "box": [
+        0.335,
+        0.4238,
+        0.3438,
+        0.2878
+      ]
+    },
+    {
+      "id": "DEUTERONOMY_05_P003_F4",
+      "box": [
+        0.6855,
+        0.4238,
+        0.3145,
+        0.2878
+      ]
+    },
+    {
+      "id": "DEUTERONOMY_05_P003_F5",
+      "box": [
+        0,
+        0.7155,
+        0.4443,
+        0.2845
+      ]
+    },
+    {
+      "id": "DEUTERONOMY_05_P003_F6",
+      "box": [
+        0.4512,
+        0.7155,
+        0.5488,
+        0.2845
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "DEUTERONOMY_05_P003_B001",
+      "panel": "DEUTERONOMY_05_P003_F1",
+      "order": 1,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.62,
+        0.0126,
+        0.36,
+        0.1006
+      ],
+      "tail": null,
+      "text_key": "deuteronomy.5.p3.b1"
+    },
+    {
+      "id": "DEUTERONOMY_05_P003_B002",
+      "panel": "DEUTERONOMY_05_P003_F2",
+      "order": 2,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.0164,
+        0.4324,
+        0.2952,
+        0.0633
+      ],
+      "tail": null,
+      "text_key": "deuteronomy.5.p3.b2"
+    },
+    {
+      "id": "DEUTERONOMY_05_P003_B003",
+      "panel": "DEUTERONOMY_05_P003_F5",
+      "order": 3,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.0133,
+        0.724,
+        0.2132,
+        0.0512
+      ],
+      "tail": null,
+      "text_key": "deuteronomy.5.p3.b3"
+    },
+    {
+      "id": "DEUTERONOMY_05_P003_B004",
+      "panel": "DEUTERONOMY_05_P003_F6",
+      "order": 4,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.8024,
+        0.724,
+        0.1865,
+        0.0739
+      ],
+      "tail": null,
+      "text_key": "deuteronomy.5.p3.b4"
+    }
+  ]
+}

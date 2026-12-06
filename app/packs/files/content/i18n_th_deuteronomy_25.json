@@ -1,0 +1,62 @@
+{
+  "deuteronomy.25.p1.b1": {
+    "text": "อย่า​เอา​ตะกร้อ​ครอบ​ปาก​วัว​ซึ่ง​นวด​ข้าว​อยู่",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Deuteronomy 25:4"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.25.p1.b2": {
+    "text": "ใน​อิสราเอล​จะ​รู้จัก​ตระกูล​ของ​ชาย​ผู้​นั้น​ว่า​เป็น​ครอบครัว​ของ​คน​ที่​ถูก​ถอด​รองเท้า​ออก”",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Deuteronomy 25:10"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.25.p2.b1": {
+    "text": "อย่า​มี​ตุ้ม​น้ำหนัก​ที่​ต่าง​กัน​ไว้​ใน​ถุง​ของ​ท่าน อัน​หนึ่ง​หนัก อัน​หนึ่ง​เบา",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Deuteronomy 25:13"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.25.p2.b2": {
+    "text": "จง​ใช้​มาตรา​ชั่ง ตวง วัด ที่​ถูกต้อง​แม่นยำ​และ​เที่ยง​ตรง",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Deuteronomy 25:15"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.25.p2.b3": {
+    "text": "อย่า​ลืม​สิ่ง​ที่​ชาว​อามาเลข​ทำ​แก่​ท่าน​เมื่อ​ท่าน​ออก​มา​จาก​อียิปต์",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Deuteronomy 25:17"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.25.p2.b4": {
+    "text": "จง​ลบ​ชื่อ​ของ​อามาเลข​ออก​จาก​ภายใต้​ฟ้าสวรรค์ อย่า​ลืม​ข้อ​นี้!",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Deuteronomy 25:19"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

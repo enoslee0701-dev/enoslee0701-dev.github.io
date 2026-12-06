@@ -1,0 +1,62 @@
+{
+  "deuteronomy.22.p1.b1": {
+    "text": "あなたの兄弟の牛、または羊の迷っているのを見て、それを見捨てておいてはならない。必ずそれを兄弟のところへ連れて帰らなければならない。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Deuteronomy 22:1"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.22.p1.b2": {
+    "text": "見捨てておいてはならない。必ずそれを助け起さなければならない。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Deuteronomy 22:4"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.22.p1.b3": {
+    "text": "必ず母鳥を去らせ、ただ雛だけを取らなければならない。そうすればあなたはさいわいを得、長く生きながらえることができるであろう。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Deuteronomy 22:7"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.22.p1.b4": {
+    "text": "新しい家を建てる時は、屋根に欄干を設けなければならない。それは人が屋根から落ちて、血のとがをあなたの家に帰することのないようにするためである。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Deuteronomy 22:8"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.22.p2.b1": {
+    "text": "その時、町の長老たちは、その人を捕えて撃ち懲らし、",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Deuteronomy 22:18"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.22.p2.b2": {
+    "text": "こうしてイスラエルのうちから悪を除き去らなければならない。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Deuteronomy 22:22"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

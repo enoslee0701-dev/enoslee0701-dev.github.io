@@ -1,0 +1,72 @@
+{
+  "deuteronomy.12.p1.b1": {
+    "text": "…あなたがたが世に生きながらえている間、守り行わなければならない定めと、おきてである",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Deuteronomy 12:1"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.12.p1.b2": {
+    "text": "その祭壇をこぼち、柱を砕き、アシラ像を火で焼き…",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Deuteronomy 12:3"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.12.p1.b3": {
+    "text": "あなたがたの神、主がその名を置くために、あなたがたの全部族のうちから選ばれる場所、すなわち主のすまいを尋ね求めて、そこに行き…",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Deuteronomy 12:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.12.p1.b4": {
+    "text": "そこであなたがたの神、主の前で食べ、あなたがたも、家族も皆、手を労して獲るすべての物を喜び楽しまなければならない",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Deuteronomy 12:7"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.12.p2.b1": {
+    "text": "ただ堅く慎んで、その血を食べないようにしなければならない。血は命だからである…",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Deuteronomy 12:23"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.12.p2.b2": {
+    "text": "慎んで、あなたが世に生きながらえている間、レビびとを捨てないようにしなければならない。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Deuteronomy 12:19"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.12.p2.b3": {
+    "text": "あなたがたはわたしが命じるこのすべての事を守って行わなければならない。これにつけ加えてはならない。また減らしてはならない。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Deuteronomy 12:32"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

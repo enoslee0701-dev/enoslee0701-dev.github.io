@@ -1,0 +1,82 @@
+{
+  "deuteronomy.7.p1.b1": {
+    "text": "…多くの国々の民 … すなわちあなたよりも数多く、また力のある七つの民",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Deuteronomy 7:1"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.7.p1.b2": {
+    "text": "あなたの神、主は地のおもてのすべての民のうちからあなたを選んで、自分の宝の民とされた。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Deuteronomy 7:6"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.7.p1.b3": {
+    "text": "主があなたがたを愛し、あなたがたを選ばれたのは、あなたがたがどの国民よりも数が多かったからではない。あなたがたはよろずの民のうち、もっとも数の少ないものであった。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Deuteronomy 7:7"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.7.p1.b4": {
+    "text": "…あなたの神、主は神にましまし、真実の神にましまして、彼を愛し、その命令を守る者には、契約を守り、恵みを施して千代に及び…",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Deuteronomy 7:9"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.7.p2.b1": {
+    "text": "あなたを愛し、あなたを祝福し … 穀物、酒、油、また牛の子、羊の子を増されるであろう。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Deuteronomy 7:13"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.7.p2.b2": {
+    "text": "あなたは心のうちで『これらの国民はわたしよりも多いから、どうしてこれを追い払うことができようか』と言うのか。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Deuteronomy 7:17"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.7.p2.b3": {
+    "text": "あなたは彼らを恐れてはならない。あなたの神、主である大いなる恐るべき神があなたのうちにおられるからである。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Deuteronomy 7:21"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "deuteronomy.7.p2.b4": {
+    "text": "あなたの神、主はこれらの国民を徐々にあなたの前から追い払われるであろう…",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Deuteronomy 7:22"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

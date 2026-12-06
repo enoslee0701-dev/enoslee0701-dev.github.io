@@ -1,0 +1,124 @@
+{
+  "id": "DEUTERONOMY_29_P003",
+  "book": "deuteronomy",
+  "chapter": 29,
+  "page": 3,
+  "ref": "29:22-29",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "DEUTERONOMY_29_P003",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "DEUTERONOMY_29_P003_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.2799
+      ]
+    },
+    {
+      "id": "DEUTERONOMY_29_P003_F2",
+      "box": [
+        0,
+        0.2832,
+        0.498,
+        0.222
+      ]
+    },
+    {
+      "id": "DEUTERONOMY_29_P003_F3",
+      "box": [
+        0.5039,
+        0.2832,
+        0.4961,
+        0.222
+      ]
+    },
+    {
+      "id": "DEUTERONOMY_29_P003_F4",
+      "box": [
+        0,
+        0.5091,
+        1,
+        0.4909
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "DEUTERONOMY_29_P003_B001",
+      "panel": "DEUTERONOMY_29_P003_F1",
+      "order": 1,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.04,
+        0.0084,
+        0.9,
+        0.0671
+      ],
+      "tail": null,
+      "text_key": "deuteronomy.29.p3.b1"
+    },
+    {
+      "id": "DEUTERONOMY_29_P003_B002",
+      "panel": "DEUTERONOMY_29_P003_F2",
+      "order": 2,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.0149,
+        0.2899,
+        0.2988,
+        0.0577
+      ],
+      "tail": [
+        0.1643,
+        0.3698
+      ],
+      "text_key": "deuteronomy.29.p3.b2"
+    },
+    {
+      "id": "DEUTERONOMY_29_P003_B003",
+      "panel": "DEUTERONOMY_29_P003_F3",
+      "order": 3,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.6924,
+        0.2899,
+        0.2877,
+        0.0577
+      ],
+      "tail": [
+        0.8363,
+        0.3698
+      ],
+      "text_key": "deuteronomy.29.p3.b3"
+    },
+    {
+      "id": "DEUTERONOMY_29_P003_B004",
+      "panel": "DEUTERONOMY_29_P003_F4",
+      "order": 4,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.03,
+        0.5238,
+        0.55,
+        0.0883
+      ],
+      "tail": [
+        0.305,
+        0.6612
+      ],
+      "text_key": "deuteronomy.29.p3.b4"
+    }
+  ]
+}

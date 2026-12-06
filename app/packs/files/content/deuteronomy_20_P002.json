@@ -1,0 +1,118 @@
+{
+  "id": "DEUTERONOMY_20_P002",
+  "book": "deuteronomy",
+  "chapter": 20,
+  "page": 2,
+  "ref": "20:10-20",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "DEUTERONOMY_20_P002",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "DEUTERONOMY_20_P002_F1",
+      "box": [
+        0,
+        0,
+        0.5,
+        0.2526
+      ]
+    },
+    {
+      "id": "DEUTERONOMY_20_P002_F2",
+      "box": [
+        0.5039,
+        0,
+        0.4961,
+        0.2526
+      ]
+    },
+    {
+      "id": "DEUTERONOMY_20_P002_F3",
+      "box": [
+        0,
+        0.2565,
+        1,
+        0.4206
+      ]
+    },
+    {
+      "id": "DEUTERONOMY_20_P002_F4",
+      "box": [
+        0,
+        0.6797,
+        1,
+        0.3203
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "DEUTERONOMY_20_P002_B001",
+      "panel": "DEUTERONOMY_20_P002_F1",
+      "order": 1,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.015,
+        0.0076,
+        0.25,
+        0.0505
+      ],
+      "tail": null,
+      "text_key": "deuteronomy.20.p2.b1"
+    },
+    {
+      "id": "DEUTERONOMY_20_P002_B002",
+      "panel": "DEUTERONOMY_20_P002_F2",
+      "order": 2,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.5188,
+        0.0076,
+        0.2728,
+        0.0555
+      ],
+      "tail": null,
+      "text_key": "deuteronomy.20.p2.b2"
+    },
+    {
+      "id": "DEUTERONOMY_20_P002_B003",
+      "panel": "DEUTERONOMY_20_P002_F3",
+      "order": 3,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.5,
+        0.2691,
+        0.47,
+        0.0841
+      ],
+      "tail": null,
+      "text_key": "deuteronomy.20.p2.b3"
+    },
+    {
+      "id": "DEUTERONOMY_20_P002_B004",
+      "panel": "DEUTERONOMY_20_P002_F4",
+      "order": 4,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.42,
+        0.7598,
+        0.2,
+        0.0896
+      ],
+      "tail": [
+        0.52,
+        0.8814
+      ],
+      "text_key": "deuteronomy.20.p2.b4"
+    }
+  ]
+}
