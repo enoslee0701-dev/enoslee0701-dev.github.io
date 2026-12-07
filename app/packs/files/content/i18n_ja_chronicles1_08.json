@@ -1,0 +1,42 @@
+{
+  "chronicles1.8.p1.b1": {
+    "text": "これらは歴代の氏族の長であり、またかしらであって、エルサレムに住んだ。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 8:28"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.8.p1.b2": {
+    "text": "キシはサウルを生み、サウルはヨナタン、マルキシュア、アビナダブ、エシバアルを生んだ。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 8:33"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.8.p1.b3": {
+    "text": "ヨナタンの子はメリバアルで、メリバアルはミカエルを生んだ。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 8:34"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.8.p1.b4": {
+    "text": "ウラムの子らは大勇士で、よく弓を射る者であった。彼は多くの子と孫をもち、百五十人もあった。これらは皆ベニヤミンの子孫である。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 8:40"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

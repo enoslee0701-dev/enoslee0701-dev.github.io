@@ -1,0 +1,139 @@
+{
+  "id": "CHRONICLES1_29_P003",
+  "book": "chronicles1",
+  "chapter": 29,
+  "page": 3,
+  "ref": "29:14-19",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "CHRONICLES1_29_P003",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "CHRONICLES1_29_P003_F1",
+      "box": [
+        0,
+        0,
+        0.5547,
+        0.2786
+      ],
+      "alt": {
+        "zh-CN": "「我算什么，我的民算什么，竟能如此乐意奉献？」"
+      }
+    },
+    {
+      "id": "CHRONICLES1_29_P003_F2",
+      "box": [
+        0.5615,
+        0,
+        0.4385,
+        0.2786
+      ],
+      "alt": {
+        "zh-CN": "「因为万物都从你而来，我们把从你而得的献给你。耶和华我们的神啊，我们预备这许多材料，要为你的圣名建造殿宇，都是从你而来，都是属你的。」"
+      }
+    },
+    {
+      "id": "CHRONICLES1_29_P003_F3",
+      "box": [
+        0,
+        0.2832,
+        1,
+        0.3809
+      ],
+      "alt": {
+        "zh-CN": "「我们在你面前是客旅，是寄居的，与我们列祖一样。我们在世的日子如影儿，不能长存。」"
+      }
+    },
+    {
+      "id": "CHRONICLES1_29_P003_F4",
+      "box": [
+        0,
+        0.668,
+        1,
+        0.332
+      ],
+      "alt": {
+        "zh-CN": "「我的神啊，我知道你察验人心，喜悦正直……求你使你的民常存这样的心思意念，坚定他们的心归向你，又求你赐我儿子所罗门诚实的心，遵守你的命令、法度、律例，成就这一切的事，用我所预备的建造殿宇。」"
+      }
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "CHRONICLES1_29_P003_B009",
+      "panel": "CHRONICLES1_29_P003_F1",
+      "order": 9,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.0222,
+        0.0111,
+        0.5103,
+        0.0612
+      ],
+      "tail": [
+        0.2774,
+        0.1002
+      ],
+      "text_key": "chronicles1.29.p3.b9"
+    },
+    {
+      "id": "CHRONICLES1_29_P003_B010",
+      "panel": "CHRONICLES1_29_P003_F2",
+      "order": 10,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.579,
+        0.2006,
+        0.4034,
+        0.0668
+      ],
+      "tail": [
+        0.7807,
+        0.2786
+      ],
+      "text_key": "chronicles1.29.p3.b10"
+    },
+    {
+      "id": "CHRONICLES1_29_P003_B011",
+      "panel": "CHRONICLES1_29_P003_F3",
+      "order": 11,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.03,
+        0.2984,
+        0.5,
+        0.0914
+      ],
+      "tail": [
+        0.28,
+        0.4279
+      ],
+      "text_key": "chronicles1.29.p3.b11"
+    },
+    {
+      "id": "CHRONICLES1_29_P003_B012",
+      "panel": "CHRONICLES1_29_P003_F4",
+      "order": 12,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.5,
+        0.678,
+        0.47,
+        0.0531
+      ],
+      "tail": [
+        0.735,
+        0.7643
+      ],
+      "text_key": "chronicles1.29.p3.b12"
+    }
+  ]
+}

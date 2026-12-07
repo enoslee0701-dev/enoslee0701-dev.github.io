@@ -1,0 +1,42 @@
+{
+  "chronicles1.20.p1.b1": {
+    "text": "春になって、王たちが戦いに出るに及んで、ヨアブは軍勢を率いてアンモンびとの地を荒し、行ってラバを包囲した。しかしダビデはエルサレムにとどまった。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 20:1"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.20.p1.b2": {
+    "text": "そしてダビデは彼らの王の冠をその頭から取りはなした。その金の重さを量ってみると一タラント、またその中に宝石があった。これをダビデの頭に置いた。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 20:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.20.p1.b3": {
+    "text": "…ヤイルの子エルハナンはガテびとゴリアテの兄弟ラミを殺した。そのやりの柄は機の巻棒のようであった。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 20:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.20.p1.b4": {
+    "text": "これらはガテで巨人から生れた者であったが、ダビデの手とその家来たちの手に倒れた。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 20:8"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

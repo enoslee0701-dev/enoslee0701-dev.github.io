@@ -1,0 +1,57 @@
+{
+  "chronicles1.1.p1.b1": {
+    "text": "希伯生了两个儿子：一个名叫法勒，因为那时人就分地居住……",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "1 Chronicles 1:19"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "希伯生了两个儿⁠子：一⁠个名⁠叫法勒，因⁠为那⁠时人就分地居⁠住……"
+  },
+  "chronicles1.1.p1.b2": {
+    "text": "……亚伯兰就是亚伯拉罕。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "1 Chronicles 1:27"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "……亚⁠伯兰就⁠是亚⁠伯拉⁠罕。"
+  },
+  "chronicles1.1.p2.b3": {
+    "text": "亚伯拉罕的儿子是以撒、以实玛利。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "1 Chronicles 1:28"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "亚⁠伯拉⁠罕的儿⁠子是以⁠撒、以实玛利。"
+  },
+  "chronicles1.1.p2.b4": {
+    "text": "亚伯拉罕生以撒；以撒的儿子是以扫和以色列。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "1 Chronicles 1:34"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "亚⁠伯拉⁠罕生以⁠撒；以⁠撒的儿⁠子是⁠以扫和以⁠色⁠列。"
+  },
+  "chronicles1.1.p2.b5": {
+    "text": "以色列人未有君王治理之先，在以东地作王的记在下面……",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "1 Chronicles 1:43"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "以⁠色列⁠人未⁠有君⁠王治⁠理之先，在以东地作王的记在下⁠面……"
+  }
+}

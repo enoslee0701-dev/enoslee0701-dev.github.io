@@ -1,0 +1,42 @@
+{
+  "chronicles1.27.p1.b1": {
+    "text": "…반차가 나누이니 각 반열이 이만 사천명씩이라 일년 동안 달마다 체번하여 들어가며 나왔으니",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "1 Chronicles 27:1"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.27.p1.b2": {
+    "text": "이는 여호와께서 전에 말씀하시기를 이스라엘 사람을 하늘의 별 같이 많게 하리라 하셨음이라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "1 Chronicles 27:23"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.27.p1.b3": {
+    "text": "다윗왕의 재산을 맡은 자들이 이러하였더라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "1 Chronicles 27:31"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.27.p1.b4": {
+    "text": "다윗의 아자비 요나단은 지혜가 있어서 모사가 되며 서기관도 되었고",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "1 Chronicles 27:32"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

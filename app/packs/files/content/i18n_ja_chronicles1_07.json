@@ -1,0 +1,42 @@
+{
+  "chronicles1.7.p1.b1": {
+    "text": "イッサカルのすべての氏族のうちの兄弟たちで系図によって数えられた大勇士は合わせて八万七千人あった。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 7:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.7.p1.b2": {
+    "text": "父エフライムが日久しくこのために悲しんだので、その兄弟たちが来て彼を慰めた。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 7:22"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.7.p1.b3": {
+    "text": "その名をベリアと名づけた。その家に災があったからである。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 7:23"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.7.p1.b4": {
+    "text": "その子はヌン、その子はヨシュア。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 7:27"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

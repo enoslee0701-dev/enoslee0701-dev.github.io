@@ -1,0 +1,42 @@
+{
+  "chronicles1.8.p1.b1": {
+    "text": "이는 다 족장이요 대대로 두목이라 예루살렘에 거하였더라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "1 Chronicles 8:28"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.8.p1.b2": {
+    "text": "기스는 사울을 낳았고 사울은 요나단과 말기수아와 아비나답과 에스바알을 낳았으며",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "1 Chronicles 8:33"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.8.p1.b3": {
+    "text": "요나단의 아들은 므립바알이라 므립바알이 미가를 낳았고",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "1 Chronicles 8:34"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.8.p1.b4": {
+    "text": "울람의 아들은 다 큰 용사요 활을 잘 쏘는 자라 아들과 손자가 많아 모두 일백 오십인이었더라 베냐민의 자손들은 이러하였더라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "1 Chronicles 8:40"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

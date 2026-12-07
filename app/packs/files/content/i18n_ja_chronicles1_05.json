@@ -1,0 +1,42 @@
+{
+  "chronicles1.5.p1.b1": {
+    "text": "またユダは兄弟たちにまさる者となり、その中から君たる者がでたが長子の権はヨセフのものとなったのである。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 5:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.5.p1.b2": {
+    "text": "これは彼らが戦いにあたって神に呼ばわり、神に寄り頼んだので神はその願いを聞かれたからである。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 5:20"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.5.p1.b3": {
+    "text": "そして彼らは捕え移される時まで、これに代ってその所に住んだ。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 5:22"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.5.p1.b4": {
+    "text": "イスラエルの神は、アッスリヤの王プルの心を奮い起し、またアッスリヤの王テルガテ・ピルネセルの心を奮い起されたので、彼はついにルベンびとと、ガドびとと、マナセの半部族を捕えて行き、ハウラとハボルとハラとゴザン川のほとりに移して今日に至っている。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 5:26"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

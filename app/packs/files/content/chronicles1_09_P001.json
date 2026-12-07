@@ -1,0 +1,127 @@
+{
+  "id": "CHRONICLES1_09_P001",
+  "book": "chronicles1",
+  "chapter": 9,
+  "page": 1,
+  "ref": "9:1-16",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "CHRONICLES1_09_P001",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "CHRONICLES1_09_P001_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.2174
+      ],
+      "alt": {
+        "zh-CN": "以色列人都按家谱计算，写在以色列诸王记上。犹大人因犯罪被掳到巴比伦，家谱的主线好像断进了一道暗缝。"
+      }
+    },
+    {
+      "id": "CHRONICLES1_09_P001_F2",
+      "box": [
+        0,
+        0.2214,
+        1,
+        0.4349
+      ],
+      "alt": {
+        "zh-CN": "先从巴比伦回来、住在自己地业城邑中的，有以色列人、祭司、利未人和尼提宁的首领。殿院清早，利未人把家谱卷起来，台阶下的男孩回头看见满院子的人。"
+      }
+    },
+    {
+      "id": "CHRONICLES1_09_P001_F3",
+      "box": [
+        0,
+        0.6595,
+        0.5244,
+        0.3405
+      ],
+      "alt": {
+        "zh-CN": "住在耶路撒冷的有犹大人、便雅悯人、以法莲人、玛拿西人，各有族长和弟兄，有六百九十人、九百五十六人。"
+      }
+    },
+    {
+      "id": "CHRONICLES1_09_P001_F4",
+      "box": [
+        0.5313,
+        0.6595,
+        0.4687,
+        0.3405
+      ],
+      "alt": {
+        "zh-CN": "祭司中有耶大雅、耶何雅立、雅斤和管理神殿的亚萨利雅等，他们和众弟兄共一千七百六十人，善于做神殿使用之工；利未人住在尼陀法人的村庄。"
+      }
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "CHRONICLES1_09_P001_B001",
+      "panel": "CHRONICLES1_09_P001_F1",
+      "order": 1,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.03,
+        0.113,
+        0.42,
+        0.0956
+      ],
+      "tail": null,
+      "text_key": "chronicles1.9.p1.b1"
+    },
+    {
+      "id": "CHRONICLES1_09_P001_B002",
+      "panel": "CHRONICLES1_09_P001_F2",
+      "order": 2,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.03,
+        0.2344,
+        0.46,
+        0.0869
+      ],
+      "tail": null,
+      "text_key": "chronicles1.9.p1.b2"
+    },
+    {
+      "id": "CHRONICLES1_09_P001_B003",
+      "panel": "CHRONICLES1_09_P001_F3",
+      "order": 3,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.021,
+        0.6697,
+        0.4719,
+        0.0681
+      ],
+      "tail": null,
+      "text_key": "chronicles1.9.p1.b3"
+    },
+    {
+      "id": "CHRONICLES1_09_P001_B004",
+      "panel": "CHRONICLES1_09_P001_F4",
+      "order": 4,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.5547,
+        0.6697,
+        0.4219,
+        0.0681
+      ],
+      "tail": null,
+      "text_key": "chronicles1.9.p1.b4"
+    }
+  ]
+}

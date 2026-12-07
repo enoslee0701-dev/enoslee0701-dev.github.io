@@ -1,0 +1,42 @@
+{
+  "chronicles1.20.p1.b1": {
+    "text": "해가 돌아와서 왕들의 출전할 때가 되매 요압이 그 군대를 거느리고 나가서 암몬 자손의 땅을 훼파하고 가서 랍바를 에워싸고 다윗은 예루살렘에 그대로 있더니",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "1 Chronicles 20:1"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.20.p1.b2": {
+    "text": "다윗이 그 왕의 머리에서 보석 있는 면류관을 취하여 달아보니 중량이 금 한 달란트라 그 면류관을 자기 머리에 쓰니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "1 Chronicles 20:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.20.p1.b3": {
+    "text": "…야일의 아들 엘하난이 가드 사람 골리앗의 아우 라흐미를 죽였는데 이 사람의 창자루는 베틀채 같았더라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "1 Chronicles 20:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.20.p1.b4": {
+    "text": "가드 장대한 자의 소생이라도 다윗의 손과 그 신복의 손에 다 죽었더라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "1 Chronicles 20:8"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

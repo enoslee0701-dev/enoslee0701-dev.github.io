@@ -1,0 +1,42 @@
+{
+  "chronicles1.19.p1.b1": {
+    "text": "わたしはナハシの子ハヌンに、彼の父がわたしに恵みを施したように、恵みを施そう",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 19:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.19.p1.b2": {
+    "text": "…彼のしもべたちが来たのは、この国をうかがい、探って滅ぼすためではありませんか",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 19:3"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.19.p1.b3": {
+    "text": "ひげがのびるまでエリコにとどまって、その後帰りなさい",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 19:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.19.p1.b4": {
+    "text": "勇ましくしてください。われわれの民のためと、われわれの神の町々のために、勇ましくしましょう。どうか、主が良いと思われることをされるように",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 19:13"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

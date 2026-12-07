@@ -1,0 +1,42 @@
+{
+  "chronicles1.8.p1.b1": {
+    "text": "All these were heads of families, the chiefs according to their genealogies, and they lived in Jerusalem.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "1 Chronicles 8:28"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.8.p1.b2": {
+    "text": "Kish was the father of Saul, and Saul was the father of Jonathan, Malchishua, Abinadab, and Esh-baal.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "1 Chronicles 8:33"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.8.p1.b3": {
+    "text": "The son of Jonathan: Merib-baal, and Merib-baal was the father of Micah.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "1 Chronicles 8:34"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.8.p1.b4": {
+    "text": "The sons of Ulam were mighty men of valor, archers, and they had many sons and grandsons—150 in all. All these were the descendants of Benjamin.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "1 Chronicles 8:40"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

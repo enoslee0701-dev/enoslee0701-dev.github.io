@@ -1,0 +1,42 @@
+{
+  "chronicles1.10.p1.b1": {
+    "text": "こうしてサウルと三人の子らおよびその家族は皆ともに死んだ。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 10:6"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.10.p1.b2": {
+    "text": "勇士たちが皆立ち上がり……ヤベシのかしの木の下にその骨を葬り、七日の間、断食した。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 10:12"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.10.p1.b3": {
+    "text": "こうしてサウルは主にむかって犯した罪のために死んだ。すなわち彼は主の言葉を守らず、また口寄せに問うことをして",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 10:13"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.10.p1.b4": {
+    "text": "主に問うことをしなかった。それで主は彼を殺し、その国を移してエッサイの子ダビデに与えられた。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 10:14"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

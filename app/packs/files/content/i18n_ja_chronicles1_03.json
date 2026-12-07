@@ -1,0 +1,42 @@
+{
+  "chronicles1.3.p1.b1": {
+    "text": "エルサレムで生れたものは次のとおりである。すなわちシメア、ショバブ、ナタン、ソロモン。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 3:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.3.p1.b2": {
+    "text": "ソロモンの子はレハベアム、その子はアビヤ",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 3:10"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.3.p1.b3": {
+    "text": "捕虜となったエコニヤの子らはその子シャルテル",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 3:17"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.3.p1.b4": {
+    "text": "ペダヤの子らはゼルバベルとシメイである。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 3:19"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

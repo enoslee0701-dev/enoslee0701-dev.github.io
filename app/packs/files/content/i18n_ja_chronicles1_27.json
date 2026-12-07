@@ -1,0 +1,42 @@
+{
+  "chronicles1.27.p1.b1": {
+    "text": "…年のすべての月の間、月ごとに交替して組のすべての事をなして王に仕えたが、その数にしたがえば各組二万四千人あった。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 27:1"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.27.p1.b2": {
+    "text": "主がかつてイスラエルを天の星のように多くすると言われたからである。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 27:23"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.27.p1.b3": {
+    "text": "彼らは皆ダビデ王の財産のつかさであった。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 27:31"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.27.p1.b4": {
+    "text": "またダビデのおじヨナタンは議官で、知恵ある人であり、学者であった。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "1 Chronicles 27:32"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

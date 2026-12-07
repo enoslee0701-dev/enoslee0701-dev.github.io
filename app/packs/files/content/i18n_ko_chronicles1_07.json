@@ -1,0 +1,42 @@
+{
+  "chronicles1.7.p1.b1": {
+    "text": "그 형제 잇사갈의 모든 종족은 다 큰 용사라 그 보계대로 계수하면 팔만 칠천인이었더라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "1 Chronicles 7:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.7.p1.b2": {
+    "text": "그 아비 에브라임이 위하여 여러 날 슬퍼하므로 그 형제가 와서 위로하였더라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "1 Chronicles 7:22"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.7.p1.b3": {
+    "text": "그 집이 재앙을 받았으므로 그 이름을 브리아라 하였더라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "1 Chronicles 7:23"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.7.p1.b4": {
+    "text": "그 아들은 눈이요 그 아들은 여호수아더라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "1 Chronicles 7:27"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

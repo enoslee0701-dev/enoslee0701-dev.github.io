@@ -1,0 +1,42 @@
+{
+  "chronicles1.10.p1.b1": {
+    "text": "So Saul died together with his three sons and all his house.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "1 Chronicles 10:6"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.10.p1.b2": {
+    "text": "all their men of valor set out … And they buried their bones under the oak in Jabesh and fasted seven days.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "1 Chronicles 10:12"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.10.p1.b3": {
+    "text": "So Saul died for his unfaithfulness to the LORD, because he did not keep the word of the LORD and even consulted a medium for guidance",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "1 Chronicles 10:13"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.10.p1.b4": {
+    "text": "and he failed to inquire of the LORD. So the LORD put him to death and turned the kingdom over to David son of Jesse.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "1 Chronicles 10:14"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

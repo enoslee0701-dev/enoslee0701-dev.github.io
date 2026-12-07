@@ -1,0 +1,42 @@
+{
+  "chronicles1.5.p1.b1": {
+    "text": "유다는 형제보다 뛰어나고 주권자가 유다로 말미암아 났을지라도 장자의 명분은 요셉에게 있으니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "1 Chronicles 5:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.5.p1.b2": {
+    "text": "이는 저희가 싸울 때에 하나님께 의뢰하고 부르짖음을 하나님이 들으셨음이라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "1 Chronicles 5:20"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.5.p1.b3": {
+    "text": "저희가 그 땅에 거하여 사로잡힐 때까지 이르렀더라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "1 Chronicles 5:22"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.5.p1.b4": {
+    "text": "그러므로 이스라엘 하나님이 앗수르 왕 불의 마음을 일으키시며 앗수르 왕 디글랏 빌레셀의 마음을 일으키시매 곧 르우벤과 갓과 므낫세 반 지파를 사로잡아 할라와 하볼과 하라와 고산 하숫가에 옮긴지라 저희가 오늘날까지 거기 있으니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "1 Chronicles 5:26"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "id": "CHRONICLES1_28_P002",
+  "book": "chronicles1",
+  "chapter": 28,
+  "page": 2,
+  "ref": "28:9-10",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "CHRONICLES1_28_P002",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "CHRONICLES1_28_P002_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.3197
+      ],
+      "alt": {
+        "zh-CN": "「我儿所罗门哪，你当认识耶和华你父的神，诚心乐意地事奉他；」"
+      }
+    },
+    {
+      "id": "CHRONICLES1_28_P002_F2",
+      "box": [
+        0,
+        0.3236,
+        1,
+        0.2454
+      ],
+      "alt": {
+        "zh-CN": "「因为他鉴察众人的心，知道一切心思意念。」"
+      }
+    },
+    {
+      "id": "CHRONICLES1_28_P002_F3",
+      "box": [
+        0,
+        0.5729,
+        1,
+        0.4271
+      ],
+      "alt": {
+        "zh-CN": "「你若寻求他，他必使你寻见；你若离弃他，他必永远丢弃你。你当谨慎，因耶和华拣选你建造殿宇作为圣所。你当刚强去行。」"
+      }
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "CHRONICLES1_28_P002_B005",
+      "panel": "CHRONICLES1_28_P002_F1",
+      "order": 5,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.58,
+        0.0128,
+        0.4,
+        0.0511
+      ],
+      "tail": [
+        0.78,
+        0.0959
+      ],
+      "text_key": "chronicles1.28.p2.b5"
+    },
+    {
+      "id": "CHRONICLES1_28_P002_B006",
+      "panel": "CHRONICLES1_28_P002_F2",
+      "order": 6,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.03,
+        0.3481,
+        0.3,
+        0.1963
+      ],
+      "tail": [
+        0.18,
+        0.5689
+      ],
+      "text_key": "chronicles1.28.p2.b6"
+    },
+    {
+      "id": "CHRONICLES1_28_P002_B007",
+      "panel": "CHRONICLES1_28_P002_F3",
+      "order": 7,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.55,
+        0.59,
+        0.42,
+        0.0597
+      ],
+      "tail": [
+        0.76,
+        0.6924
+      ],
+      "text_key": "chronicles1.28.p2.b7"
+    }
+  ]
+}

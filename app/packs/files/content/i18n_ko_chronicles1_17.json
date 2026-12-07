@@ -1,0 +1,42 @@
+{
+  "chronicles1.17.p1.b1": {
+    "text": "나는 백향목궁에 거하거늘 여호와의 언악궤는 휘장 밑에 있도다",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "1 Chronicles 17:1"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.17.p1.b2": {
+    "text": "내가 영영히 그를 내 집과 내 나라에 세우리니 그 위가 영원히 견고하리라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "1 Chronicles 17:14"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.17.p1.b3": {
+    "text": "여호와 하나님이여 나는 누구오며 내 집은 무엇이관대 나로 이에 이르게 하셨나이까",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "1 Chronicles 17:16"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.17.p1.b4": {
+    "text": "여호와여 주께서 복을 주셨사오니 이 복을 영원히 누리리이다",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "1 Chronicles 17:27"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

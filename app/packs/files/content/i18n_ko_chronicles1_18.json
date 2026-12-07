@@ -1,0 +1,42 @@
+{
+  "chronicles1.18.p1.b1": {
+    "text": "다윗이 어디로 가든지 여호와께서 이기게 하시니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "1 Chronicles 18:6"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.18.p1.b2": {
+    "text": "솔로몬이 그것으로 놋바다와 기둥과 놋그릇들을 만들었더라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "1 Chronicles 18:8"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.18.p1.b3": {
+    "text": "다윗왕이 그것도 여호와께 드리되",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "1 Chronicles 18:11"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.18.p1.b4": {
+    "text": "다윗이 온 이스라엘을 다스려 모든 백성에게 공과 의를 행할새",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "1 Chronicles 18:14"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

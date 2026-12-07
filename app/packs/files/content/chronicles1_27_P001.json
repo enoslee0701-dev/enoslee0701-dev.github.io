@@ -1,0 +1,127 @@
+{
+  "id": "CHRONICLES1_27_P001",
+  "book": "chronicles1",
+  "chapter": 27,
+  "page": 1,
+  "ref": "27:1-34",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "CHRONICLES1_27_P001",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "CHRONICLES1_27_P001_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.3334
+      ],
+      "alt": {
+        "zh-CN": "以色列人的族长、千夫长、百夫长，和官长都分定班次，每班是二万四千人，周年按月轮流，替换出入服事王。正月第一班的班长是撒巴第业的儿子雅朔班……十二月第十二班的班长是俄陀聂族尼陀法人黑玳；他班内有二万四千人。管理以色列众支派的记在下面……以上是以色列众支派的首领。"
+      }
+    },
+    {
+      "id": "CHRONICLES1_27_P001_F2",
+      "box": [
+        0,
+        0.3359,
+        0.3809,
+        0.3372
+      ],
+      "alt": {
+        "zh-CN": "以色列人二十岁以内的，大卫没有记其数目；因耶和华曾应许说，必加增以色列人如天上的星那样多。洗鲁雅的儿子约押动手数点，当时耶和华的烈怒临到以色列人；因此，没有点完，数目也没有写在大卫王记上。"
+      }
+    },
+    {
+      "id": "CHRONICLES1_27_P001_F3",
+      "box": [
+        0.3867,
+        0.3359,
+        0.6133,
+        0.3372
+      ],
+      "alt": {
+        "zh-CN": "掌管王府库的是亚叠的儿子押斯马威……掌管羊群的是夏甲人雅悉。这都是给大卫王掌管产业的。"
+      }
+    },
+    {
+      "id": "CHRONICLES1_27_P001_F4",
+      "box": [
+        0,
+        0.6758,
+        1,
+        0.3242
+      ],
+      "alt": {
+        "zh-CN": "大卫的叔叔约拿单作谋士；这人有智慧，又作书记。哈摩尼的儿子耶歇作王众子的师傅。亚希多弗也作王的谋士。亚基人户筛作王的陪伴。亚希多弗之后，有比拿雅的儿子耶何耶大和亚比亚他接续他作谋士。约押作王的元帅。"
+      }
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "CHRONICLES1_27_P001_B001",
+      "panel": "CHRONICLES1_27_P001_F1",
+      "order": 1,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.04,
+        0.3001,
+        0.92,
+        0.0266
+      ],
+      "tail": null,
+      "text_key": "chronicles1.27.p1.b1"
+    },
+    {
+      "id": "CHRONICLES1_27_P001_B002",
+      "panel": "CHRONICLES1_27_P001_F2",
+      "order": 2,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.0152,
+        0.6057,
+        0.3504,
+        0.0539
+      ],
+      "tail": null,
+      "text_key": "chronicles1.27.p1.b2"
+    },
+    {
+      "id": "CHRONICLES1_27_P001_B003",
+      "panel": "CHRONICLES1_27_P001_F3",
+      "order": 3,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.632,
+        0.346,
+        0.3434,
+        0.0539
+      ],
+      "tail": null,
+      "text_key": "chronicles1.27.p1.b3"
+    },
+    {
+      "id": "CHRONICLES1_27_P001_B004",
+      "panel": "CHRONICLES1_27_P001_F4",
+      "order": 4,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.36,
+        0.6823,
+        0.6,
+        0.0226
+      ],
+      "tail": null,
+      "text_key": "chronicles1.27.p1.b4"
+    }
+  ]
+}

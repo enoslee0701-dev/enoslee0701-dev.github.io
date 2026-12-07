@@ -1,0 +1,42 @@
+{
+  "chronicles1.18.p1.b1": {
+    "text": "พระยาห์เวห์​ให้​ชัยชนะ​แก่​ดาวิด​ไม่ว่า​เขา​จะ​ไป​ที่​ไหน",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "1 Chronicles 18:6"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.18.p1.b2": {
+    "text": "โซโลมอน​ใช้​ทอง​สัมฤทธิ์​เหล่า​นี้​ทำ​อ่าง​ทะเล เสาหาน และ​ภาชนะ​ทอง​สัมฤทธิ์​ต่าง​ๆ",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "1 Chronicles 18:8"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.18.p1.b3": {
+    "text": "กษัตริย์​ดาวิด​ถวาย​สิ่ง​เหล่า​นี้​แด่​พระยาห์เวห์",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "1 Chronicles 18:11"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles1.18.p1.b4": {
+    "text": "ดาวิด​ปกครอง​ทั่ว​แดน​อิสราเอล เขา​ทำ​สิ่ง​ที่​ถูกต้อง​เที่ยงธรรม​เพื่อ​ปวง​ประชาชน​ของ​เขา",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "1 Chronicles 18:14"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}
