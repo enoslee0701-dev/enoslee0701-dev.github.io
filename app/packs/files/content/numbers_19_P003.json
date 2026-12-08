@@ -1,0 +1,100 @@
+{
+  "id": "NUMBERS_19_P003",
+  "book": "numbers",
+  "chapter": 19,
+  "page": 3,
+  "ref": "19:17-22",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "NUMBERS_19_P003",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "NUMBERS_19_P003_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.2526
+      ]
+    },
+    {
+      "id": "NUMBERS_19_P003_F2",
+      "box": [
+        0,
+        0.2559,
+        1,
+        0.4453
+      ]
+    },
+    {
+      "id": "NUMBERS_19_P003_F3",
+      "box": [
+        0,
+        0.7044,
+        0.4375,
+        0.2956
+      ]
+    },
+    {
+      "id": "NUMBERS_19_P003_F4",
+      "box": [
+        0.4424,
+        0.7044,
+        0.5576,
+        0.2956
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "NUMBERS_19_P003_B001",
+      "panel": "NUMBERS_19_P003_F1",
+      "order": 1,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.02,
+        0.0101,
+        0.33,
+        0.0757
+      ],
+      "tail": null,
+      "text_key": "numbers.19.p3.b1"
+    },
+    {
+      "id": "NUMBERS_19_P003_B002",
+      "panel": "NUMBERS_19_P003_F2",
+      "order": 2,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.3,
+        0.2693,
+        0.66,
+        0.0623
+      ],
+      "tail": null,
+      "text_key": "numbers.19.p3.b2"
+    },
+    {
+      "id": "NUMBERS_19_P003_B003",
+      "panel": "NUMBERS_19_P003_F3",
+      "order": 3,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.2188,
+        0.7133,
+        0.2056,
+        0.0886
+      ],
+      "tail": null,
+      "text_key": "numbers.19.p3.b3"
+    }
+  ]
+}

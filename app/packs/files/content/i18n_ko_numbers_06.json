@@ -1,0 +1,82 @@
+{
+  "numbers.6.p1.b1": {
+    "text": "남자나 여자가 특별한 서원 곧 나실인의 서원을 하고 자기 몸을 구별하여 여호와께 드리거든",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 6:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.6.p1.b2": {
+    "text": "삭도를 도무지 그 머리에 대지 말 것이라 … 그 머리털을 길게 자라게 할 것이며",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 6:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.6.p1.b3": {
+    "text": "자기 몸을 구별하는 모든 날 동안 그는 여호와께 거룩한 자니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 6:8"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.6.p1.b4": {
+    "text": "자기 몸을 구별한 나실인은 회막문에서 그 머리털을 밀고 그것을 화목제물 밑에 있는 불에 둘지며",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 6:18"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.6.p2.b1": {
+    "text": "여호와는 네게 복을 주시고 너를 지키시기를 원하며",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 6:24"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.6.p2.b2": {
+    "text": "여호와는 그 얼굴로 네게 비취사 은혜 베푸시기를 원하며",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 6:25"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.6.p2.b3": {
+    "text": "여호와는 그 얼굴을 네게로 향하여 드사 평강주시기를 원하노라 할지니라 하라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 6:26"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.6.p2.b4": {
+    "text": "그들은 이같이 내 이름으로 이스라엘 자손에게 축복할지니 내가 그들에게 복을 주리라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 6:27"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

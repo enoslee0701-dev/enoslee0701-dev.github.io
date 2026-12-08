@@ -1,0 +1,82 @@
+{
+  "numbers.28.p1.b1": {
+    "text": "한 어린 양은 아침에 드리고",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 28:4"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.28.p1.b2": {
+    "text": "한 어린 양은 해질 때에 드릴 것이요",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 28:4"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.28.p1.b3": {
+    "text": "이는 매 안식일의 번제라 상번제와 그 전제 외에니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 28:10"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.28.p1.b4": {
+    "text": "이는 일년 중 매 월삭의 번제며",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 28:14"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.28.p2.b1": {
+    "text": "정월 십사일은 여호와의 유월절이며",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 28:16"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.28.p2.b2": {
+    "text": "그 첫날에는 성회로 모일 것이요 아무 노동도 하지 말 것이며",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 28:18"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.28.p2.b3": {
+    "text": "…수송아지 둘과 수양 하나와 일년 된 수양 일곱을 다 흠없는 것으로…",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 28:19"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.28.p2.b4": {
+    "text": "…칠칠절 처음 익은 열매 드리는 날에 너희가 여호와께 새 소제를 드릴 때에도 성회로 모일 것이요",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 28:26"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "numbers.15.p1.b1": {
+    "text": "Speak to the Israelites and tell them: After you enter the land that I am giving you as a home…",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 15:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.15.p1.b2": {
+    "text": "…You and the foreigner shall be the same before the LORD.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 15:15"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.15.p1.b3": {
+    "text": "The same law and the same ordinance will apply both to you and to the foreigner residing with you.”",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 15:16"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.15.p1.b4": {
+    "text": "From the first of your dough, you are to lift up a cake as a contribution…",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 15:20"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.15.p2.b1": {
+    "text": "The priest is to make atonement for the whole congregation of Israel, so that they may be forgiven…",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 15:25"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.15.p2.b2": {
+    "text": "And the priest shall make atonement before the LORD on behalf of the person who erred by sinning unintentionally; and when atonement has been made for him, he will be forgiven.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 15:28"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.15.p2.b3": {
+    "text": "But the person who sins defiantly, whether a native or foreigner, blasphemes the LORD. That person shall be cut off from among his people.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 15:30"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.15.p2.b4": {
+    "text": "…because he has despised the word of the LORD and broken His commandment…",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 15:31"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.15.p3.b1": {
+    "text": "“Speak to the Israelites and tell them that throughout the generations to come they are to make for themselves tassels for the corners of their garments, with a blue cord on each tassel.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 15:38"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.15.p3.b2": {
+    "text": "These will serve as tassels for you to look at, so that you may remember all the commandments of the LORD, that you may obey them…",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 15:39"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.15.p3.b3": {
+    "text": "Then you will remember and obey all My commandments, and you will be holy to your God.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 15:40"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.15.p3.b4": {
+    "text": "I am the LORD your God who brought you out of the land of Egypt to be your God. I am the LORD your God.”",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 15:41"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

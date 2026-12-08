@@ -1,0 +1,109 @@
+{
+  "id": "NUMBERS_13_P007",
+  "book": "numbers",
+  "chapter": 13,
+  "page": 7,
+  "ref": "13:31-33",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "NUMBERS_13_P007",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "NUMBERS_13_P007_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.2507
+      ]
+    },
+    {
+      "id": "NUMBERS_13_P007_F2",
+      "box": [
+        0,
+        0.2552,
+        1,
+        0.1478
+      ]
+    },
+    {
+      "id": "NUMBERS_13_P007_F3",
+      "box": [
+        0,
+        0.4069,
+        0.6406,
+        0.5931
+      ]
+    },
+    {
+      "id": "NUMBERS_13_P007_F4",
+      "box": [
+        0.6475,
+        0.4069,
+        0.3525,
+        0.5931
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "NUMBERS_13_P007_B001",
+      "panel": "NUMBERS_13_P007_F1",
+      "order": 1,
+      "type": "speech",
+      "style": "crowd",
+      "box": [
+        0.4,
+        0.005,
+        0.3,
+        0.0451
+      ],
+      "tail": [
+        0.55,
+        0.0752
+      ],
+      "text_key": "numbers.13.p7.b1"
+    },
+    {
+      "id": "NUMBERS_13_P007_B002",
+      "panel": "NUMBERS_13_P007_F2",
+      "order": 2,
+      "type": "speech",
+      "style": "whisper",
+      "box": [
+        0.04,
+        0.2596,
+        0.92,
+        0.0443
+      ],
+      "tail": [
+        0.5,
+        0.3187
+      ],
+      "text_key": "numbers.13.p7.b2"
+    },
+    {
+      "id": "NUMBERS_13_P007_B003",
+      "panel": "NUMBERS_13_P007_F3",
+      "order": 3,
+      "type": "speech",
+      "style": "tremble",
+      "box": [
+        0.0128,
+        0.4188,
+        0.1537,
+        0.1008
+      ],
+      "tail": [
+        0.0897,
+        0.5789
+      ],
+      "text_key": "numbers.13.p7.b3"
+    }
+  ]
+}

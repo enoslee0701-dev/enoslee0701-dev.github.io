@@ -1,0 +1,102 @@
+{
+  "numbers.2.p1.b1": {
+    "text": "이스라엘 자손은 각각 그 기와 그 종족의 기호 곁에 진을 치되 회막을 사면으로 대하여 치라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 2:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.2.p1.b2": {
+    "text": "동방 해 돋는 편에 진 칠 자는 그 군대대로 유다의 진기에 속한 자라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 2:3"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.2.p1.b3": {
+    "text": "유다 진에 속한 군대의 계수함을 입은 군대의 총계가 십 팔만 육천 사백명이라 그들은 제 일대로 진행할지니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 2:9"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.2.p2.b1": {
+    "text": "남편에는 르우벤 군대의 진 기가 있을 것이라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 2:10"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.2.p2.b2": {
+    "text": "서편에는 에브라임의 군대의 진 기가 있을 것이라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 2:18"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.2.p2.b3": {
+    "text": "그 다음에 회막이 레위인의 진과 함께 모든 진의 중앙에 있어 진행하되 그들의 진 친 순서대로 각 사람은 그 위치에서 그 기를 따라 앞으로 행할지니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 2:17"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.2.p3.b1": {
+    "text": "북편에는 단 군대의 진 기가 있을 것이라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 2:25"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.2.p3.b2": {
+    "text": "단의 진에 속한 계수함을 입은 군대의 총계가 십오만 칠천 육백명이라 그들은 기를 따라 후대로 진행할지니라 하시니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 2:31"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.2.p3.b3": {
+    "text": "모든 진의 군대 곧 계수함을 입은 자의 총계가 육십만 삼천 오백 오십명이었으며 레위인은 이스라엘 자손과 함께 계수되지 아니하였으니 여호와께서 모세에게 명하심과 같았느니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 2:32-33"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.2.p3.b4": {
+    "text": "이스라엘 자손이 여호와께서 모세에게 명하신대로 다 준행하여 각기 가족과 종족을 따르며 그 기를 따라 진 치기도 하며 진행하기도 하였더라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 2:34"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

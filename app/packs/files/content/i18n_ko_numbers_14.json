@@ -1,0 +1,332 @@
+{
+  "numbers.14.p1.b1": {
+    "text": "온 회중이 소리를 높여 부르짖으며 밤새도록 백성이 곡하였더라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:1"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p1.b2": {
+    "text": "우리가 애굽 땅에서 죽었거나 이 광야에서 죽었더면 좋았을 것을",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p1.b3": {
+    "text": "…우리 처자가 사로잡히리니 애굽으로 돌아가는 것이 낫지 아니하랴",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:3"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p1.b4": {
+    "text": "우리가 한 장관을 세우고 애굽으로 돌아가자",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:4"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p2.b1": {
+    "text": "모세와 아론이 이스라엘 자손의 온 회중 앞에서 엎드린지라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p2.b2": {
+    "text": "우리가 두루 다니며 탐지한 땅은 심히 아름다운 땅이라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:7"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p2.b3": {
+    "text": "…이는 과연 젖과 꿀이 흐르는 땅이니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:8"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p2.b4": {
+    "text": "…여호와는 우리와 함께 하시느니라 그들을 두려워 말라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:9"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p3.b1": {
+    "text": "온 회중이 그들을 돌로 치려하는…",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:10"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p3.b2": {
+    "text": "여호와의 영광이 회막에서 이스라엘 모든 자손에게 나타나시니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:10"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p4.b1": {
+    "text": "이 백성이 어느 때까지 나를 멸시하겠느냐 내가 그들 중에 모든 이적을 행한 것도 생각하지 아니하고 어느 때까지 나를 믿지 않겠느냐",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:11"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p4.b2": {
+    "text": "내가 전염병으로 그들을 쳐서 멸하고 너로 그들보다 크고 강한 나라를 이루게 하리라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:12"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p4.b3": {
+    "text": "…낮에는 구름기둥 가운데서 밤에는 불기둥 가운데서 그들 앞에서 행하시는",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:14"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p4.b4": {
+    "text": "여호와가 이 백성에게 주기로 맹세한 땅에 인도할 능이 없는 고로 광야에서 죽였다 하리이다",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:16"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p5.b1": {
+    "text": "여호와는 노하기를 더디하고 인자가 많아 죄악과 과실을 사하나…",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:18"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p5.b2": {
+    "text": "구하옵나니 주의 인자의 광대하심을 따라 이 백성의 죄악을 사하시되 애굽에서부터 지금까지 이 백성을 사하신것 같이 사하옵소서",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:19"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p5.b3": {
+    "text": "내가 네 말대로 사하노라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:20"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p5.b4": {
+    "text": "그러나 진실로 나의 사는 것과 여호와의 영광이 온 세계에 충만할 것으로 맹세하노니",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:21"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p6.b1": {
+    "text": "오직 내 종 갈렙은 그 마음이 그들과 달라서 나를 온전히 좇았은즉 그의 갔던 땅으로 내가 그를 인도하여 들이리니…",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:24"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p6.b2": {
+    "text": "너희 시체가 이 광야에 엎드러질 것이라…",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:29"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p6.b3": {
+    "text": "여분네의 아들 갈렙과 눈의 아들 여호수아 외에는…",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:30"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p6.b4": {
+    "text": "너희가 사로잡히겠다고 말하던 너희의 유아들은 내가 인도하여 들이리니 그들은 너희가 싫어하던 땅을 보려니와",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:31"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p7.b1": {
+    "text": "너희 자녀들은 너희의 패역한 죄를 지고 너희의 시체가 광야에서 소멸되기까지 사십년을 광야에서 유리하는 자가 되리라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:33"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p7.b2": {
+    "text": "너희가 그 땅을 탐지한 날 수 사십일의 하루를 일년으로 환산하여 그 사십년간 너희가 너희의 죄악을 질지니…",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:34"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p7.b3": {
+    "text": "곧 그 땅에 대하여 악평한 자들은 여호와 앞에서 재앙으로 죽었고",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:37"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p7.b4": {
+    "text": "그 땅을 탐지하러 갔던 사람들 중에 오직 눈의 아들 여호수아와 여분네의 아들 갈렙은 생존하니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:38"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p8.b1": {
+    "text": "모세가 이 말로 이스라엘 모든 자손에게 고하매 백성이 크게 슬퍼하여",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:39"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p8.b2": {
+    "text": "보소서 우리가 여기 있나이다 우리가 여호와의 허락하신 곳으로 올라 가리니 우리가 범죄하였음이니이다",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:40"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p8.b3": {
+    "text": "너희가 어찌하여 이제 여호와의 명령을 범하느냐 이 일이 형통치 못하리라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:41"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p8.b4": {
+    "text": "여호와께서 너희 중에 계시지 아니하니 올라가지 말라 너희 대적앞에서 패할까 하노라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:42"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p9.b1": {
+    "text": "…너희가 여호와를 배반하였으니 여호와께서 너희와 함께하지 아니하시리라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:43"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p9.b2": {
+    "text": "그들이 그래도 산꼭대기로 올라갔고 여호와의 언약궤와 모세는 진을 떠나지 아니하였더라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:44"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.14.p9.b3": {
+    "text": "아말렉인과 산지에 거하는 가나안인이 내려와 쳐서 파하고 호르마까지 이르렀더라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 14:45"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

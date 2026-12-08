@@ -1,0 +1,85 @@
+{
+  "id": "NUMBERS_11_P007",
+  "book": "numbers",
+  "chapter": 11,
+  "page": 7,
+  "ref": "11:31-32",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "NUMBERS_11_P007",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "NUMBERS_11_P007_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.4355
+      ]
+    },
+    {
+      "id": "NUMBERS_11_P007_F2",
+      "box": [
+        0,
+        0.4382,
+        0.498,
+        0.2682
+      ]
+    },
+    {
+      "id": "NUMBERS_11_P007_F3",
+      "box": [
+        0.5049,
+        0.4382,
+        0.4951,
+        0.2682
+      ]
+    },
+    {
+      "id": "NUMBERS_11_P007_F4",
+      "box": [
+        0,
+        0.7096,
+        1,
+        0.2904
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "NUMBERS_11_P007_B001",
+      "panel": "NUMBERS_11_P007_F1",
+      "order": 1,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.03,
+        0.0131,
+        0.5,
+        0.0783
+      ],
+      "tail": null,
+      "text_key": "numbers.11.p7.b1"
+    },
+    {
+      "id": "NUMBERS_11_P007_B002",
+      "panel": "NUMBERS_11_P007_F4",
+      "order": 2,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.04,
+        0.7183,
+        0.96,
+        0.0813
+      ],
+      "tail": null,
+      "text_key": "numbers.11.p7.b2"
+    }
+  ]
+}

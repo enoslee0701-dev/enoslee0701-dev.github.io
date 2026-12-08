@@ -1,0 +1,82 @@
+{
+  "numbers.34.p1.b1": {
+    "text": "너는 이스라엘 자손에게 명하여 그들에게 이르라 너희가 가나안 땅에 들어가는 때에 그 땅은 너희의 기업이 되리니 곧 가나안 사방 지경이라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 34:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.34.p1.b2": {
+    "text": "서편 경계는 대해가 경계가 되나니 이는 너희의 서편 경계니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 34:6"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.34.p1.b3": {
+    "text": "그 경계가 또 요단으로 내려가서 염해에 미치나니 너희 땅의 사방 경계가 이러하니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 34:12"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.34.p1.b4": {
+    "text": "이 두 지파와 반 지파가 여리고 맞은편 요단 건너편 곧 해 돋는 편에서 그 기업을 받았느니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 34:15"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.34.p2.b1": {
+    "text": "너희에게 땅을 기업으로 나눌 자의 이름이 이러하니 제사장 엘르아살과 눈의 아들 여호수아니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 34:17"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.34.p2.b2": {
+    "text": "너희가 또 기업의 땅을 나누기 위하여 매 지파에 한 족장씩 택하라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 34:18"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.34.p2.b3": {
+    "text": "그 사람들의 이름은 이러하니 유다 지파에서는 여분네의 아들 갈렙이요",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 34:19"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.34.p2.b4": {
+    "text": "여호와께서 명하사 가나안 땅에서 이스라엘 자손에게 기업을 나누게 하신 자들이 이러하였더라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 34:29"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

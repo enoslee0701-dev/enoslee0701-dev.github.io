@@ -1,0 +1,124 @@
+{
+  "id": "NUMBERS_06_P001",
+  "book": "numbers",
+  "chapter": 6,
+  "page": 1,
+  "ref": "6:1-21",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "NUMBERS_06_P001",
+    "ratio": "2:3",
+    "master_version": 2
+  },
+  "panels": [
+    {
+      "id": "NUMBERS_06_P001_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.248
+      ]
+    },
+    {
+      "id": "NUMBERS_06_P001_F2",
+      "box": [
+        0,
+        0.2526,
+        0.4082,
+        0.2005
+      ]
+    },
+    {
+      "id": "NUMBERS_06_P001_F3",
+      "box": [
+        0.415,
+        0.2526,
+        0.585,
+        0.2005
+      ]
+    },
+    {
+      "id": "NUMBERS_06_P001_F4",
+      "box": [
+        0,
+        0.4577,
+        1,
+        0.1497
+      ]
+    },
+    {
+      "id": "NUMBERS_06_P001_F5",
+      "box": [
+        0,
+        0.6113,
+        1,
+        0.3887
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "NUMBERS_06_P001_B001",
+      "panel": "NUMBERS_06_P001_F1",
+      "order": 1,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.56,
+        0.005,
+        0.42,
+        0.0496
+      ],
+      "tail": null,
+      "text_key": "numbers.6.p1.b1"
+    },
+    {
+      "id": "NUMBERS_06_P001_B002",
+      "panel": "NUMBERS_06_P001_F3",
+      "order": 2,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.6783,
+        0.2586,
+        0.3042,
+        0.0401
+      ],
+      "tail": null,
+      "text_key": "numbers.6.p1.b2"
+    },
+    {
+      "id": "NUMBERS_06_P001_B003",
+      "panel": "NUMBERS_06_P001_F4",
+      "order": 3,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.4,
+        0.4622,
+        0.58,
+        0.0299
+      ],
+      "tail": null,
+      "text_key": "numbers.6.p1.b3"
+    },
+    {
+      "id": "NUMBERS_06_P001_B004",
+      "panel": "NUMBERS_06_P001_F5",
+      "order": 4,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.02,
+        0.6191,
+        0.26,
+        0.0777
+      ],
+      "tail": null,
+      "text_key": "numbers.6.p1.b4"
+    }
+  ]
+}

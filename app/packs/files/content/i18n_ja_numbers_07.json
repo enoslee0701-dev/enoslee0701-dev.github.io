@@ -1,0 +1,82 @@
+{
+  "numbers.7.p1.b1": {
+    "text": "モーセが幕屋を建て終り、これに油を注いで聖別し",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Numbers 7:1"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.7.p1.b2": {
+    "text": "おおいのある車六両と雄牛十二頭であった。つかさふたりに車一両、ひとりに雄牛一頭である。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Numbers 7:3"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.7.p1.b3": {
+    "text": "「あなたはこれを会見の幕屋の務に用いるために、彼らから受け取って、レビびとに、おのおのその務にしたがって、渡さなければならない」。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Numbers 7:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.7.p1.b4": {
+    "text": "しかし、コハテの子たちには、何をも渡さなかった。彼らの務は聖なる物を、肩にになって運ぶことであったからである。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Numbers 7:9"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.7.p2.b1": {
+    "text": "第一日に供え物をささげた者は、ユダの部族のアミナダブの子ナションであった。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Numbers 7:12"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.7.p2.b2": {
+    "text": "これはエナンの子アヒラの供え物であった。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Numbers 7:83"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.7.p3.b1": {
+    "text": "以上は祭壇に油を注ぐ日に、イスラエルのつかさたちが、祭壇を奉納する供え物として、ささげたものである。すなわち、銀のさら十二、銀の鉢十二、金の杯十二。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Numbers 7:84"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.7.p3.b2": {
+    "text": "さてモーセは主と語るために、会見の幕屋にはいって、あかしの箱の上の、贖罪所の上、二つのケルビムの間から自分に語られる声を聞いた。すなわち、主は彼に語られた。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Numbers 7:89"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

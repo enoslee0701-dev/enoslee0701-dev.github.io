@@ -1,0 +1,62 @@
+{
+  "numbers.5.p1.b1": {
+    "text": "“จง​สั่ง​ชาว​อิสราเอล​ให้​ส่ง​คน​ที่​เป็น​โรค​ผิวหนัง​ที่​เป็น​มลทินผู้​มี​สิ่ง​ที่​หลั่ง​ออก​หรือ​ผู้​ที่​เป็น​มลทิน​ตาม​ระเบียบ​พิธี​เพราะ​ไป​แตะต้อง​ซาก​ศพ ออก​ไป​จาก​ค่าย",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Numbers 5:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.5.p1.b2": {
+    "text": "เพื่อ​ไม่​ให้​เป็น​มลทิน​แก่​ค่าย​พัก​ซึ่ง​เรา​อยู่​ท่ามกลาง​พวก​เขา",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Numbers 5:3"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.5.p1.b3": {
+    "text": "เขา​จะ​ต้อง​สารภาพ​บาป​และ​ชดใช้​เต็ม​จำนวน​ตาม​ความ​เสียหาย และ​ชดใช้​เพิ่ม​อีก​หนึ่ง​ใน​ห้า​ให้​แก่​ผู้​เสียหาย",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Numbers 5:7"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.5.p1.b4": {
+    "text": "ของ​ถวาย​อัน​ศักดิ์สิทธิ์​เป็น​กรรมสิทธิ์​ของ​ผู้​ถวาย แต่​สิ่ง​ที่​พวก​เขา​ให้​ปุโรหิต​จะ​เป็น​ของ​ปุโรหิต’ ”",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Numbers 5:10"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.5.p2.b1": {
+    "text": "จาก​นั้น​เขา​จะ​เอา​น้ำ​บริสุทธิ์​บรรจุ​ใน​ภาชนะ​ดินเผา ผสม​ฝุ่น​ที่​พื้น​พลับพลา​ลง​ใน​น้ำ​นั้น",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Numbers 5:17"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.5.p2.b2": {
+    "text": "แต่​หาก​เธอ​ไม่​เป็น​มลทิน​และ​บริสุทธิ์ ไม่ได้​คบชู้ เธอ​จะ​พ้น​ผิด​และ​จะ​สามารถ​มี​ลูก​ได้",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Numbers 5:28"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

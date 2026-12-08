@@ -1,0 +1,82 @@
+{
+  "numbers.7.p1.b1": {
+    "text": "모세가 장막 세우기를 필하고 그것에 기름을 발라 거룩히 구별하고",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 7:1"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.7.p1.b2": {
+    "text": "덮개 있는 수레 여섯과 소 열 둘이니 족장 둘에 수레가 하나씩이요 하나에 소가 하나씩이라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 7:3"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.7.p1.b3": {
+    "text": "그것을 그들에게서 받아 레위인에게 주어 각기 직임대로 회막 봉사에 쓰게 할지니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 7:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.7.p1.b4": {
+    "text": "고핫 자손에게는 주지 아니하였으니 그들의 성소의 직임은 그 어깨로 메는 일을 하는 까닭이었더라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 7:9"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.7.p2.b1": {
+    "text": "제 일일에 예물을 드린 자는 유다 지파 암미나답의 아들 나손이라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 7:12"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.7.p2.b2": {
+    "text": "이는 에난의 아들 아히라의 예물이었더라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 7:83"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.7.p3.b1": {
+    "text": "이는 곧 단에 기름 바르던 날에 이스라엘 족장들이 드린 바 단의 봉헌예물이라 은반이 열 둘이요 은바리가 열 둘이요 금숟가락이 열 둘이니",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 7:84"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.7.p3.b2": {
+    "text": "모세가 회막에 들어가서 여호와께 말씀하려 할 때에 증거궤 위 속죄소 위의 두 그룹 사이에서 자기에게 말씀하시는 목소리를 들었으니 여호와께서 그에게 말씀하심이었더라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 7:89"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

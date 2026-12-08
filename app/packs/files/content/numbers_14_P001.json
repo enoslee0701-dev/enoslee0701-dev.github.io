@@ -1,0 +1,124 @@
+{
+  "id": "NUMBERS_14_P001",
+  "book": "numbers",
+  "chapter": 14,
+  "page": 1,
+  "ref": "14:1-4",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "NUMBERS_14_P001",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "NUMBERS_14_P001_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.3346
+      ]
+    },
+    {
+      "id": "NUMBERS_14_P001_F2",
+      "box": [
+        0,
+        0.3372,
+        0.5742,
+        0.3763
+      ]
+    },
+    {
+      "id": "NUMBERS_14_P001_F3",
+      "box": [
+        0.5781,
+        0.3372,
+        0.4219,
+        0.3763
+      ]
+    },
+    {
+      "id": "NUMBERS_14_P001_F4",
+      "box": [
+        0,
+        0.7161,
+        1,
+        0.2839
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "NUMBERS_14_P001_B001",
+      "panel": "NUMBERS_14_P001_F1",
+      "order": 1,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.03,
+        0.01,
+        0.44,
+        0.0669
+      ],
+      "tail": null,
+      "text_key": "numbers.14.p1.b1"
+    },
+    {
+      "id": "NUMBERS_14_P001_B002",
+      "panel": "NUMBERS_14_P001_F2",
+      "order": 2,
+      "type": "speech",
+      "style": "crowd",
+      "box": [
+        0.1263,
+        0.6382,
+        0.3215,
+        0.0677
+      ],
+      "tail": [
+        0.2871,
+        0.7135
+      ],
+      "text_key": "numbers.14.p1.b2"
+    },
+    {
+      "id": "NUMBERS_14_P001_B003",
+      "panel": "NUMBERS_14_P001_F3",
+      "order": 3,
+      "type": "speech",
+      "style": "crowd",
+      "box": [
+        0.5908,
+        0.3485,
+        0.2025,
+        0.0903
+      ],
+      "tail": [
+        0.6921,
+        0.4764
+      ],
+      "text_key": "numbers.14.p1.b3"
+    },
+    {
+      "id": "NUMBERS_14_P001_B004",
+      "panel": "NUMBERS_14_P001_F4",
+      "order": 4,
+      "type": "speech",
+      "style": "crowd",
+      "box": [
+        0.66,
+        0.7246,
+        0.32,
+        0.0794
+      ],
+      "tail": [
+        0.82,
+        0.8324
+      ],
+      "text_key": "numbers.14.p1.b4"
+    }
+  ]
+}

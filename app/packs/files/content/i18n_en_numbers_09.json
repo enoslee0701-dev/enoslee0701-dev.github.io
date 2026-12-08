@@ -1,0 +1,72 @@
+{
+  "numbers.9.p1.b1": {
+    "text": "and they did so in the Wilderness of Sinai, at twilight on the fourteenth day of the first month.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 9:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.9.p1.b2": {
+    "text": "We are unclean because of a dead body, but why should we be excluded from presenting the LORD’s offering with the other Israelites at the appointed time?",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 9:7"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.9.p1.b3": {
+    "text": "Wait here until I find out what the LORD commands concerning you",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 9:8"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.9.p1.b4": {
+    "text": "When any one of you or your descendants is unclean because of a dead body, or is away on a journey, he may still observe the Passover to the LORD.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 9:10"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.9.p2.b1": {
+    "text": "On the day that the tabernacle, the Tent of the Testimony, was set up, the cloud covered it and appeared like fire above the tabernacle from evening until morning.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 9:15"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.9.p2.b2": {
+    "text": "Whether the cloud lingered for two days, a month, or longer, the Israelites camped and did not set out as long as the cloud remained over the tabernacle; but when it was lifted, they would set out.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 9:22"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.9.p2.b3": {
+    "text": "They camped at the LORD’s command, and they set out at the LORD’s command",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 9:23"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

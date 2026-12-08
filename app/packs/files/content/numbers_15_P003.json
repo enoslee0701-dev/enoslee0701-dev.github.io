@@ -1,0 +1,115 @@
+{
+  "id": "NUMBERS_15_P003",
+  "book": "numbers",
+  "chapter": 15,
+  "page": 3,
+  "ref": "15:37-41",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "NUMBERS_15_P003",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "NUMBERS_15_P003_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.248
+      ]
+    },
+    {
+      "id": "NUMBERS_15_P003_F2",
+      "box": [
+        0,
+        0.2513,
+        1,
+        0.4147
+      ]
+    },
+    {
+      "id": "NUMBERS_15_P003_F3",
+      "box": [
+        0,
+        0.6693,
+        0.4414,
+        0.3307
+      ]
+    },
+    {
+      "id": "NUMBERS_15_P003_F4",
+      "box": [
+        0.4473,
+        0.6693,
+        0.5527,
+        0.3307
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "NUMBERS_15_P003_B001",
+      "panel": "NUMBERS_15_P003_F1",
+      "order": 1,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.4,
+        0.0099,
+        0.57,
+        0.0892
+      ],
+      "tail": null,
+      "text_key": "numbers.15.p3.b1"
+    },
+    {
+      "id": "NUMBERS_15_P003_B002",
+      "panel": "NUMBERS_15_P003_F2",
+      "order": 2,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.02,
+        0.2596,
+        0.34,
+        0.0539
+      ],
+      "tail": null,
+      "text_key": "numbers.15.p3.b2"
+    },
+    {
+      "id": "NUMBERS_15_P003_B003",
+      "panel": "NUMBERS_15_P003_F3",
+      "order": 3,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.2207,
+        0.6792,
+        0.2074,
+        0.0727
+      ],
+      "tail": null,
+      "text_key": "numbers.15.p3.b3"
+    },
+    {
+      "id": "NUMBERS_15_P003_B004",
+      "panel": "NUMBERS_15_P003_F4",
+      "order": 4,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.8121,
+        0.6792,
+        0.1768,
+        0.0992
+      ],
+      "tail": null,
+      "text_key": "numbers.15.p3.b4"
+    }
+  ]
+}

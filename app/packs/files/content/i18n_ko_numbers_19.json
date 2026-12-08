@@ -1,0 +1,102 @@
+{
+  "numbers.19.p1.b1": {
+    "text": "…이스라엘 자손에게 일러서 온전하여 흠이 없고 아직 멍에 메지 아니한 붉은 암송아지를 네게로 끌어 오게 하고…",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 19:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.19.p1.b2": {
+    "text": "너는 그것을 제사장 엘르아살에게 줄 것이요 그는 그것을 진 밖으로 끌어 내어서…",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 19:3"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.19.p1.b3": {
+    "text": "이에 정한 자가 암송아지의 재를 거두어 진 밖 정한 곳에 둘지니 이것은 이스라엘 자손 회중을 위하여 간직하였다가 부정을 깨끗케 하는 물을 만드는데 쓸 것이니 곧 속죄제니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 19:9"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.19.p2.b1": {
+    "text": "장막에서 사람이 죽을 때의 법은 이러하니 무릇 그 장막에 들어 가는 자와 무릇 그 장막에 있는 자가 칠일 동안 부정할 것이며",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 19:14"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.19.p2.b2": {
+    "text": "사람의 시체를 만진 자는 칠일을 부정하리니",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 19:11"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.19.p2.b3": {
+    "text": "누구든지 들에서 칼에 죽이운 자나 시체나 사람의 뼈나 무덤을 만졌으면 칠일 동안 부정하리니",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 19:16"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.19.p2.b4": {
+    "text": "그는 제 삼일과 제 칠일에 이 잿물로 스스로 정결케 할 것이라 그리하면 정하려니와…",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 19:12"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.19.p3.b1": {
+    "text": "그 부정한 자를 위하여 죄를 깨끗하게 하려고 불사른 재를 취하여 흐르는 물과 함께 그릇에 담고",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 19:17"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.19.p3.b2": {
+    "text": "정한 자가 우슬초를 취하여 그 물을 찍어서 장막과 그 모든 기구와 거기 있는 사람들에게 뿌리고…",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 19:18"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.19.p3.b3": {
+    "text": "…제 칠일에 그를 정결케 할 것이며 그는 자기 옷을 빨고 물로 몸을 씻을 것이라 저녁이면 정하리라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 19:19"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

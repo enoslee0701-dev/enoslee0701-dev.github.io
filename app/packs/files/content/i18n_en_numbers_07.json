@@ -1,0 +1,82 @@
+{
+  "numbers.7.p1.b1": {
+    "text": "On the day Moses finished setting up the tabernacle, he anointed and consecrated it",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 7:1"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.7.p1.b2": {
+    "text": "six covered carts and twelve oxen—an ox from each leader and a cart from every two leaders",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 7:3"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.7.p1.b3": {
+    "text": "“Accept these gifts from them, that they may be used in the work of the Tent of Meeting. And give them to the Levites, to each man according to his service.”",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 7:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.7.p1.b4": {
+    "text": "But he did not give any to the Kohathites, since they were to carry on their shoulders the holy objects for which they were responsible.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 7:9"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.7.p2.b1": {
+    "text": "On the first day Nahshon son of Amminadab from the tribe of Judah drew near with his offering.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 7:12"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.7.p2.b2": {
+    "text": "This was the offering of Ahira son of Enan.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 7:83"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.7.p3.b1": {
+    "text": "So these were the offerings from the leaders of Israel for the dedication of the altar when it was anointed: twelve silver platters, twelve silver bowls, and twelve gold dishes.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 7:84"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.7.p3.b2": {
+    "text": "When Moses entered the Tent of Meeting to speak with the LORD, he heard the voice speaking to him from between the two cherubim above the mercy seat on the ark of the Testimony. Thus the LORD spoke to him.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 7:89"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

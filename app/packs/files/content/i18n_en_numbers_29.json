@@ -1,0 +1,72 @@
+{
+  "numbers.29.p1.b1": {
+    "text": "“On the first day of the seventh month, you are to hold a sacred assembly, and you must not do any regular work. This will be a day for you to sound the trumpets.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 29:1"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.29.p1.b2": {
+    "text": "On the tenth day of this seventh month, you are to hold a sacred assembly, and you shall humble yourselves; you must not do any work.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 29:7"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.29.p1.b3": {
+    "text": "Include one male goat for a sin offering…",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 29:11"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.29.p2.b1": {
+    "text": "On the fifteenth day of the seventh month, you are to hold a sacred assembly; you must not do any regular work, and you shall observe a feast to the LORD for seven days.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 29:12"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.29.p2.b2": {
+    "text": "…thirteen young bulls, two rams, and fourteen male lambs a year old, all unblemished…",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 29:13"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.29.p2.b3": {
+    "text": "On the eighth day you are to hold a solemn assembly; you must not do any regular work.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 29:35"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.29.p2.b4": {
+    "text": "So Moses spoke all this to the Israelites just as the LORD had commanded him.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "Numbers 29:40"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "numbers.8.p1.b1": {
+    "text": "……点灯的时候，七盏灯都要向灯台前面发光。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Numbers 8:2"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "……点⁠灯的时⁠候，七盏灯都⁠要向灯⁠台前⁠面发⁠光。"
+  },
+  "numbers.8.p1.b2": {
+    "text": "这灯台的做法是用金子锤出来的，连座带花都是锤出来的。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Numbers 8:4"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "这灯⁠台的做⁠法是⁠用金⁠子锤出⁠来的，连座带花都⁠是锤出⁠来的。"
+  },
+  "numbers.8.p2.b1": {
+    "text": "洁净他们当这样行：用除罪水弹在他们身上，又叫他们用剃头刀刮全身，洗衣服，洁净自己。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Numbers 8:7"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "洁⁠净他⁠们当这⁠样行：用除⁠罪水弹在他⁠们身⁠上，又叫他⁠们用剃头刀刮全⁠身，洗⁠衣⁠服，洁⁠净自⁠己。"
+  },
+  "numbers.8.p2.b2": {
+    "text": "亚伦也将他们奉到耶和华面前，为以色列人当作摇祭，使他们好办耶和华的事。",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Numbers 8:11"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "亚伦也将他⁠们奉到耶⁠和⁠华面⁠前，为以⁠色列⁠人当⁠作摇祭，使他⁠们好办耶⁠和⁠华的事。"
+  },
+  "numbers.8.p2.b3": {
+    "text": "到了五十岁要停工退任，不再办事，只要在会幕里，和他们的弟兄一同伺候……",
+    "kind": "scripture",
+    "source": {
+      "version": "cmn-cu89s",
+      "ref": "Numbers 8:25-26"
+    },
+    "adapted": false,
+    "status": "approved",
+    "wrap": "到⁠了五⁠十岁要停⁠工退⁠任，不⁠再办⁠事，只⁠要在会幕里，和他⁠们的弟⁠兄一⁠同伺⁠候……"
+  }
+}

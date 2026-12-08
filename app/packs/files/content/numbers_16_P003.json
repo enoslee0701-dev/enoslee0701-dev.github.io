@@ -1,0 +1,127 @@
+{
+  "id": "NUMBERS_16_P003",
+  "book": "numbers",
+  "chapter": 16,
+  "page": 3,
+  "ref": "16:12-15",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "NUMBERS_16_P003",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "NUMBERS_16_P003_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.3529
+      ]
+    },
+    {
+      "id": "NUMBERS_16_P003_F2",
+      "box": [
+        0,
+        0.3568,
+        0.585,
+        0.3353
+      ]
+    },
+    {
+      "id": "NUMBERS_16_P003_F3",
+      "box": [
+        0.5928,
+        0.3568,
+        0.4072,
+        0.3353
+      ]
+    },
+    {
+      "id": "NUMBERS_16_P003_F4",
+      "box": [
+        0,
+        0.696,
+        1,
+        0.304
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "NUMBERS_16_P003_B001",
+      "panel": "NUMBERS_16_P003_F1",
+      "order": 1,
+      "type": "speech",
+      "style": "shout",
+      "box": [
+        0.68,
+        0.0106,
+        0.3,
+        0.0635
+      ],
+      "tail": [
+        0.83,
+        0.1094
+      ],
+      "text_key": "numbers.16.p3.b1"
+    },
+    {
+      "id": "NUMBERS_16_P003_B002",
+      "panel": "NUMBERS_16_P003_F2",
+      "order": 2,
+      "type": "speech",
+      "style": "shout",
+      "box": [
+        0.3218,
+        0.558,
+        0.2515,
+        0.124
+      ],
+      "tail": [
+        0.4476,
+        0.6921
+      ],
+      "text_key": "numbers.16.p3.b2"
+    },
+    {
+      "id": "NUMBERS_16_P003_B003",
+      "panel": "NUMBERS_16_P003_F3",
+      "order": 3,
+      "type": "speech",
+      "style": "shout",
+      "box": [
+        0.6091,
+        0.3669,
+        0.1303,
+        0.1005
+      ],
+      "tail": [
+        0.6743,
+        0.5009
+      ],
+      "text_key": "numbers.16.p3.b3"
+    },
+    {
+      "id": "NUMBERS_16_P003_B004",
+      "panel": "NUMBERS_16_P003_F4",
+      "order": 4,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.02,
+        0.7051,
+        0.25,
+        0.0972
+      ],
+      "tail": [
+        0.145,
+        0.8327
+      ],
+      "text_key": "numbers.16.p3.b4"
+    }
+  ]
+}

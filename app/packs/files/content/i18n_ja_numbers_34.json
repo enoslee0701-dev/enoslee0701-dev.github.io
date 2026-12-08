@@ -1,0 +1,82 @@
+{
+  "numbers.34.p1.b1": {
+    "text": "「イスラエルの人々に命じて言いなさい。あなたがたがカナンの地にはいるとき、あなたがたの嗣業となるべき地はカナンの地で、その全域は次のとおりである。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Numbers 34:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.34.p1.b2": {
+    "text": "西の境はおおうみとその沿岸で、これがあなたがたの西の境である。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Numbers 34:6"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.34.p1.b3": {
+    "text": "またその境はヨルダンに下り、塩の海に至って尽きる。あなたがたの国の周囲の境は以上のとおりである」。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Numbers 34:12"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.34.p1.b4": {
+    "text": "この二つの部族と半部族とはエリコに近いヨルダンのかなた、すなわち東の方、日の出る方で、その嗣業を受けた」。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Numbers 34:15"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.34.p2.b1": {
+    "text": "「あなたがたに、嗣業として地を分け与える人々の名は次のとおりである。すなわち祭司エレアザルと、ヌンの子ヨシュアとである。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Numbers 34:17"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.34.p2.b2": {
+    "text": "あなたがたはまた、おのおの部族から、つかさひとりずつを選んで、地を分け与えさせなければならない。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Numbers 34:18"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.34.p2.b3": {
+    "text": "その人々の名は次のとおりである。すなわちユダの部族ではエフンネの子カレブ、",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Numbers 34:19"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.34.p2.b4": {
+    "text": "カナンの地でイスラエルの人々に嗣業を分け与えることを主が命じられた人々は以上のとおりである」。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Numbers 34:29"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

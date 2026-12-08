@@ -1,0 +1,52 @@
+{
+  "numbers.8.p1.b1": {
+    "text": "등을 켤 때에는 일곱 등잔을 등대 앞으로 비취게 할지니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 8:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.8.p1.b2": {
+    "text": "이 등대의 제도는 이러하니 곧 금을 쳐서 만든 것인데 밑판에서 그 꽃까지 쳐서 만든 것이라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 8:4"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.8.p2.b1": {
+    "text": "너는 이같이 하여 그들을 정결케 하되 곧 속죄의 물로 그들에게 뿌리고 그들로 그 전신을 삭도로 밀게 하고 그 의복을 빨게 하여 몸을 정결케 하고",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 8:7"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.8.p2.b2": {
+    "text": "아론이 이스라엘 자손을 위하여 레위인을 요제로 여호와 앞에 드릴지니 이는 그들로 여호와를 봉사케 하기 위함이라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 8:11"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.8.p2.b3": {
+    "text": "오십세부터는 그 일을 쉬어 봉사하지 아니할 것이나 그 형제와 함께 회막에서 모시는 직무를 지킬 것이요",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 8:25-26"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

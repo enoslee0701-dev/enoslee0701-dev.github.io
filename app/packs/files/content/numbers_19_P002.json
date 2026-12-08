@@ -1,0 +1,115 @@
+{
+  "id": "NUMBERS_19_P002",
+  "book": "numbers",
+  "chapter": 19,
+  "page": 2,
+  "ref": "19:11-16",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "NUMBERS_19_P002",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "NUMBERS_19_P002_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.3919
+      ]
+    },
+    {
+      "id": "NUMBERS_19_P002_F2",
+      "box": [
+        0,
+        0.3958,
+        0.5469,
+        0.2852
+      ]
+    },
+    {
+      "id": "NUMBERS_19_P002_F3",
+      "box": [
+        0.5527,
+        0.3958,
+        0.4473,
+        0.2852
+      ]
+    },
+    {
+      "id": "NUMBERS_19_P002_F4",
+      "box": [
+        0,
+        0.6855,
+        1,
+        0.3145
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "NUMBERS_19_P002_B001",
+      "panel": "NUMBERS_19_P002_F1",
+      "order": 1,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.04,
+        0.0118,
+        0.9,
+        0.0705
+      ],
+      "tail": null,
+      "text_key": "numbers.19.p2.b1"
+    },
+    {
+      "id": "NUMBERS_19_P002_B002",
+      "panel": "NUMBERS_19_P002_F2",
+      "order": 2,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.0219,
+        0.4044,
+        0.3281,
+        0.057
+      ],
+      "tail": null,
+      "text_key": "numbers.19.p2.b2"
+    },
+    {
+      "id": "NUMBERS_19_P002_B003",
+      "panel": "NUMBERS_19_P002_F3",
+      "order": 3,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.5706,
+        0.4044,
+        0.4025,
+        0.0684
+      ],
+      "tail": null,
+      "text_key": "numbers.19.p2.b3"
+    },
+    {
+      "id": "NUMBERS_19_P002_B004",
+      "panel": "NUMBERS_19_P002_F4",
+      "order": 4,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.5,
+        0.6949,
+        0.46,
+        0.0629
+      ],
+      "tail": null,
+      "text_key": "numbers.19.p2.b4"
+    }
+  ]
+}

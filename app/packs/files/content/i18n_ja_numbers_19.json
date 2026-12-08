@@ -1,0 +1,102 @@
+{
+  "numbers.19.p1.b1": {
+    "text": "…イスラエルの人々に告げて、完全で、傷がなく、まだくびきを負ったことのない赤い雌牛を、あなたのもとに引いてこさせ…",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Numbers 19:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.19.p1.b2": {
+    "text": "これを祭司エレアザルにわたして、宿営の外にひき出させ…",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Numbers 19:3"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.19.p1.b3": {
+    "text": "それから身の清い者がひとり、その雌牛の灰を集め、宿営の外の清い所にたくわえておかなければならない。これはイスラエルの人々の会衆のため、汚れを清める水をつくるために備えるものであって、罪を清めるものである。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Numbers 19:9"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.19.p2.b1": {
+    "text": "人が天幕の中で死んだ時に用いる律法は次のとおりである。すなわち、すべてその天幕にはいった者、およびすべてその天幕にいた者は七日のあいだ汚れる。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Numbers 19:14"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.19.p2.b2": {
+    "text": "すべて人の死体に触れる者は、七日のあいだ汚れる。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Numbers 19:11"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.19.p2.b3": {
+    "text": "つるぎで殺された者、または死んだ者、または人の骨、または墓などに、野外で触れる者は皆、七日のあいだ汚れる。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Numbers 19:16"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.19.p2.b4": {
+    "text": "その人は三日目と七日目とに、この灰の水をもって身を清めなければならない。そうすれば清くなるであろう…",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Numbers 19:12"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.19.p3.b1": {
+    "text": "汚れた者があった時には、罪を清める焼いた雌牛の灰を取って器に入れ、流れの水をこれに加え、",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Numbers 19:17"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.19.p3.b2": {
+    "text": "身の清い者がひとりヒソプを取って、その水に浸し、これをその天幕と、すべての器と、そこにいた人々と … ふりかけなければならない。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Numbers 19:18"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.19.p3.b3": {
+    "text": "…そして七日目にその人は身を清め、衣服を洗い、水に身をすすがなければならない。そうすれば夕になって清くなるであろう。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "Numbers 19:19"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

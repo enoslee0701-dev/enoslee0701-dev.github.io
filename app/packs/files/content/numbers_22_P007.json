@@ -1,0 +1,118 @@
+{
+  "id": "NUMBERS_22_P007",
+  "book": "numbers",
+  "chapter": 22,
+  "page": 7,
+  "ref": "22:31-35",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "NUMBERS_22_P007",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "NUMBERS_22_P007_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.4531
+      ]
+    },
+    {
+      "id": "NUMBERS_22_P007_F2",
+      "box": [
+        0,
+        0.457,
+        0.5215,
+        0.2747
+      ]
+    },
+    {
+      "id": "NUMBERS_22_P007_F3",
+      "box": [
+        0.5273,
+        0.457,
+        0.4727,
+        0.2747
+      ]
+    },
+    {
+      "id": "NUMBERS_22_P007_F4",
+      "box": [
+        0,
+        0.7357,
+        1,
+        0.2643
+      ]
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "NUMBERS_22_P007_B001",
+      "panel": "NUMBERS_22_P007_F1",
+      "order": 1,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.03,
+        0.3715,
+        0.5,
+        0.0679
+      ],
+      "tail": null,
+      "text_key": "numbers.22.p7.b1"
+    },
+    {
+      "id": "NUMBERS_22_P007_B002",
+      "panel": "NUMBERS_22_P007_F2",
+      "order": 2,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.0209,
+        0.4652,
+        0.4693,
+        0.0659
+      ],
+      "tail": null,
+      "text_key": "numbers.22.p7.b2"
+    },
+    {
+      "id": "NUMBERS_22_P007_B003",
+      "panel": "NUMBERS_22_P007_F3",
+      "order": 3,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.5462,
+        0.4652,
+        0.4254,
+        0.0659
+      ],
+      "tail": [
+        0.7589,
+        0.5586
+      ],
+      "text_key": "numbers.22.p7.b3"
+    },
+    {
+      "id": "NUMBERS_22_P007_B004",
+      "panel": "NUMBERS_22_P007_F4",
+      "order": 4,
+      "type": "divine",
+      "style": "divine",
+      "box": [
+        0.5,
+        0.7463,
+        0.47,
+        0.0792
+      ],
+      "tail": null,
+      "text_key": "numbers.22.p7.b4"
+    }
+  ]
+}

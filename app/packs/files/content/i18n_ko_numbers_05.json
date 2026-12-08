@@ -1,0 +1,62 @@
+{
+  "numbers.5.p1.b1": {
+    "text": "이스라엘 자손에게 명하여 모든 문둥병 환자와 유출병이 있는 자와 주검으로 부정케 된 자를 다 진 밖으로 내어 보내되",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 5:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.5.p1.b2": {
+    "text": "그들로 진을 더럽히게 말라 내가 그 진 가운데 거하느니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 5:3"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.5.p1.b3": {
+    "text": "그 지은 죄를 자복하고 그 죄 값을 온전히 갚되 오분지 일을 더하여 그가 죄를 얻었던 그 본주에게 돌려 줄 것이요",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 5:7"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.5.p1.b4": {
+    "text": "각 사람의 구별한 물건은 그의 것이 되나니 누구든지 제사장에게 주는 것은 그의 것이 되느니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 5:10"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.5.p2.b1": {
+    "text": "토기에 거룩한 물을 담고 성막 바닥의 티끌을 취하여 물에 넣고",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 5:17"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.5.p2.b2": {
+    "text": "그러나 여인이 더럽힌 일이 없고 정결하면 해를 받지 않고 잉태 하리라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "Numbers 5:28"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "numbers.28.p1.b1": {
+    "text": "ตัว​หนึ่ง​ถวาย​ตอน​เช้า",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Numbers 28:4"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.28.p1.b2": {
+    "text": "ส่วน​อีก​ตัว​ถวาย​ตอน​พลบค่ำ",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Numbers 28:4"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.28.p1.b3": {
+    "text": "เป็น​เครื่อง​เผา​บูชา​ทั้ง​ตัว​สำหรับ​ทุก​วัน​สะบาโต นอกเหนือ​จาก​เครื่อง​เผา​บูชา​ทั้ง​ตัว​ที่​ถวาย​เป็น​ประจำ​และ​เครื่อง​ดื่ม​บูชา",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Numbers 28:10"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.28.p1.b4": {
+    "text": "นี่​เป็น​เครื่อง​เผา​บูชา​ทั้ง​ตัว​ที่​ถวาย​ทุก​เดือน​ใน​วัน​ขึ้น​หนึ่ง​ค่ำ​ตลอด​ทั้ง​ปี",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Numbers 28:14"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.28.p2.b1": {
+    "text": "ใน​วันที่​สิบสี่​ของ​เดือน​ที่​หนึ่ง จง​ถือ​เทศกาล​ปัสกา​ของ​พระยาห์เวห์",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Numbers 28:16"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.28.p2.b2": {
+    "text": "ใน​วัน​แรก​ของ​เทศกาล จง​จัด​การ​ประชุม​อัน​ศักดิ์สิทธิ์​และ​อย่า​ทำ​งาน​ใน​วัน​นั้น",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Numbers 28:18"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.28.p2.b3": {
+    "text": "…วัว​หนุ่ม​สอง​ตัว แกะ​ตัว​ผู้​หนึ่ง​ตัว และ​ลูก​แกะ​ตัวผู้​อายุ​หนึ่ง​ขวบ​เจ็ด​ตัว ทั้งหมด​ล้วน​ไม่​มี​ตำหนิ…",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Numbers 28:19"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "numbers.28.p2.b4": {
+    "text": "…ใน​วัน​ถวาย​ผล​แรก เมื่อ​เจ้า​นำ​เครื่อง​บูชา​ที่​เป็น​เมล็ด​ข้าว​ใหม่​ใน​ช่วง​เทศกาล​แห่ง​สัปดาห์​มา​ถวาย​แด่​พระยาห์เวห์​นั้น จง​จัดการ​ประชุม​อัน​ศักดิ์สิทธิ์",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "Numbers 28:26"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}
