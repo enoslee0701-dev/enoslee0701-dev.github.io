@@ -1,0 +1,42 @@
+{
+  "chronicles2.12.p1.b1": {
+    "text": "彼らがこのように主に向かって罪を犯したので、レハベアム王の五年にエジプトの王シシャクがエルサレムに攻め上ってきた。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "2 Chronicles 12:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.12.p1.b2": {
+    "text": "主はこう仰せられる、『あなたがたはわたしを捨てたので、わたしもあなたがたを捨ててシシャクにわたした』",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "2 Chronicles 12:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.12.p1.b3": {
+    "text": "主は正しい",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "2 Chronicles 12:6"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.12.p1.b4": {
+    "text": "…またソロモンの造った金の盾をも奪い去った。それでレハベアム王は、その代りに青銅の盾を造って…",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "2 Chronicles 12:9-10"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

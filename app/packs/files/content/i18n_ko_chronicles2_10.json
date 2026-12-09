@@ -1,0 +1,42 @@
+{
+  "chronicles2.10.p1.b1": {
+    "text": "느밧의 아들 여로보암이 전에 솔로몬 왕의 얼굴을 피하여 애굽으로 도망하여 있었더니 이 일을 듣고 애굽에서부터 돌아오매",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "2 Chronicles 10:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.10.p1.b2": {
+    "text": "…내 부친은 너희의 멍에를 무겁게 하였으나 나는 더할지라…",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "2 Chronicles 10:14"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.10.p1.b3": {
+    "text": "이스라엘아 각각 너희 장막으로 돌아가라 다윗이여 이제 너는 네 집이나 돌아보라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "2 Chronicles 10:16"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.10.p1.b4": {
+    "text": "이에 이스라엘이 다윗의 집을 배반하여 오늘날까지 이르니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "2 Chronicles 10:19"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

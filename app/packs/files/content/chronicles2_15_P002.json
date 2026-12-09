@@ -1,0 +1,127 @@
+{
+  "id": "CHRONICLES2_15_P002",
+  "book": "chronicles2",
+  "chapter": 15,
+  "page": 2,
+  "ref": "15:8-19",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "CHRONICLES2_15_P002",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "CHRONICLES2_15_P002_F1",
+      "box": [
+        0,
+        0,
+        0.501,
+        0.2813
+      ],
+      "alt": {
+        "zh-CN": "亚撒听见这话和俄德儿子先知亚撒利雅的预言，就壮起胆来，在犹大、便雅悯全地，并以法莲山地所夺的各城，将可憎之物尽都除掉，又在耶和华殿的廊前重新修筑耶和华的坛；"
+      }
+    },
+    {
+      "id": "CHRONICLES2_15_P002_F2",
+      "box": [
+        0.5078,
+        0,
+        0.4922,
+        0.2813
+      ],
+      "alt": {
+        "zh-CN": "又招聚犹大、便雅悯的众人，并他们中间寄居的以法莲人、玛拿西人、西缅人。有许多以色列人归降亚撒，因见耶和华—他的　神与他同在。亚撒十五年三月，他们都聚集在耶路撒冷。"
+      }
+    },
+    {
+      "id": "CHRONICLES2_15_P002_F3",
+      "box": [
+        0,
+        0.2845,
+        1,
+        0.4518
+      ],
+      "alt": {
+        "zh-CN": "当日他们从所取的掳物中，将牛七百只、羊七千只献给耶和华。他们就立约，要尽心尽性地寻求耶和华—他们列祖的　神。凡不寻求耶和华—以色列　神的，无论大小、男女，必被治死。他们就大声欢呼，吹号吹角，向耶和华起誓。犹大众人为所起的誓欢喜；因他们是尽心起誓，尽意寻求耶和华，耶和华就被他们寻见，且赐他们四境平安。"
+      }
+    },
+    {
+      "id": "CHRONICLES2_15_P002_F4",
+      "box": [
+        0,
+        0.7396,
+        1,
+        0.2604
+      ],
+      "alt": {
+        "zh-CN": "亚撒王贬了他祖母玛迦太后的位，因她造了可憎的偶像亚舍拉。亚撒砍下她的偶像，捣得粉碎，烧在汲沦溪边。只是邱坛还没有从以色列中废去，然而亚撒的心一生诚实。亚撒将他父所分别为圣、与自己所分别为圣的金银和器皿都奉到　神的殿里。从这时直到亚撒三十五年，都没有争战的事。"
+      }
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "CHRONICLES2_15_P002_B001",
+      "panel": "CHRONICLES2_15_P002_F1",
+      "order": 1,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.1303,
+        0.0056,
+        0.1102,
+        0.0281
+      ],
+      "tail": null,
+      "text_key": "chronicles2.15.p2.b1"
+    },
+    {
+      "id": "CHRONICLES2_15_P002_B002",
+      "panel": "CHRONICLES2_15_P002_F2",
+      "order": 2,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.7687,
+        0.0056,
+        0.2165,
+        0.0168
+      ],
+      "tail": null,
+      "text_key": "chronicles2.15.p2.b2"
+    },
+    {
+      "id": "CHRONICLES2_15_P002_B003",
+      "panel": "CHRONICLES2_15_P002_F3",
+      "order": 3,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.4,
+        0.402,
+        0.56,
+        0.0406
+      ],
+      "tail": null,
+      "text_key": "chronicles2.15.p2.b3"
+    },
+    {
+      "id": "CHRONICLES2_15_P002_B004",
+      "panel": "CHRONICLES2_15_P002_F4",
+      "order": 4,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.02,
+        0.8177,
+        0.28,
+        0.0312
+      ],
+      "tail": null,
+      "text_key": "chronicles2.15.p2.b4"
+    }
+  ]
+}

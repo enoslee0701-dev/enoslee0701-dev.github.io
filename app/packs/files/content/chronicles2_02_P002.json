@@ -1,0 +1,136 @@
+{
+  "id": "CHRONICLES2_02_P002",
+  "book": "chronicles2",
+  "chapter": 2,
+  "page": 2,
+  "ref": "2:11-18",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "CHRONICLES2_02_P002",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "CHRONICLES2_02_P002_F1",
+      "box": [
+        0,
+        0,
+        0.4824,
+        0.3438
+      ],
+      "alt": {
+        "zh-CN": "泰尔王希兰写信回答所罗门说：「耶和华因为爱他的子民，所以立你作他们的王」；又说：「创造天地的耶和华以色列的神是应当称颂的！他赐给大卫王一个有智慧的儿子，使他有谋略聪明，可以为耶和华建造殿宇，又为自己的国建造宫室。"
+      }
+    },
+    {
+      "id": "CHRONICLES2_02_P002_F2",
+      "box": [
+        0.4902,
+        0,
+        0.5098,
+        0.3438
+      ],
+      "alt": {
+        "zh-CN": "「现在我打发一个精巧有聪明的人去，他是我父亲希兰所用的，是但支派一个妇人的儿子。他父亲是泰尔人，他善用金、银、铜、铁、石、木，和紫色、蓝色、朱红色线与细麻制造各物，并精于雕刻，又能想出各样的巧工。请你派定这人，与你的巧匠和你父我主大卫的巧匠一同做工。"
+      }
+    },
+    {
+      "id": "CHRONICLES2_02_P002_F3",
+      "box": [
+        0,
+        0.347,
+        1,
+        0.2689
+      ],
+      "alt": {
+        "zh-CN": "我主所说的小麦、大麦、酒、油，愿我主运来给众仆人。我们必照你所需用的，从黎巴嫩砍伐树木，扎成筏子，浮海运到约帕；你可以从那里运到耶路撒冷。」"
+      }
+    },
+    {
+      "id": "CHRONICLES2_02_P002_F4",
+      "box": [
+        0,
+        0.6198,
+        1,
+        0.3802
+      ],
+      "alt": {
+        "zh-CN": "所罗门仿照他父大卫数点住在以色列地所有寄居的外邦人，共有十五万三千六百名；使七万人扛抬材料，八万人在山上凿石头，三千六百人督理工作。"
+      }
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "CHRONICLES2_02_P002_B005",
+      "panel": "CHRONICLES2_02_P002_F1",
+      "order": 5,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.2171,
+        0.0103,
+        0.2508,
+        0.0687
+      ],
+      "tail": [
+        0.3425,
+        0.1134
+      ],
+      "text_key": "chronicles2.2.p2.b5"
+    },
+    {
+      "id": "CHRONICLES2_02_P002_B006",
+      "panel": "CHRONICLES2_02_P002_F2",
+      "order": 6,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.5055,
+        0.275,
+        0.3058,
+        0.0584
+      ],
+      "tail": [
+        0.6584,
+        0.3438
+      ],
+      "text_key": "chronicles2.2.p2.b6"
+    },
+    {
+      "id": "CHRONICLES2_02_P002_B007",
+      "panel": "CHRONICLES2_02_P002_F3",
+      "order": 7,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.03,
+        0.3578,
+        0.55,
+        0.0537
+      ],
+      "tail": [
+        0.305,
+        0.4384
+      ],
+      "text_key": "chronicles2.2.p2.b7"
+    },
+    {
+      "id": "CHRONICLES2_02_P002_B008",
+      "panel": "CHRONICLES2_02_P002_F4",
+      "order": 8,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.04,
+        0.6312,
+        0.92,
+        0.0684
+      ],
+      "tail": null,
+      "text_key": "chronicles2.2.p2.b8"
+    }
+  ]
+}

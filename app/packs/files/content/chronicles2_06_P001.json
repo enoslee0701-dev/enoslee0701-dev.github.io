@@ -1,0 +1,136 @@
+{
+  "id": "CHRONICLES2_06_P001",
+  "book": "chronicles2",
+  "chapter": 6,
+  "page": 1,
+  "ref": "6:1-11",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "CHRONICLES2_06_P001",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "CHRONICLES2_06_P001_F1",
+      "box": [
+        0,
+        0,
+        0.499,
+        0.2767
+      ],
+      "alt": {
+        "zh-CN": "那时，所罗门说：耶和华曾说他必住在幽暗之处。但我已经建造殿宇作你的居所，为你永远的住处。"
+      }
+    },
+    {
+      "id": "CHRONICLES2_06_P001_F2",
+      "box": [
+        0.5088,
+        0,
+        0.4912,
+        0.2767
+      ],
+      "alt": {
+        "zh-CN": "王转脸为以色列会众祝福，以色列会众就都站立。"
+      }
+    },
+    {
+      "id": "CHRONICLES2_06_P001_F3",
+      "box": [
+        0,
+        0.2832,
+        1,
+        0.4714
+      ],
+      "alt": {
+        "zh-CN": "所罗门说：「耶和华—以色列的　神是应当称颂的！因他亲口向我父大卫所应许的，也亲手成就了。他说：『自从我领我民出埃及地以来，我未曾在以色列众支派中选择一城建造殿宇为我名的居所，也未曾拣选一人作我民以色列的君；但选择耶路撒冷为我名的居所，又拣选大卫治理我民以色列。』」"
+      }
+    },
+    {
+      "id": "CHRONICLES2_06_P001_F4",
+      "box": [
+        0,
+        0.7611,
+        1,
+        0.2389
+      ],
+      "alt": {
+        "zh-CN": "所罗门说：「我父大卫曾立意要为耶和华—以色列　神的名建殿，耶和华却对我父大卫说：『你立意要为我的名建殿，这意思甚好；只是你不可建殿，惟你所生的儿子必为我名建殿。』「现在耶和华成就了他所应许的话，使我接续我父大卫坐以色列的国位，是照耶和华所说的，又为耶和华—以色列　神的名建造了殿。我将约柜安置在其中，柜内有耶和华的约，就是他与以色列人所立的约。」"
+      }
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "CHRONICLES2_06_P001_B001",
+      "panel": "CHRONICLES2_06_P001_F1",
+      "order": 1,
+      "type": "speech",
+      "style": "whisper",
+      "box": [
+        0.015,
+        0.0055,
+        0.2994,
+        0.0442
+      ],
+      "tail": [
+        0.1647,
+        0.0774
+      ],
+      "text_key": "chronicles2.6.p1.b1"
+    },
+    {
+      "id": "CHRONICLES2_06_P001_B002",
+      "panel": "CHRONICLES2_06_P001_F2",
+      "order": 2,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.7053,
+        0.0083,
+        0.2799,
+        0.0442
+      ],
+      "tail": null,
+      "text_key": "chronicles2.6.p1.b2"
+    },
+    {
+      "id": "CHRONICLES2_06_P001_B003",
+      "panel": "CHRONICLES2_06_P001_F3",
+      "order": 3,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.03,
+        0.2973,
+        0.55,
+        0.0659
+      ],
+      "tail": [
+        0.305,
+        0.4103
+      ],
+      "text_key": "chronicles2.6.p1.b3"
+    },
+    {
+      "id": "CHRONICLES2_06_P001_B004",
+      "panel": "CHRONICLES2_06_P001_F4",
+      "order": 4,
+      "type": "speech",
+      "style": "speech",
+      "box": [
+        0.03,
+        0.9379,
+        0.37,
+        0.0525
+      ],
+      "tail": [
+        0.215,
+        1
+      ],
+      "text_key": "chronicles2.6.p1.b4"
+    }
+  ]
+}

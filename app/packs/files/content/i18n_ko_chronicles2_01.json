@@ -1,0 +1,72 @@
+{
+  "chronicles2.1.p1.b1": {
+    "text": "다윗의 아들 솔로몬의 왕위가 견고하여 가며 그 하나님 여호와께서 저와 함께하사 심히 창대케 하시니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "2 Chronicles 1:1"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.1.p1.b2": {
+    "text": "…솔로몬이 회중으로 더불어 나아가서",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "2 Chronicles 1:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.1.p1.b3": {
+    "text": "내가 네게 무엇을 줄꼬 너는 구하라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "2 Chronicles 1:7"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.1.p1.b4": {
+    "text": "주는 이제 내게 지혜와 지식을 주사 이 백성 앞에서 출입하게 하옵소서 이렇게 많은 주의 백성을 누가 능히 재판하리이까",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "2 Chronicles 1:10"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.1.p2.b5": {
+    "text": "솔로몬이 병거와 마병을 모으매 병거가 일천 사백이요 마병이 일만 이천이라…",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "2 Chronicles 1:14"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.1.p2.b6": {
+    "text": "왕이 예루살렘에서 은금을 돌 같이 흔하게 하고 백향목을 평지의 뽕나무 같이 많게 하였더라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "2 Chronicles 1:15"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.1.p2.b7": {
+    "text": "솔로몬의 말들은 애굽에서 내어 왔으니 왕의 상고들이 떼로 정가하여 산 것이며",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "2 Chronicles 1:16"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "id": "CHRONICLES2_17_P001",
+  "book": "chronicles2",
+  "chapter": 17,
+  "page": 1,
+  "ref": "17:1-6",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "CHRONICLES2_17_P001",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "CHRONICLES2_17_P001_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.2682
+      ],
+      "alt": {
+        "zh-CN": "亚撒的儿子约沙法接续他作王，奋勇自强，防备以色列人，安置军兵在犹大一切坚固城里，又安置防兵在犹大地和他父亚撒所得以法莲的城邑中。"
+      }
+    },
+    {
+      "id": "CHRONICLES2_17_P001_F2",
+      "box": [
+        0,
+        0.2721,
+        0.4971,
+        0.2617
+      ],
+      "alt": {
+        "zh-CN": "耶和华与约沙法同在；因为他行他祖大卫初行的道，不寻求巴力，只寻求他父亲的　神，遵行他的诫命，不效法以色列人的行为。"
+      }
+    },
+    {
+      "id": "CHRONICLES2_17_P001_F3",
+      "box": [
+        0.5039,
+        0.2721,
+        0.4961,
+        0.2617
+      ],
+      "alt": {
+        "zh-CN": "所以耶和华坚定他的国，犹大众人给他进贡；约沙法大有尊荣资财。"
+      }
+    },
+    {
+      "id": "CHRONICLES2_17_P001_F4",
+      "box": [
+        0,
+        0.5391,
+        1,
+        0.4609
+      ],
+      "alt": {
+        "zh-CN": "他高兴遵行耶和华的道，并且从犹大除掉一切邱坛和木偶。"
+      }
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "CHRONICLES2_17_P001_B001",
+      "panel": "CHRONICLES2_17_P001_F1",
+      "order": 1,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.03,
+        0.0054,
+        0.5,
+        0.016
+      ],
+      "tail": null,
+      "text_key": "chronicles2.17.p1.b1"
+    },
+    {
+      "id": "CHRONICLES2_17_P001_B002",
+      "panel": "CHRONICLES2_17_P001_F2",
+      "order": 2,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.0149,
+        0.3428,
+        0.1988,
+        0.0183
+      ],
+      "tail": null,
+      "text_key": "chronicles2.17.p1.b2"
+    },
+    {
+      "id": "CHRONICLES2_17_P001_B003",
+      "panel": "CHRONICLES2_17_P001_F3",
+      "order": 3,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.7668,
+        0.3428,
+        0.2182,
+        0.0183
+      ],
+      "tail": null,
+      "text_key": "chronicles2.17.p1.b3"
+    },
+    {
+      "id": "CHRONICLES2_17_P001_B004",
+      "panel": "CHRONICLES2_17_P001_F4",
+      "order": 4,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.52,
+        0.5529,
+        0.44,
+        0.0368
+      ],
+      "tail": null,
+      "text_key": "chronicles2.17.p1.b4"
+    }
+  ]
+}

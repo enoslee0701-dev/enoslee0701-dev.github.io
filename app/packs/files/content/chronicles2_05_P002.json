@@ -1,0 +1,130 @@
+{
+  "id": "CHRONICLES2_05_P002",
+  "book": "chronicles2",
+  "chapter": 5,
+  "page": 2,
+  "ref": "5:11-14",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "CHRONICLES2_05_P002",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "CHRONICLES2_05_P002_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.1882
+      ],
+      "alt": {
+        "zh-CN": "当时，在那里所有的祭司都已自洁，并不分班供职。"
+      }
+    },
+    {
+      "id": "CHRONICLES2_05_P002_F2",
+      "box": [
+        0,
+        0.1914,
+        1,
+        0.2383
+      ],
+      "alt": {
+        "zh-CN": "他们出圣所的时候，歌唱的利未人亚萨、希幔、耶杜顿，和他们的众子众弟兄都穿细麻布衣服，站在坛的东边，敲钹、鼓瑟、弹琴，同着他们有一百二十个祭司吹号。"
+      }
+    },
+    {
+      "id": "CHRONICLES2_05_P002_F3",
+      "box": [
+        0,
+        0.4342,
+        1,
+        0.5658
+      ],
+      "alt": {
+        "zh-CN": "吹号的、歌唱的都一齐发声，声合为一，赞美感谢耶和华。吹号、敲钹，用各种乐器，扬声赞美耶和华说：耶和华本为善，他的慈爱永远长存！"
+      }
+    },
+    {
+      "id": "CHRONICLES2_05_P002_F4",
+      "box": [
+        0.4875,
+        0.7958,
+        0.5125,
+        0.2042
+      ],
+      "alt": {
+        "zh-CN": "那时，耶和华的殿有云充满，甚至祭司不能站立供职，因为耶和华的荣光充满了　神的殿。"
+      }
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "CHRONICLES2_05_P002_B005",
+      "panel": "CHRONICLES2_05_P002_F2",
+      "order": 5,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.03,
+        0.1985,
+        0.6,
+        0.0476
+      ],
+      "tail": null,
+      "text_key": "chronicles2.5.p2.b5"
+    },
+    {
+      "id": "CHRONICLES2_05_P002_B006",
+      "panel": "CHRONICLES2_05_P002_F3",
+      "order": 6,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.03,
+        0.4512,
+        0.48,
+        0.0678
+      ],
+      "tail": null,
+      "text_key": "chronicles2.5.p2.b6"
+    },
+    {
+      "id": "CHRONICLES2_05_P002_B007",
+      "panel": "CHRONICLES2_05_P002_F3",
+      "order": 7,
+      "type": "speech",
+      "style": "crowd",
+      "box": [
+        0.4,
+        0.5304,
+        0.46,
+        0.0792
+      ],
+      "tail": [
+        0.63,
+        0.6662
+      ],
+      "text_key": "chronicles2.5.p2.b7"
+    },
+    {
+      "id": "CHRONICLES2_05_P002_B008",
+      "panel": "CHRONICLES2_05_P002_F4",
+      "order": 8,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.5131,
+        0.804,
+        0.451,
+        0.049
+      ],
+      "tail": null,
+      "text_key": "chronicles2.5.p2.b8"
+    }
+  ]
+}

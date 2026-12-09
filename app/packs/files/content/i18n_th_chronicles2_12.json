@@ -1,0 +1,42 @@
+{
+  "chronicles2.12.p1.b1": {
+    "text": "เนื่องจาก​พวก​เขา​ไม่​สัตย์ซื่อ​ต่อ​พระยาห์เวห์ ดังนั้น​กษัตริย์​ชิชัก​แห่ง​อียิปต์​จึง​กรีธา​ทัพ​มา​ตี​กรุง​เยรูซาเล็ม​ใน​ปี​ที่​ห้า​แห่ง​การ​ปกครอง​ของ​เรโหโบอัม",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "2 Chronicles 12:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.12.p1.b2": {
+    "text": "“พระยาห์เวห์​พูด​ว่า ‘เจ้า​ทั้งหลาย​ได้​ทิ้ง​เรา บัดนี้​เรา​จึง​ทิ้ง​เจ้า​ให้​แก่​ชิชัก’ ”",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "2 Chronicles 12:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.12.p1.b3": {
+    "text": "“พระยาห์เวห์​เที่ยงธรรม”",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "2 Chronicles 12:6"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.12.p1.b4": {
+    "text": "…รวม​ทั้ง​โล่​ทองคำ​ซึ่ง​โซโลมอน​ทำ​ขึ้น ดังนั้น​กษัตริย์​เรโหโบอัม​จึง​ทำ​โล่​ทอง​สัมฤทธิ์​ขึ้น​แทน…",
+    "kind": "scripture",
+    "source": {
+      "version": "thatcv",
+      "ref": "2 Chronicles 12:9-10"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

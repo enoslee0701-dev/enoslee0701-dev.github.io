@@ -1,0 +1,118 @@
+{
+  "id": "CHRONICLES2_07_P002",
+  "book": "chronicles2",
+  "chapter": 7,
+  "page": 2,
+  "ref": "7:4-10",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "CHRONICLES2_07_P002",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "CHRONICLES2_07_P002_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.319
+      ],
+      "alt": {
+        "zh-CN": "王和众民在耶和华面前献祭。所罗门王用牛二万二千，羊十二万献祭。这样，王和众民为　神的殿行奉献之礼。祭司侍立，各供其职；利未人也拿着耶和华的乐器，就是大卫王造出来、借利未人颂赞耶和华的。（他的慈爱永远长存！）祭司在众人面前吹号，以色列人都站立。"
+      }
+    },
+    {
+      "id": "CHRONICLES2_07_P002_F2",
+      "box": [
+        0,
+        0.3236,
+        1,
+        0.2565
+      ],
+      "alt": {
+        "zh-CN": "所罗门因他所造的铜坛容不下燔祭、素祭，和脂油，便将耶和华殿前院子当中分别为圣，在那里献燔祭和平安祭牲的脂油。那时所罗门和以色列众人，就是从哈马口直到埃及小河，所有的以色列人都聚集成为大会，守节七日。第八日设立严肃会，行奉献坛的礼七日，守节七日。"
+      }
+    },
+    {
+      "id": "CHRONICLES2_07_P002_F3",
+      "box": [
+        0,
+        0.584,
+        1,
+        0.416
+      ],
+      "alt": {
+        "zh-CN": "七月二十三日，王遣散众民；他们因见耶和华向大卫和所罗门与他民以色列所施的恩惠，就都心中喜乐，各归各家去了。"
+      }
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "CHRONICLES2_07_P002_B004",
+      "panel": "CHRONICLES2_07_P002_F1",
+      "order": 4,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.03,
+        0.0064,
+        0.55,
+        0.0319
+      ],
+      "tail": null,
+      "text_key": "chronicles2.7.p2.b4"
+    },
+    {
+      "id": "CHRONICLES2_07_P002_B005",
+      "panel": "CHRONICLES2_07_P002_F1",
+      "order": 5,
+      "type": "speech",
+      "style": "crowd",
+      "box": [
+        0.62,
+        0.0064,
+        0.35,
+        0.0223
+      ],
+      "tail": [
+        0.795,
+        0.0606
+      ],
+      "text_key": "chronicles2.7.p2.b5"
+    },
+    {
+      "id": "CHRONICLES2_07_P002_B006",
+      "panel": "CHRONICLES2_07_P002_F2",
+      "order": 6,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.03,
+        0.4057,
+        0.55,
+        0.0179
+      ],
+      "tail": null,
+      "text_key": "chronicles2.7.p2.b6"
+    },
+    {
+      "id": "CHRONICLES2_07_P002_B007",
+      "panel": "CHRONICLES2_07_P002_F3",
+      "order": 7,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.03,
+        0.5965,
+        0.45,
+        0.0332
+      ],
+      "tail": null,
+      "text_key": "chronicles2.7.p2.b7"
+    }
+  ]
+}

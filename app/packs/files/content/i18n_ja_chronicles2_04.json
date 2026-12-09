@@ -1,0 +1,82 @@
+{
+  "chronicles2.4.p1.b1": {
+    "text": "ソロモンはまた青銅の祭壇を造った。その長さ二十キュビト、幅二十キュビト、高さ十キュビトである。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "2 Chronicles 4:1"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.4.p1.b2": {
+    "text": "…その三つは北に向かい、三つは西に向かい、三つは南に向かい、三つは東に向かっていた。海はその上に置かれ、牛のうしろはみな内に向かっていた。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "2 Chronicles 4:4"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.4.p1.b3": {
+    "text": "…その中で燔祭に用いるものを洗った。しかし海は祭司がその中で身を洗うためであった。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "2 Chronicles 4:6"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.4.p1.b4": {
+    "text": "彼はまた祭司の庭と大庭および庭の戸を造り、その戸を青銅でおおった。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "2 Chronicles 4:9"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.4.p2.b5": {
+    "text": "ヒラムはまたつぼと十能と鉢とを造った。こうしてヒラムはソロモン王のため、神の宮の工事を終えた。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "2 Chronicles 4:11"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.4.p2.b6": {
+    "text": "このようにソロモンはこれらのすべての器物を非常に多く造ったので、その青銅の重量は、量ることができなかった。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "2 Chronicles 4:18"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.4.p2.b7": {
+    "text": "また定めのように本殿の前で火をともす純金の燭台と、そのともしび皿を造った。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "2 Chronicles 4:20"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.4.p2.b8": {
+    "text": "…また宮の戸、すなわち至聖所の内部の戸および拝殿の戸のひじつぼは金であった。",
+    "kind": "scripture",
+    "source": {
+      "version": "jpnkougo",
+      "ref": "2 Chronicles 4:22"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

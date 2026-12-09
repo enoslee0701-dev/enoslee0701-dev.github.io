@@ -1,0 +1,127 @@
+{
+  "id": "CHRONICLES2_04_P002",
+  "book": "chronicles2",
+  "chapter": 4,
+  "page": 2,
+  "ref": "4:11-22",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "CHRONICLES2_04_P002",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "CHRONICLES2_04_P002_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.2845
+      ],
+      "alt": {
+        "zh-CN": "户兰又造了盆、铲、碗。这样，他为所罗门王做完了神殿的工。所造的就是：两根柱子和柱上两个如球的顶，并两个盖柱顶的网子和四百石榴，安在两个网子上（每网两行盖着两个柱上如球的顶）。盆座和其上的盆，海和海下的十二只牛，盆、铲子、肉锸子，与耶和华殿里的一切器皿，都是巧匠户兰用光亮的铜为所罗门王造成的，是在约旦平原疏割和撒利但中间借胶泥铸成的。"
+      }
+    },
+    {
+      "id": "CHRONICLES2_04_P002_F2",
+      "box": [
+        0,
+        0.2878,
+        1,
+        0.3418
+      ],
+      "alt": {
+        "zh-CN": "所罗门制造的这一切甚多，铜的轻重无法可查。"
+      }
+    },
+    {
+      "id": "CHRONICLES2_04_P002_F3",
+      "box": [
+        0,
+        0.6328,
+        0.4502,
+        0.3672
+      ],
+      "alt": {
+        "zh-CN": "所罗门又造神殿里的金坛和陈设饼的桌子，并精金的灯台和灯盏，可以照例点在内殿前。灯台上的花和灯盏，并蜡剪都是金的，且是纯金的。"
+      }
+    },
+    {
+      "id": "CHRONICLES2_04_P002_F4",
+      "box": [
+        0.4551,
+        0.6328,
+        0.5449,
+        0.3672
+      ],
+      "alt": {
+        "zh-CN": "又用精金制造镊子、盘子、调羹、火鼎。至于殿门和至圣所的门扇，并殿的门扇，都是金子妆饰的。"
+      }
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "CHRONICLES2_04_P002_B005",
+      "panel": "CHRONICLES2_04_P002_F1",
+      "order": 5,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.03,
+        0.0114,
+        0.5,
+        0.0426
+      ],
+      "tail": null,
+      "text_key": "chronicles2.4.p2.b5"
+    },
+    {
+      "id": "CHRONICLES2_04_P002_B006",
+      "panel": "CHRONICLES2_04_P002_F2",
+      "order": 6,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.5,
+        0.2981,
+        0.47,
+        0.0444
+      ],
+      "tail": null,
+      "text_key": "chronicles2.4.p2.b6"
+    },
+    {
+      "id": "CHRONICLES2_04_P002_B007",
+      "panel": "CHRONICLES2_04_P002_F3",
+      "order": 7,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.0225,
+        0.6438,
+        0.3961,
+        0.0587
+      ],
+      "tail": null,
+      "text_key": "chronicles2.4.p2.b7"
+    },
+    {
+      "id": "CHRONICLES2_04_P002_B008",
+      "panel": "CHRONICLES2_04_P002_F4",
+      "order": 8,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.4823,
+        0.9339,
+        0.4795,
+        0.0514
+      ],
+      "tail": null,
+      "text_key": "chronicles2.4.p2.b8"
+    }
+  ]
+}

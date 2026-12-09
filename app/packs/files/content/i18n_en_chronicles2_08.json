@@ -1,0 +1,42 @@
+{
+  "chronicles2.8.p1.b1": {
+    "text": "He built Tadmor in the wilderness, in addition to all the store cities that he had built in Hamath.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "2 Chronicles 8:4"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.8.p1.b2": {
+    "text": "…My wife must not live in the house of David king of Israel, because the places the ark of the LORD has entered are holy.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "2 Chronicles 8:11"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.8.p1.b3": {
+    "text": "In keeping with the ordinances of his father David, Solomon appointed the divisions of the priests over their service… for this had been the command of David, the man of God.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "2 Chronicles 8:14"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.8.p1.b4": {
+    "text": "…So the house of the LORD was completed.",
+    "kind": "scripture",
+    "source": {
+      "version": "engbsb",
+      "ref": "2 Chronicles 8:16"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}

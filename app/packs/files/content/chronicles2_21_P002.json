@@ -1,0 +1,112 @@
+{
+  "id": "CHRONICLES2_21_P002",
+  "book": "chronicles2",
+  "chapter": 21,
+  "page": 2,
+  "ref": "21:16-20",
+  "layout": "FREE",
+  "status": "generated",
+  "theology_review": "pending",
+  "art": {
+    "file": "CHRONICLES2_21_P002",
+    "ratio": "2:3",
+    "master_version": 1
+  },
+  "panels": [
+    {
+      "id": "CHRONICLES2_21_P002_F1",
+      "box": [
+        0,
+        0,
+        1,
+        0.334
+      ],
+      "alt": {
+        "zh-CN": "以后，耶和华激动非利士人和靠近古实的阿拉伯人来攻击约兰。"
+      }
+    },
+    {
+      "id": "CHRONICLES2_21_P002_F2",
+      "box": [
+        0,
+        0.3366,
+        0.4697,
+        0.2487
+      ],
+      "alt": {
+        "zh-CN": "他们上来攻击犹大，侵入境内，掳掠了王宫里所有的财货和他的妻子、儿女，除了他小儿子约哈斯之外，没有留下一个儿子。"
+      }
+    },
+    {
+      "id": "CHRONICLES2_21_P002_F3",
+      "box": [
+        0.4746,
+        0.3366,
+        0.5254,
+        0.2487
+      ],
+      "alt": {
+        "zh-CN": "这些事以后，耶和华使约兰的肠子患不能医治的病。他患此病缠绵日久，过了二年，肠子坠落下来，病重而死。"
+      }
+    },
+    {
+      "id": "CHRONICLES2_21_P002_F4",
+      "box": [
+        0,
+        0.5879,
+        1,
+        0.4121
+      ],
+      "alt": {
+        "zh-CN": "他的民没有为他烧什么物件，像从前为他列祖所烧的一样。约兰登基的时候年三十二岁，在耶路撒冷作王八年。他去世无人思慕，众人葬他在大卫城，只是不在列王的坟墓里。"
+      }
+    }
+  ],
+  "bubbles": [
+    {
+      "id": "CHRONICLES2_21_P002_B001",
+      "panel": "CHRONICLES2_21_P002_F1",
+      "order": 1,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.03,
+        0.0067,
+        0.55,
+        0.0233
+      ],
+      "tail": null,
+      "text_key": "chronicles2.21.p2.b1"
+    },
+    {
+      "id": "CHRONICLES2_21_P002_B002",
+      "panel": "CHRONICLES2_21_P002_F3",
+      "order": 2,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.6322,
+        0.349,
+        0.2364,
+        0.0149
+      ],
+      "tail": null,
+      "text_key": "chronicles2.21.p2.b2"
+    },
+    {
+      "id": "CHRONICLES2_21_P002_B003",
+      "panel": "CHRONICLES2_21_P002_F4",
+      "order": 3,
+      "type": "caption",
+      "style": "caption",
+      "box": [
+        0.45,
+        0.6044,
+        0.52,
+        0.037
+      ],
+      "tail": null,
+      "text_key": "chronicles2.21.p2.b3"
+    }
+  ]
+}

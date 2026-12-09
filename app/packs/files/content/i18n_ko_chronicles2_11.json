@@ -1,0 +1,82 @@
+{
+  "chronicles2.11.p1.b1": {
+    "text": "르호보암이 예루살렘에 이르러 유다와 베냐민 족속을 모으니 택한 용사가 십 팔만이라 이스라엘과 싸워 나라를 회복하여 르호보암에게 돌리려 하더니",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "2 Chronicles 11:1"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.11.p1.b2": {
+    "text": "여호와의 말씀이 너희는 올라가지 말라 너희 형제와 싸우지 말고 각기 집으로 돌아가라 이 일이 내게로 말미암아 난 것이라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "2 Chronicles 11:4"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.11.p1.b3": {
+    "text": "저희가 여호와의 말씀을 듣고 돌아가고 여로보암을 치러 가지 아니하였더라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "2 Chronicles 11:4"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.11.p1.b4": {
+    "text": "르호보암이 예루살렘에 거하여 유다 땅에 방비하는 성읍들을 건축하였으니… 각 성읍에 방패와 창을 두어 심히 강하게 하니라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "2 Chronicles 11:5-12"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.11.p2.b1": {
+    "text": "레위 사람이 그 향리와 산업을 떠나 유다와 예루살렘에 이르렀으니…",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "2 Chronicles 11:14"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.11.p2.b2": {
+    "text": "여로보암이 여러 산당과 수염소 우상과 자기가 만든 송아지 우상을 위하여 스스로 제사장들을 세움이라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "2 Chronicles 11:15"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.11.p2.b3": {
+    "text": "이스라엘 모든 지파 중에 마음을 오로지하여 이스라엘 하나님 여호와를 구하는 자들이 레위 사람을 따라 예루살렘에 이르러…",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "2 Chronicles 11:16"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "chronicles2.11.p2.b4": {
+    "text": "그러므로 삼년 동안 유다 나라를 도와 솔로몬의 아들 르호보암을 강성하게 하였으니 이는 무리가 삼년을 다윗과 솔로몬의 길로 행하였음이더라",
+    "kind": "scripture",
+    "source": {
+      "version": "korkrv",
+      "ref": "2 Chronicles 11:17"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}
