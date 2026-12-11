@@ -1,31 +1,31 @@
 {
-  "build": 136,
+  "build": 137,
   "version": "1.1.0",
-  "published": "2026-12-10T13:57:50.375Z",
+  "published": "2026-12-11T06:57:04.105Z",
   "notes": {
-    "zh-Hans": "新增以赛亚书、耶利米书、耶利米哀歌、但以理书漫画，旧约 39 卷全部上线",
-    "en": "Added Isaiah, Jeremiah, Lamentations and Daniel — all 39 Old Testament books are now available"
+    "zh-Hans": "新增故事与人物索引（旧约与使徒行传）、阅读计划、可选账号同步，App 安装包更小",
+    "en": "New story and people index (Old Testament and Acts), reading plans, optional account sync, and a smaller app download"
   },
   "assets": {
     "zh-arm64": {
-      "url": "https://github.com/enoslee0701-dev/enoslee0701-dev.github.io/releases/download/apk-b136/bible-comics-zh-arm64.apk",
-      "size": 206627176,
-      "sha256": "9800482da614053503a3fceb9261ad097dc0c5ca8fa9e8112dd0dcae5e52e72f"
+      "url": "https://github.com/enoslee0701-dev/enoslee0701-dev.github.io/releases/download/apk-b137/bible-comics-zh-arm64.apk",
+      "size": 132798686,
+      "sha256": "afafbb7d4479aec778634eab85e5efcf4285652a0aa83769c279e48521e9cb1d"
     },
     "zh-armv7": {
-      "url": "https://github.com/enoslee0701-dev/enoslee0701-dev.github.io/releases/download/apk-b136/bible-comics-zh-armv7.apk",
-      "size": 199646726,
-      "sha256": "fdf90c6ea9f5b3adbf806d272b256302bedbdb8c0d5ef11e0efbca310fa0a153"
+      "url": "https://github.com/enoslee0701-dev/enoslee0701-dev.github.io/releases/download/apk-b137/bible-comics-zh-armv7.apk",
+      "size": 125867388,
+      "sha256": "c37270ea587de3d413608ee1537e5eaa4195751b86c5e761bcef75ce761ede37"
     },
     "en-arm64": {
-      "url": "https://github.com/enoslee0701-dev/enoslee0701-dev.github.io/releases/download/apk-b136/bible-comics-en-arm64.apk",
-      "size": 206628732,
-      "sha256": "c74eb66950d3dfbfdcf2861602f50e6a1a4181f7d37139854639fecbcccf81dd"
+      "url": "https://github.com/enoslee0701-dev/enoslee0701-dev.github.io/releases/download/apk-b137/bible-comics-en-arm64.apk",
+      "size": 132800242,
+      "sha256": "d79c952ffad763be41decac806efc35ffb29d22a183438f9febd9bfa0546992c"
     },
     "en-armv7": {
-      "url": "https://github.com/enoslee0701-dev/enoslee0701-dev.github.io/releases/download/apk-b136/bible-comics-en-armv7.apk",
-      "size": 199648282,
-      "sha256": "bfcd24b65cd92598ba978943468b2bd379b4a15de45a536d55fbc756bb7e3068"
+      "url": "https://github.com/enoslee0701-dev/enoslee0701-dev.github.io/releases/download/apk-b137/bible-comics-en-armv7.apk",
+      "size": 125868944,
+      "sha256": "f362567e8e7e4248514e556101ab4303b4f86f23207af65c8472db267a103e83"
     }
   }
 }
