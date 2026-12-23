@@ -1,0 +1,752 @@
+{
+  "mark.1.p1.b1": {
+    "text": "ဘုရားသခင်သားတော် ယေရှုခရစ်၏ ဧဝံဂေလိတရား၏ အစကို ဆိုပေအံ့။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:1"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p1.b2": {
+    "text": "…ကြည့်ရှုလော့။ သင်သွားရာလမ်းကို ပြင်ရသောငါ၏တမန်ကို သင့်ရှေ့၌ငါစေလွှတ်၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:2"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p1.b3": {
+    "text": "တော၌ဟစ်ကြော်သောသူ၏အသံမှာ၊",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:3"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p1.b4": {
+    "text": "ထာဝရဘုရားကြွတော်မူရာလမ်းကို ပြင်ကြလော့။ လမ်းခရီးတော်ကို ဖြောင့်စေကြလော့",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:3"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p2.b1": {
+    "text": "ယောဟန်သည် တော၌ဗတ္တိဇံကိုပေးလျက်၊ အပြစ်လွှတ်ခြင်းအဘို့အလိုငှာနောင်တနှင့် စပ်ဆိုင်သော ဗတ္တိဇံတရားကို ဟောလျက်ပေါ်ထွန်း၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:4"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p2.b2": {
+    "text": "ယေရုရှလင်မြို့သားများမှစ၍ယုဒပြည်သူပြည်သားအပေါင်းတို့သည် ယောဟန်ထံသို့ထွက်သွား၍",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p2.b3": {
+    "text": "မိမိတို့ အပြစ်များကိုဖော်ပြလျက်",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:5"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p3.b1": {
+    "text": "ငါ့ထက် တတ်စွမ်းနိုင်သောသူသည် ငါ့နောက်ကြွလာ၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:7"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p3.b2": {
+    "text": "ထိုသူ၏ ခြေနင်းတော်ကြိုးကိုမျှငုံ့၍ဖြည်ခြင်းငှာငါမထိုက်။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:7"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p3.b3": {
+    "text": "ငါသည် သင်တို့အား ရေ၌ဗတ္တိဇံကိုပေး၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:8"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p3.b4": {
+    "text": "ထိုသူသည် သန့်ရှင်းသောဝိညာဉ်တော်၌သင်တို့ကိုဗတ္တိဇံပေးမည်",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:8"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p4.b1": {
+    "text": "ထိုအခါယေရှုသည် ဂါလိလဲပြည်နာဇရက်မြို့မှကြွလာ၍",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:9"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p4.b2": {
+    "text": "ယောဟန်လက်ဖြင့်ယော်ဒန်မြစ်၌ဗတ္တိဇံကို ခံတော်မူ၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:9"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p4.b3": {
+    "text": "ရေမှပေါ်ထစဉ်တွင်ကောင်းကင်ကွဲ၍",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:10"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p5.b1": {
+    "text": "ဝိညာဉ်တော်သည်ချိုးငှက်ကဲ့သို့ကိုယ်တော်အပေါ်၌ဆင်းသက်တော်မူသည်ကို မြင်ရ၍၊",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:10"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p5.b2": {
+    "text": "ကောင်းကင်ကအသံတော်ဖြစ်လေ၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:11"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p5.b3": {
+    "text": "သင်ကား ငါနှစ်သက်မြတ်နိုးရာ၊ ငါ၏ချစ်သားပေတည်း",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:11"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p6.b1": {
+    "text": "ထိုခဏခြင်းတွင် ဝိညာဉ်တော်သည် ယေရှုကိုတောသို့သွားစေတော်မူ၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:12"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p6.b2": {
+    "text": "အရက်လေးဆယ်ပတ်လုံးထိုတော၌နေ၍စာတန်၏စုံစမ်းသွေးဆောင်ခြင်းကို ခံတော်မူ၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:13"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p6.b3": {
+    "text": "သားရဲတို့နှင့်အတူရှိတော်မူ၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:13"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p6.b4": {
+    "text": "ကောင်းကင်တမန်တို့သည်လည်းလုပ်ကျွေးကြ၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:13"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p7.b1": {
+    "text": "ယောဟန်သည် ထောင်ထဲသို့ရောက်သည်နောက်၊",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:14"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p7.b2": {
+    "text": "ယေရှုသည် ဂါလိလဲပြည်သို့ကြွတော်မူလျှင်၊ … ဘုရားသခင်၏ နိုင်ငံတော်နှင့်ယှဉ်သော ဧဝံဂေလိတရားကိုဟောတော်မူ၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:14-15"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p7.b3": {
+    "text": "အချိန်ပြည့်စုံပြီ၊ ဘုရားသခင်၏နိုင်ငံတော်သည် တည်လုနီးပြီ၊",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:15"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p7.b4": {
+    "text": "နောင်တရကြလော့။ ဧဝံဂေလိတရား ကို ယုံကြည်ကြလော့",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:15"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p8.b1": {
+    "text": "ဂါလိလဲအိုင်နားမှာ ကြွတော်မူစဉ်၊ ရှိမုန်နှင့်အန္ဒြေညီအစ်ကိုနှစ်ယောက်သည် တံငါဖြစ်၍၊ အိုင်တွင်ပိုက်ကွန်ဖြန့်ချသည်ကို မြင်တော်မူလျှင်၊",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:16"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p8.b2": {
+    "text": "ငါ့နောက်သို့လိုက်ကြလော့။ သင်တို့သည် လူကို မျှားသောတံငါဖြစ်စေခြင်းငှာငါပြုမည်",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:17"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p8.b3": {
+    "text": "ထိုသူတို့သည် ချက်ခြင်းပိုက်ကွန်ကိုစွန့်ပစ်၍နောက်တော်သို့ လိုက်ကြ၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:18"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p9.b1": {
+    "text": "ထိုမှအနည်းငယ်လွန်ပြန်လျှင် ဇေဗေဒဲ၏သားယာကုပ်နှင့်ယောဟန်ညီအစ်ကိုနှစ်ယောက်တို့သည် လှေပေါ်မှာပိုက်ကွန်ပြင်နေသည်ကိုမြင်၍",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:19"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p9.b2": {
+    "text": "ချက်ခြင်းခေါ်တော်မူ၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:19"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p9.b3": {
+    "text": "ထိုသူတို့သည်လည်းလှေပေါ်မှာရှိသောသူငှားတို့နှင့်တကွအဘဇေဗေဒဲကိုစွန့်ပစ်၍နောက်တော်သို့ လိုက်ကြ၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:20"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p10.b1": {
+    "text": "ကပေရနောင်မြို့သို့သွားကြလျှင်၊",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:21"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p10.b2": {
+    "text": "ဥပုသ်နေ့၌ကိုယ်တော်သည်ချက်ခြင်းတရားစရပ်သို့ဝင်၍ ဆုံးမဩဝါဒပေးတော်မူ၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:21"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p10.b3": {
+    "text": "ပရိသတ်တို့သည်လည်းဆုံးမဩဝါဒပေးတော်မူခြင်းကိုအလွန်အံ့ဩကြ၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:22"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p10.b4": {
+    "text": "အကြောင်းမူကား၊ ကျမ်းပြုဆရာနည်းတူမဟုတ်၊ အစိုးရသောသူနည်းတူဆုံးမဩဝါဒပေးတော်မူ၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:22"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p11.b1": {
+    "text": "ထိုသူတို့၏ တရားစရပ်၌ညစ်ညူးသောနတ်စွဲသောသူရှိ၍၊",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:23"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p11.b2": {
+    "text": "ဟစ်ကြော်လေ၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:24"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p11.b3": {
+    "text": "ဪ နာဇရက်မြို့သားယေရှု၊ ကိုယ်တော်သည် အကျွန်ုပ်တို့နှင့်အဘယ်သို့ဆိုင်သနည်း။ အကျွန်ုပ်တို့ကို ဖျက်ဆီးခြင်းငှာလာသလော။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:24"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p11.b4": {
+    "text": "ကိုယ်တော်သည် အဘယ်သူဖြစ်သည်ကို အကျွန်ုပ်သိပါ၏။ ဘုရားသခင်၏ သန့်ရှင်းတော်မူသောသူဖြစ်ပါသည်",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:24"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p11.b5": {
+    "text": "ယေရှုကလည်း … ဆုံးမတော်မူလျှင်၊",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:25"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p11.b6": {
+    "text": "တိတ်ဆိတ်စွာနေလော့။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:25"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p11.b7": {
+    "text": "ထိုသူ၏အထဲကထွက်သွားလော့",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:25"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p12.b1": {
+    "text": "ညစ်ညူးသောနတ်သည် ထိုသူကို တောင့်မာစေပြီးမှ၊",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:26"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p12.b2": {
+    "text": "ကြီးသောအသံနှင့်အော်ဟစ်၍",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:26"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p12.b3": {
+    "text": "ထွက်သွား၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:26"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p12.b4": {
+    "text": "လူအပေါင်းတို့သည် မိန်းမောတွေဝေ၍၊ … အချင်းချင်းမေးမြန်းပြောဆိုကြ၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:27"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p12.b5": {
+    "text": "ဤအမှုသည် အဘယ်သို့နည်း။ ဤဆုံးမခြင်းအသစ်သည် အဘယ်သို့နည်း။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:27"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p12.b6": {
+    "text": "ညစ်ညူးသောနတ်တို့ကိုပင် အာဏာနှင့်မှာထား၍၊ သူတို့သည် နားထောင်ကြသည်တကား",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:27"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p12.b7": {
+    "text": "သတင်းတော်သည်လည်းဂါလိလဲပြည်အရပ်ရပ်တို့၌ချက်ချင်းနှံ့ပြားကျော်စောလေ၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:28"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p13.b1": {
+    "text": "တရားစရပ်မှထွက်ကြလျှင်၊ ရှိမုန်၊ အန္ဒြေတို့အိမ်သို့ … ချက်ခြင်းသွားကြ၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:29"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p13.b2": {
+    "text": "ရှိမုန်၏ယောက္ခမသည် ဖျားနာစွဲ၍ တုံးလုံးနေသည်အကြောင်းကို အလျင်အမြန်လျှောက်ကြ၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:30"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p13.b3": {
+    "text": "ကိုယ်တော်သည်လာ၍ထိုမိန်းမ၏လက်ကိုကိုင်လျက် ချီကြွတော်မူသည်",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:31"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p13.b4": {
+    "text": "သူသည် အဖျားပျောက်၍",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:31"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p14.b1": {
+    "text": "နေဝင်၍ ညအချိန်ရောက်လျှင်၊",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:32"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p14.b2": {
+    "text": "တစ်မြို့လုံးသည် တံခါးနားမှာစုဝေးလျက်ရှိကြ၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:33"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p14.b3": {
+    "text": "အထူးထူးအပြားပြားသော အနာစွဲသောသူများတို့ကို သက်သာစေတော်မူ၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:34"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p14.b4": {
+    "text": "နတ်ဆိုးများတို့ကိုလည်းနှင်ထုတ်တော်မူ၏။ နတ်ဆိုးတို့သည် ကိုယ်တော်ကိုသိကြသောကြောင့်၊ စကားတစ်ခွန်းကိုမျှ ပြောစေခြင်းငှာအခွင့်ပေးတော်မမူ၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:34"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p15.b1": {
+    "text": "နံနက်အချိန်၊ မိုဃ်းမလင်းမှီ",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:35"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p15.b2": {
+    "text": "လူအပေါင်းတို့သည် ကိုယ်တော်ကို ရှာကြပါသည်",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:37"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p15.b3": {
+    "text": "ငါသည် နီးစပ်သောမြို့ရွာတို့၌တရားဟောခြင်းငှာသွားကြကုန်အံ့။ ထိုသို့အလို့ငှာငါကြွလာပြီ",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:38"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p15.b4": {
+    "text": "ဂါလိလဲပြည်အရပ်ရပ်တရားစရပ်တို့၌တရားဟောလျက်နတ်ဆိုးတို့ကို နှင်ထုတ်လျက်နေတော်မူ၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:39"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p16.b1": {
+    "text": "နူနာစွဲသောသူတစ်ယောက်သည် အထံတော်သို့လာ၍",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:40"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p17.b1": {
+    "text": "ဒူးထောက်လျက်၊ … တောင်းပန်လေ၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:40"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p17.b2": {
+    "text": "ကိုယ်တော်အလိုရှိလျှင်ကျွန်တော်ကို သန့်ရှင်းစေနိုင်တော်မူသည်",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:40"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p17.b3": {
+    "text": "ယေရှုသည် သနားသောစိတ်ရှိသဖြင့်",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:41"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p18.b1": {
+    "text": "လက်တော်ကိုဆန့်၍ ထိုသူကိုတို့လျှက်၊",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:41"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p18.b2": {
+    "text": "ငါအလိုရှိ၏။ သန့်ရှင်းခြင်းသို့ ရောက်စေ",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:41"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p19.b1": {
+    "text": "ထိုသို့ မိန့်တော်မူသည် ခဏခြင်းတွင် နူနာပျောက်၍",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:42"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p19.b2": {
+    "text": "သန့်ရှင်းခြင်းသို့ရောက်လေ၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:42"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p20.b1": {
+    "text": "ယေရှုကလည်း၊ … မြစ်တား၍ချက်ခြင်းလွှတ်လိုက်တော်မူ၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:43-44"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p20.b2": {
+    "text": "သင်သတိပြု။ အဘယ်သူအား စကားတစ်ခွန်းကိုမျှမပြောနှင့်။ ယဇ်ပုရောဟိတ်ထံသို့သွား၍ကိုယ်ကိုပြလော့။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:43-44"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p20.b3": {
+    "text": "သူတစ်ပါး၌ သက်သေဖြစ်စေခြင်းငှာသန့်ရှင်းခြင်းသို့ ရောက်သည်အတွက်၊ မောရှေစီရင်မှာထားသော ပူဇော်သက္ကာကို ဆက်လော့",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:44"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p20.b4": {
+    "text": "ထိုသူသည်ထွက်သွား၍စကားများသောအားဖြင့်ထိုအကြောင်းကို အနှံ့အပြားကျော်စော၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:45"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p20.b5": {
+    "text": "ထို့ကြောင့်ကိုယ်တော်သည် နောက်တစ်ဖန်မြို့ထဲသို့ထင်ရှားစွာမဝင်ရဘဲ။ မြို့ပြင်တောအရပ်၌သာနေတော်မူ၍",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:45"
+    },
+    "adapted": false,
+    "status": "approved"
+  },
+  "mark.1.p20.b6": {
+    "text": "အရပ်ရပ်တို့မှ အထံတော်သို့ရောက်လာကြ၏။",
+    "kind": "scripture",
+    "source": {
+      "version": "myajvb",
+      "ref": "Mark 1:45"
+    },
+    "adapted": false,
+    "status": "approved"
+  }
+}
